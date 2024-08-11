@@ -3,7 +3,7 @@
 Following, there is a list of pages which make up the Index of contents for our Organization.
 
 <div style="text-align: center;">
-   <img src="https://github.com/user-attachments/assets/5e5d9953-b28a-4397-b0ee-992f8de6771a" alt="Alt text" width="300" height="200">
+   <img src="https://github.com/user-attachments/assets/5e5d9953-b28a-4397-b0ee-992f8de6771a" alt="Wiki background img" width="600" height="400">
 </div>
 
 # Contents Index
