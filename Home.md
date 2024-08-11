@@ -9,14 +9,7 @@ Following, there is a list of pages which make up the Index of contents for our 
     </td>
     <td style="width: 60%; padding-left: 20px; vertical-align: top;">
 
-      # Contents Index
-
-      ## Sprint 1
-
-      ### MS1
-      ### [[MS2: Outside Class 1]]
-
-      ## Sprint 2
+      Contents Index for TEAM 34
     </td>
   </tr>
 </table>
