@@ -6,7 +6,7 @@ Following, there is a list of pages which make up the Index of contents for our 
     <img src="https://github.com/user-attachments/assets/5e5d9953-b28a-4397-b0ee-992f8de6771a" alt="Wiki BK image" 
          style="border-radius: 15px; 
                 box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.3); 
-                width: 500px;">
+                width: 300px;">
 </div>
 
 # Contents Index
