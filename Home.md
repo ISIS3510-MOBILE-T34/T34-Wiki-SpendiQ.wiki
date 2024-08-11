@@ -9,9 +9,8 @@ Following, there is a list of pages which make up the Index of contents for our 
     </td>
     <td style="width: 60%; padding-left: 20px; vertical-align: top;">
 
-      Contents Index for TEAM 34
+      ## **Contents Index for TEAM 34**
 
-    </td>
   </tr>
 </table>
 
