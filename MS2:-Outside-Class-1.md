@@ -23,7 +23,7 @@ As a team, we wrote some notes with our thoughts on different ideas that we foun
 ### Results and Insights: Alonso Hernandez
 
 
-## **Journey Maps**
+## **4. Journey Maps**
 
 (We should deliver 2 Journey Maps. Let's do one per sub-team)
 
