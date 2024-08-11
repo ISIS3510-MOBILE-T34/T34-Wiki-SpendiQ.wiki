@@ -3,11 +3,7 @@
 Following, there is a list of pages which make up the Index of contents for our Organization.
 
 <div style="text-align: center;">
-    <img src="https://github.com/user-attachments/assets/5e5d9953-b28a-4397-b0ee-992f8de6771a" alt="Wiki BK image" 
-         style="border-radius: 15px; 
-                box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.3); 
-                height: 400px;
-                width: 300px;">
+<img src="URL-to-image" alt="Alt text" width="300" height="400" border-radius="15px">
 </div>
 
 # Contents Index
