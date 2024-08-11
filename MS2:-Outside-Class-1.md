@@ -29,6 +29,14 @@ As a team, we wrote some notes with our thoughts on different ideas that we foun
 
 ### Results and Insights: Alonso Hernandez
 
+| Situation | What? | How? | Why? | Who? | Insight |
+|-----------|-------|------|------|------|---------|
+| Situation 1 | What details 1 | How details 1 | Why details 1 | Who details 1 | Insight 1 |
+| Situation 2 | What details 2 | How details 2 | Why details 2 | Who details 2 | Insight 2 |
+| Situation 3 | What details 3 | How details 3 | Why details 3 | Who details 3 | Insight 3 |
+| Situation 4 | What details 4 | How details 4 | Why details 4 | Who details 4 | Insight 4 |
+
+
 
 ## **4. Journey Maps**
 
