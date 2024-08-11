@@ -5,7 +5,8 @@
 ## **1. Padlet participation**
 
 As a team, we wrote some notes with our thoughts on different ideas that we found in the padlet. This is an example:
-![image](https://github.com/user-attachments/assets/d0278bdd-cdb1-42b1-90d5-edd9b9f6cc02)
+
+<img src="https://github.com/user-attachments/assets/d0278bdd-cdb1-42b1-90d5-edd9b9f6cc02" alt="Wiki BK img" style="width: 40%; max-width: 200px; height: 400px; border-radius: 15px; box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.3);">
 
 ## **2. List of 4 problems which interested us the most**
 
