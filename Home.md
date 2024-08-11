@@ -20,3 +20,12 @@ Following, there is a list of pages which make up the Index of contents for our 
     </td>
   </tr>
 </table>
+
+# Contents Index
+
+## Sprint 1
+
+### MS1
+### [[MS2: Outside Class 1]]
+
+## Sprint 2
