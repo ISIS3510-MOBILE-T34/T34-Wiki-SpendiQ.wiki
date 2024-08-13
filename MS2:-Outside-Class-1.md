@@ -7,7 +7,7 @@
 As a team, we wrote some notes with our thoughts on different ideas that we found in the padlet. This is an example:
 
 <img src="https://github.com/user-attachments/assets/d0278bdd-cdb1-42b1-90d5-edd9b9f6cc02" alt="Wiki BK img" width="200px" height="600px">
-![image](https://github.com/user-attachments/assets/e7f486cf-3b6a-4c3b-b1b7-d9ef46db314f)
+<img src="https://github.com/user-attachments/assets/e7f486cf-3b6a-4c3b-b1b7-d9ef46db314f" alt="Wiki BK img")
 
 
 ## **2. List of 4 problems which interested us the most**
