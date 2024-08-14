@@ -1,4 +1,4 @@
-# **MicroSprint 2: Outside Class 1**
+# **MicroSprint 2: Outside Class Activities **
 
 ### **Information document:** [MS2-O1](https://bloqueneon.uniandes.edu.co/content/enforced/291256-UN_202420_ISIS3510_I/1_RECURSOS_DE_CONTENIDO/Sprint%201/MS2/MS2-O1.pdf?ou=291256)
 
@@ -47,6 +47,10 @@ I talked to him about each of the problems behind the 4 ideas that we chose from
 ## **4. Journey Maps**
 
 (We should deliver 2 Journey Maps. Let's do one per sub-team)
+
+
+## **5. Brainstorming**
+
 
 
 
