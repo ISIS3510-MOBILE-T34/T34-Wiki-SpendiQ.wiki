@@ -13,7 +13,7 @@ As a team, we wrote some notes with our thoughts on different ideas that we foun
 ## 2. Chosen problems from padlet
 
 1. **Study Planning Tool with Pensum Tracker:** Students often struggle to keep progress of their academic life and also based on that take some relevant decisions or generate calculations.
-2. **Shared Calendar:**  
+2. **Shared Calendar:** An all-in-one shared calendar app designed to simplify scheduling and enhance collaboration for families, teams, and social groups. With features like real-time syncing across devices and AI-powered scheduling assistance.
 3. **Campus Interactive Map Application:** Newcomers to the campus usually have difficulties getting around it and knowing where to go to have lunch/coffee or finding nice places to study.
 4. **Personal Finance and Budgeting System:** People often want to improve or track their finances but the actual tools might no be enough because is usual to forget logging every transaction manually and that leads to abandoning the tool.
 
