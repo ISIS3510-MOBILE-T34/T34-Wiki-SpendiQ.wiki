@@ -1,8 +1,8 @@
-# **MicroSprint 2: Outside Class Activities**
+# ** MicroSprint 2: Outside Class Activities **
 
 ### ** Information document:** [MS2-O1](https://bloqueneon.uniandes.edu.co/content/enforced/291256-UN_202420_ISIS3510_I/1_RECURSOS_DE_CONTENIDO/Sprint%201/MS2/MS2-O1.pdf?ou=291256)
 
-## **1. Padlet participation**
+## ** 1. Padlet participation **
 
 As a team, we wrote some notes with our thoughts on different ideas that we found in the padlet. This is an example:
 
@@ -10,7 +10,7 @@ As a team, we wrote some notes with our thoughts on different ideas that we foun
 <img src="https://github.com/user-attachments/assets/e7f486cf-3b6a-4c3b-b1b7-d9ef46db314f" alt="Wiki BK img")>
 
 
-## **2. List of 4 problems which interested us the most**
+## ** 2. List of 4 problems which interested us the most **
 
 1. **Study Planning Tool with Pensum Tracker** 
 2. **Shared Calendar with Journaling**
