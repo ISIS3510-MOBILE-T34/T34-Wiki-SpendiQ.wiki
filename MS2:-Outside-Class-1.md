@@ -26,69 +26,8 @@ As a team, we wrote some notes with our thoughts on different ideas that we foun
 ### Results and Insights: Daniel Clavijo
 
 ### Interview Transcript:
-Daniel: First, let's talk about planning your semesters throughout your university career. On a scale of 1 to 10, how challenging do you find it to plan your semesters?
 
-Sebastian: I'd say it's about a 7. It's tough to keep track of all the requirements, prerequisites, and elective options.
-
-Daniel: What do you think is the main issue with planning your semesters?
-
-Sebastian: The biggest problem is not knowing how to prioritize courses and manage the workload across semesters. I often find myself struggling to balance difficult courses with the lighter ones, and it’s hard to see the big picture of my academic path.
-
-Daniel: How do you currently manage your semester planning?
-
-Sebastian: I mostly rely on Excel sheets and advice from older students. But it's not very efficient, and I often miss out on opportunities to take electives or optimize my course load.
-
-Daniel: Who do you think would benefit the most from a tool that helps with semester planning and managing your curriculum?
-
-Sebastian: Definitely new students, but also anyone who is juggling a complicated schedule or has a specific career path in mind. It could also be helpful for students who have switched majors or are considering it.
-
-Daniel: Moving on to managing time. How much of a problem is it for you to coordinate events and tasks within groups? Again, on a scale of 1 to 10?
-
-Sebastian: I'd give it an 8. It’s really hard to keep everyone on the same page, especially with group projects and different schedules.
-
-Daniel: What makes managing time so challenging for you?
-
-Sebastian: The biggest challenge is syncing everyone's schedules. There are always conflicts, and it’s hard to find a time that works for everyone. Plus, we tend to forget about deadlines or meetings if we don’t set reminders.
-
-Daniel: Do you use any tools right now to manage your time and coordinate with others?
-
-Sebastian: I use Google Calendar and WhatsApp groups, but they aren’t integrated, and it gets confusing. It would be great to have a single platform where we could all see the same information, get reminders, and even take notes.
-
-Daniel: Who would find a shared calendar with journaling features most useful?
-
-Sebastian: Students involved in a lot of group work, like in engineering or business courses. Also, clubs and societies could use it to organize events better.
-
-Daniel: Now, let's talk about navigating and exploring the campus. How big of a problem is it for new students to find their way around Uniandes and learn about its history? Scale of 1 to 10?
-
-Sebastian: I'd say it’s around a 6. It’s not impossible, but it can be overwhelming, especially during the first weeks.
-
-Daniel: What do you think would make it easier for new students or even existing students to explore the campus?
-
-Sebastian: Having an app that not only provides directions but also gives you context about the campus would be fantastic. It’s easy to miss out on important spots or history if you don’t know where to look. Plus, gamifying it with QR codes or badges would make it more engaging.
-
-Daniel: How do you currently explore or navigate the campus?
-
-Sebastian: Mostly by asking around or just wandering. There’s a campus map, but it’s not interactive, and it doesn’t tell you much beyond where buildings are located.
-
-Daniel: Who do you think would benefit most from a campus exploration app like this?
-
-Sebastian: Freshmen, exchange students, or anyone new to the campus. But even regular students might enjoy discovering hidden details and stories they weren’t aware of.
-
-Daniel: Lastly, let’s talk about managing personal finances. How big of a challenge is it for students to handle their finances and budgets effectively? Scale of 1 to 10?
-
-Sebastian: That’s definitely a 9. Most of us don’t have much experience with budgeting or tracking expenses.
-
-Daniel: What’s the most difficult part of managing your finances as a student?
-
-Sebastian: The hardest part is keeping track of all my expenses and making sure I don’t overspend. There are apps out there, but they can be complicated, and I usually give up after a few days.
-
-Daniel: Have you used any tools or apps for managing your budget? If so, what was your experience like?
-
-Sebastian: I’ve tried a few budgeting apps, but they’re either too detailed or not detailed enough. It’s hard to find one that fits a student’s lifestyle and needs. Plus, some of them don’t connect to my bank, so I have to input everything manually.
-
-Daniel: Who do you think would benefit the most from a simplified personal finance app designed specifically for students?
-
-Sebastian: All students, really. Especially those living away from home for the first time or handling their own finances. It could also help students who receive scholarships or financial aid to manage their money better.
+[Interview.txt](https://github.com/user-attachments/files/16631081/Interview.txt)
 
 The following table contains information that was obtained from the interview:
 
