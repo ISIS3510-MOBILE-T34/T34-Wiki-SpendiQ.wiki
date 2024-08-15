@@ -25,6 +25,15 @@ As a team, we wrote some notes with our thoughts on different ideas that we foun
 
 ### Results and Insights: Daniel Clavijo
 
+The following table contains information that was obtained from the interview:
+
+|Problem Number | What? | How? | Why? | Who? | Insight |
+|--------------|-------|------|------|------|---------|
+|1|   |  |  |  |  |
+|2|   |  |  |  |  |
+|3|   |  |  |  |  |
+|4|   |  |  |  |  |
+
 ### Results and Insights: Jose Florez
 
 ### Results and Insights: Juan Diego Ortega 
