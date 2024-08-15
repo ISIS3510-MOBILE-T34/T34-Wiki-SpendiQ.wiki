@@ -2,14 +2,16 @@
 
 ## Activity Statements
 [MS2-O1](https://bloqueneon.uniandes.edu.co/content/enforced/291256-UN_202420_ISIS3510_I/1_RECURSOS_DE_CONTENIDO/Sprint%201/MS2/MS2-O1.pdf?ou=291256)
+<br/>
+[MS2-Deliverable](https://github.com/user-attachments/files/16630096/MS2-Activity.description.pdf)
+
 
 ## 1. Padlet participation 
 
+
 As a team, we wrote some notes with our thoughts on different ideas that we found in the padlet. This is an example:
-
-<img src="https://github.com/user-attachments/assets/d0278bdd-cdb1-42b1-90d5-edd9b9f6cc02" alt="Wiki BK img" width="200px" height="600px">
-<img src="https://github.com/user-attachments/assets/e7f486cf-3b6a-4c3b-b1b7-d9ef46db314f" alt="Wiki BK img")>
-
+<br/>
+[[Participation Screenshots]]
 
 ## **2. List of 4 problems which interested us the most **
 
