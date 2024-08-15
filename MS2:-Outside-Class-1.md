@@ -13,7 +13,7 @@ As a team, we wrote some notes with our thoughts on different ideas that we foun
 ## **2. List of 4 problems which interested us the most**
 
 1. **Study Planning Tool with Pensum Tracker** 
-2. **Shared Calendar with Journaling** There are a lot of different places for eating breakfast, lunch, snacks, desserts or drink some coffee around the university. But, is there a place where to find the diverse offer? The answer is sadly negative. This hinders the possibility of people to know new places, prevents the gastronomic offer diversification and obstructs the growth of establishments with potential
+2. **Shared Calendar with Journaling**
 3. **Campus Interactive Map Application:** Newcomers to the campus usually have difficulties getting around it and knowing where to go to have lunch/coffee or finding nice places to study
 4. **Personal Finance and Budgeting System**
 
