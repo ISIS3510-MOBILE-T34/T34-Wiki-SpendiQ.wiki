@@ -21,6 +21,6 @@ Following, there is a list of pages which make up the Index of contents for our 
 ## Sprint 1
 
 ### MS1
-### [[MS2: Outside Class 1]]
+### [[MS2: Outside Class Activities]]
 
 ## Sprint 2
