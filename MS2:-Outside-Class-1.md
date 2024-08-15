@@ -92,12 +92,12 @@ Sebastian: All students, really. Especially those living away from home for the 
 
 The following table contains information that was obtained from the interview:
 
-|Problem Number | What? | How? | Why? | Who? | Insight |
+|Problem Number | What? | Why? | How? | Who? | Insight |
 |--------------|-------|------|------|------|---------|
-|1|   |  |  |  |  |
-|2|   |  |  |  |  |
-|3|   |  |  |  |  |
-|4|   |  |  |  |  |
+|1| Students struggle to plan their semesters effectively, balancing required and elective courses.  | The complexity of managing prerequisites, balancing course difficulty, and optimizing the academic path makes it challenging for students to plan ahead. | A tool that helps students visualize their academic journey, prioritize courses, and balance their workload over the semesters. | New students, students with complicated schedules, and those switching majors or planning specific career paths. | Students need a structured and intuitive tool to plan their semesters, ensuring they can meet all requirements while optimizing their academic journey. |
+|2| Students find it difficult to coordinate events and tasks within groups, leading to scheduling conflicts and missed deadlines.  | Syncing different schedules, lack of integrated tools, and forgetting tasks or meetings are major challenges in group coordination and personal time management. | A shared calendar with reminders, group synchronization, and journaling features that provide a centralized platform for managing schedules and tasks. | Students involved in group work, clubs, or societies that require regular coordination. | A centralized and integrated tool can significantly improve time management and group coordination, reducing conflicts and enhancing productivity. |
+|3| New students struggle to navigate and fully explore the campus, missing out on historical and significant locations.  | The overwhelming size of the campus and lack of interactive resources make it difficult for new students to learn about important spots and the history of the university. | An app that provides real-time navigation, historical context, and interactive elements like QR codes and badges to encourage exploration. | Freshmen, exchange students, and anyone new to the campus, as well as regular students interested in learning more about the university. | An engaging and educational app can enhance the campus experience by making it easier to navigate and discover the rich history and hidden details of the university. |
+|4| Many students lack the knowledge and tools to effectively manage their finances and budgets.  | Existing budgeting apps are either too complicated or not tailored to a student’s needs, making it difficult for students to keep track of their expenses and maintain a budget. | A simplified finance app designed specifically for students, potentially connected to their bank accounts, with easy-to-use budgeting and expense tracking features. | All students, particularly those living away from home or handling their finances independently for the first time. | A student-focused finance app can provide the necessary tools to help students gain control over their finances, ensuring they can budget effectively and avoid overspending. |
 
 ### Results and Insights: Jose Florez
 
