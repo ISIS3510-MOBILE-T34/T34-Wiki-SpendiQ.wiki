@@ -1,17 +1,14 @@
 # MicroSprint 2: Outside Class Activities
 
 ## Activity Statements
-[MS2-O1](https://bloqueneon.uniandes.edu.co/content/enforced/291256-UN_202420_ISIS3510_I/1_RECURSOS_DE_CONTENIDO/Sprint%201/MS2/MS2-O1.pdf?ou=291256)
-<br/>
-[MS2-Deliverable](https://github.com/user-attachments/files/16630096/MS2-Activity.description.pdf)
+* [MS2-O1](https://bloqueneon.uniandes.edu.co/content/enforced/291256-UN_202420_ISIS3510_I/1_RECURSOS_DE_CONTENIDO/Sprint%201/MS2/MS2-O1.pdf?ou=291256)
+* [MS2-Deliverable](https://github.com/user-attachments/files/16630096/MS2-Activity.description.pdf)
 
 
 ## 1. Padlet participation 
-
-
 As a team, we wrote some notes with our thoughts on different ideas that we found in the padlet. This is an example:
 <br/>
-[[Participation Screenshots]]
+* [[Participation Screenshots]]
 
 ## **2. List of 4 problems which interested us the most **
 
