@@ -12,10 +12,10 @@ As a team, we wrote some notes with our thoughts on different ideas that we foun
 
 ## **2. List of 4 problems which interested us the most**
 
-1. **Campus Interactive Map Application:** Newcomers to the campus usually have difficulties getting around it and knowing where to go to have lunch/coffee or finding nice places to study
-2. **University gastronomic offer:** There are a lot of different places for eating breakfast, lunch, snacks, desserts or drink some coffee around the university. But, is there a place where to find the diverse offer? The answer is sadly negative. This hinders the possibility of people to know new places, prevents the gastronomic offer diversification and obstructs the growth of establishments with potential
-3. **Sustainable transport on a university campus:** The problem of sustainable transportation on a university campus is very common. Many universities have a high number of students, faculty, and staff who commute to and from campus daily, resulting in a large carbon footprint and traffic congestion
-4. **Green Campus:**  The lack of awareness and accessibility of sustainable resources and features on a university campus is a big problem. It presents some issues like difficulty in finding recycling and composting stations on campus, lack of knowledge about sustainable events and activities, limited access to local farmers markets and community gardens and difficulty in locating bike-sharing locations and green spaces. In addition, many universities host events and activities related to sustainability, but these may not be well-publicized, or students, staff and faculty may not be aware of them. This can lead to low participation in sustainable events and activities, which can impact the overall sustainability of the university. 
+1. **Study Planning Tool with Pensum Tracker** 
+2. **Shared Calendar with Journaling** There are a lot of different places for eating breakfast, lunch, snacks, desserts or drink some coffee around the university. But, is there a place where to find the diverse offer? The answer is sadly negative. This hinders the possibility of people to know new places, prevents the gastronomic offer diversification and obstructs the growth of establishments with potential
+3. **Campus Interactive Map Application:** Newcomers to the campus usually have difficulties getting around it and knowing where to go to have lunch/coffee or finding nice places to study
+4. **Personal Finance and Budgeting System**
 
 ## **3. Interview Results**
 
