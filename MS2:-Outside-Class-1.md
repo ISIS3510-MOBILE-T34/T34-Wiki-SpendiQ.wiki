@@ -25,7 +25,7 @@ As a team, we wrote some notes with our thoughts on different ideas that we foun
 
 ### Results and Insights: Daniel Clavijo
 
-### Interview Transcript:
+**Interview Transcript:**
 
 [Interview.txt](https://github.com/user-attachments/files/16631081/Interview.txt)
 
