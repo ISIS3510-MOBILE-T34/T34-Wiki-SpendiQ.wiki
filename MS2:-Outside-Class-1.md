@@ -10,14 +10,14 @@ As a team, we wrote some notes with our thoughts on different ideas that we foun
 <br/>
 * [[Participation Screenshots]]
 
-## **2. List of 4 problems which interested us the most **
+## 2. 4 Chosen problems from padlet
 
-1. **Study Planning Tool with Pensum Tracker** 
-2. **Shared Calendar with Journaling**
-3. **Campus Interactive Map Application:** Newcomers to the campus usually have difficulties getting around it and knowing where to go to have lunch/coffee or finding nice places to study
-4. **Personal Finance and Budgeting System**
+1. Study Planning Tool with Pensum Tracker
+2. Shared Calendar with Journaling
+3. Campus Interactive Map Application:Newcomers to the campus usually have difficulties getting around it and knowing where to go to have lunch/coffee or finding nice places to study
+4. Personal Finance and Budgeting System
 
-## **3. Interview Results**
+## 3. Interview Results
 
 (Each team member should do 1 interview, validating the Top 4 problems chosen, then write the results and minimum 4 insights here. The insights must follow the What-why-how method!)
 
@@ -122,12 +122,12 @@ I talked to him about each of the problems behind the 4 ideas that we chose from
 
 
 
-## **4. Journey Maps**
+## 4. Journey Maps
 
 (We should deliver 2 Journey Maps. Let's do one per sub-team)
 
 
-## **5. Brainstorming**
+## 5. Brainstorming
 
 
 
