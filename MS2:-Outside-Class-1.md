@@ -25,7 +25,7 @@ As a team, we wrote some notes with our thoughts on different ideas that we foun
 
 ### Results and Insights: Daniel Clavijo
 
-Interview Transcript:
+|Interview Transcript:|
 Daniel: First, let's talk about planning your semesters throughout your university career. On a scale of 1 to 10, how challenging do you find it to plan your semesters?
 
 Sebastian: I'd say it's about a 7. It's tough to keep track of all the requirements, prerequisites, and elective options.
