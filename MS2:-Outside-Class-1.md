@@ -10,7 +10,7 @@ As a team, we wrote some notes with our thoughts on different ideas that we foun
 <br/>
 * [[Participation Screenshots]]
 
-## 2. 4 Chosen problems from padlet
+## 2. Chosen problems from padlet
 
 1. Study Planning Tool with Pensum Tracker
 2. Shared Calendar with Journaling
