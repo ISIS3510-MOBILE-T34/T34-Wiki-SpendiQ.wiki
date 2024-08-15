@@ -1,4 +1,4 @@
-# ** MicroSprint 2: Outside Class Activities **
+# MicroSprint 2: Outside Class Activities
 
 ### **Information document:** [MS2-O1](https://bloqueneon.uniandes.edu.co/content/enforced/291256-UN_202420_ISIS3510_I/1_RECURSOS_DE_CONTENIDO/Sprint%201/MS2/MS2-O1.pdf?ou=291256)
 
