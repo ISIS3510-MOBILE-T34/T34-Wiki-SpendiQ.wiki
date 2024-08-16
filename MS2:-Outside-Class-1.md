@@ -66,7 +66,7 @@ The following table contains information that was obtained from the interview:
 
 ### Results and Insights: Nicolas Diaz Montana
 
-
+[Transcript_n.diaz9.pdf](https://github.com/user-attachments/files/16632760/Transcript_n.diaz9.pdf)
 
 | **Problem Number** | **What?** | **Why?** | **How?** | **Who?** | **Insight** |
 |-----------|-----------|----------|----------|----------|-------------|
@@ -95,6 +95,7 @@ I talked to him about each of the problems behind the 4 ideas that we chose from
 
 
 ## 5. Brainstorming
+
 
 
 
