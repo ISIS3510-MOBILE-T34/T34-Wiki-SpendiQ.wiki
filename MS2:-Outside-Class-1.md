@@ -47,21 +47,15 @@ The following table contains information that was obtained from the interview:
 
 **Interview Transcript - Santiago Castro:**
 
-[Interview_SantiagoCastro.txt](https://github.com/user-attachments/files/16631917/Interview_SantiagoCastro.txt)
+[Interview_SantiagoCastro.txt](https://github.com/user-attachments/files/16631992/Interview_SantiagoCastro.txt)
 
 **Interview Transcript - Alejandro Jaramillo:**
 
-[Interview_AlejandroJaramillo.txt](https://github.com/user-attachments/files/16631918/Interview_AlejandroJaramillo.txt)
+[Interview_AlejandroJaramillo.txt](https://github.com/user-attachments/files/16631991/Interview_AlejandroJaramillo.txt)
 
-| Problem            | What?                                               | How?                                               | Why?                                                              | Insight                                                                                  |
-|--------------------|-----------------------------------------------------|---------------------------------------------------|-------------------------------------------------------------------|------------------------------------------------------------------------------------------|
-| 1. Study Planning  | Difficulty tracking academic progress and planning courses | Excel, Google Calendar, manual tracking           | Complex prerequisites, scheduling conflicts, course difficulty    | Need for an integrated tool to visualize and optimize academic journey                   |
-| 2. Shared Calendar | Challenges in group schedule coordination           | Shared Google Calendars, WhatsApp updates         | Message overload, lack of centralized system                      | Desire for a streamlined, real-time scheduling solution with notifications                |
-| 3. Campus Navigation | Struggle to navigate campus and find locations      | Asking others, online resources, campus signs     | Unclear signage, overwhelming campus size                         | Interest in an interactive, educational tool for campus exploration                       |
-| 4. Personal Finance | Difficulty managing finances and tracking expenses | Bank apps, budgeting apps, manual logging         | Distractions, busy schedules, inconsistent tracking               | Need for a simple, student-focused finance app with automated tracking                    |
+
 
 ![Entrevista_SantiagoCastro_AlejandroJaramillo](https://github.com/user-attachments/assets/d5eebb5f-fd6c-43a6-a6f8-26ec7b9530d3)
-
 
 ### Results and Insights: Juan Diego Ortega 
 
