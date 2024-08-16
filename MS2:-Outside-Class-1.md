@@ -23,6 +23,9 @@ As a team, we wrote some notes with our thoughts on different ideas that we foun
 
 ### Results and Insights: Juan David Salguero
 [Interview's Transcription](https://github.com/ISIS3510-MOBILE-T34/T34-Wiki/wiki/Interview's-Transcription)
+|Problem Number | What? | Why? | How? | Who? | Insight |
+|--------------|-------|------|------|------|---------|
+|1| Students struggle to plan their semesters effectively, balancing required and elective courses.  | The complexity of managing prerequisites, balancing course difficulty, and optimizing the academic path makes it challenging for students to plan ahead. | A tool that helps students visualize their academic journey, prioritize courses, and balance their workload over the semesters. | New students, students with complicated schedules, and those switching majors or planning specific career paths. | Students need a structured and intuitive tool to plan their semesters, ensuring they can meet all requirements while optimizing their academic journey. |
 
 ### Results and Insights: Daniel Clavijo
 
