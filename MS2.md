@@ -113,6 +113,7 @@ https://youtu.be/J76WhA6XpIQ
 
 ## 6. Brainstorming
 
+[brainstorm moviles.pdf](https://github.com/user-attachments/files/16642605/brainstorm.moviles.pdf)
 
 
 
