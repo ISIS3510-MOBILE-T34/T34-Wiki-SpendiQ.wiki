@@ -102,14 +102,17 @@ I talked to him about each of the problems behind the 4 ideas that we chose from
 |3| Despite the availability of sustainable transport options like bicycles, public transportation, and the potential for carpooling, many students, faculty, and staff still rely on single-occupancy vehicles to commute to campus, contributing to a large carbon footprint and heavy traffic | Students and staff often choose to drive alone because it's convenient and they lack knowledge or resources to use more sustainable options. There’s no unified platform that facilitates carpooling, ride-sharing, or access to real-time public transportation information | The absence of a coordinated system for sustainable transport makes it difficult for the university community to adopt greener commuting habits. This contributes to ongoing environmental issues and campus traffic problems | Consider Carlos, a faculty member who lives in a nearby neighborhood but drives to campus daily because he isn’t aware of any reliable carpooling options or doesn’t know where to rent a bicycle easily. He would be open to using more sustainable transport if it were more convenient and accessible | There’s a strong opportunity to develop an app that supports carpooling, ride-sharing, and the use of bicycles or electric scooters on campus. By providing real-time information on public transport and integrating with local car-sharing services, the app could significantly reduce the university's carbon footprint and ease traffic congestion |
 |4| Students, faculty, and staff often struggle to find recycling and composting stations, bike-sharing locations, green spaces, and information about sustainability-related events and activities. This results in limited participation in sustainable initiatives and underuse of available resources | The problem persists because there is no centralized source of information that highlights where these sustainable features are located on campus or what sustainability events are happening. Many people are simply unaware of the resources available to them | The lack of accessible information on sustainability initiatives impacts the overall green efforts of the university. Without proper awareness, the community misses out on opportunities to engage in sustainable practices, reducing the overall impact of the university's green initiatives | Imagine Valeria, a student who really cares about the sustainability topic but finds it difficult to locate recycling bins or learn about upcoming green events on campus. She wishes there was an easy way to discover and participate in these activities as well as knowing more about the recycling strategy of Los Andes University | Developing an app that maps out sustainable features on campus and promotes green events could significantly enhance awareness and participation. This app could be a powerful tool to engage the university community in sustainability efforts, making it easier for everyone to contribute to a greener campus |
 
+## 4. Insights Video
 
+https://youtu.be/J76WhA6XpIQ
 
-## 4. Journey Maps
+## 5. Journey Maps
 
 (We should deliver 2 Journey Maps. Let's do one per sub-team)
 
 
-## 5. Brainstorming
+## 6. Brainstorming
+
 
 
 
