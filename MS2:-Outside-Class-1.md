@@ -22,7 +22,8 @@ As a team, we wrote some notes with our thoughts on different ideas that we foun
 (Each team member should do 1 interview, validating the Top 4 problems chosen, then write the results and minimum 4 insights here. The insights must follow the What-why-how method!)
 
 ### Results and Insights: Juan David Salguero
-[Interview's Transcription](https://github.com/ISIS3510-MOBILE-T34/T34-Wiki/wiki/Interview's-Transcription)
+[Pensum tracker- Transcript.pdf](https://github.com/user-attachments/files/16631386/Pensum.tracker-.Transcript.pdf)
+<br/>
 |Problem Number | What? | Why? | How? | Who? | Insight |
 |--------------|-------|------|------|------|---------|
 |1| Students struggle to plan their semesters effectively, balancing required and elective courses.  | The complexity of managing prerequisites, balancing course difficulty, and optimizing the academic path makes it challenging for students to plan ahead. | A tool that helps students visualize their academic journey, prioritize courses, and balance their workload over the semesters. | New students, students with complicated schedules, and those switching majors or planning specific career paths. | Students need a structured and intuitive tool to plan their semesters, ensuring they can meet all requirements while optimizing their academic journey. |
