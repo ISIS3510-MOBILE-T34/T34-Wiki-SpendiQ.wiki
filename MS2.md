@@ -59,6 +59,10 @@ The following table contains information that was obtained from the interview:
 
 [Interview_SantiagoCastro.txt](https://github.com/user-attachments/files/16631992/Interview_SantiagoCastro.txt)
 
+**Interview Transcript - Santiago Castro:**
+
+[![Interview summary - Santiago Castro](https://img.youtube.com/vi/YdOM--6jZXo/0.jpg)](https://www.youtube.com/watch?v=YdOM--6jZXo)
+
 **Interview Transcript - Alejandro Jaramillo:**
 
 [Interview_AlejandroJaramillo.txt](https://github.com/user-attachments/files/16631991/Interview_AlejandroJaramillo.txt)
