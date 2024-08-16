@@ -26,7 +26,7 @@ As a team, we wrote some notes with our thoughts on different ideas that we foun
 <br/>
 |Problem Number | What? | Why? | How? | Who? | Insight |
 |--------------|-------|------|------|------|---------|
-|1| Students struggle to plan their semesters effectively, balancing required and elective courses.  | The complexity of managing prerequisites, balancing course difficulty, and optimizing the academic path makes it challenging for students to plan ahead. | A tool that helps students visualize their academic journey, prioritize courses, and balance their workload over the semesters. | New students, students with complicated schedules, and those switching majors or planning specific career paths. | Students need a structured and intuitive tool to plan their semesters, ensuring they can meet all requirements while optimizing their academic journey. |
+|1| Students are trying to control and keep track of their pensum and semester progress. | They are trying to have precise information to make relevant and correct decisions for their academic future. | They try to keep track in different apps like notes or excel | Every student which wants to have better knowledge about their pensum and semester progress | Each semester can end up being very different in contrast to what was initially planned and adapting to those changes can ve very tedious. Not doing it can bring negative impact in academic life.|
 
 ### Results and Insights: Daniel Clavijo
 
