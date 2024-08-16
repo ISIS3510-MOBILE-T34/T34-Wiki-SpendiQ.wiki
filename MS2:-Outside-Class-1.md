@@ -22,7 +22,7 @@ As a team, we wrote some notes with our thoughts on different ideas that we foun
 (Each team member should do 1 interview, validating the Top 4 problems chosen, then write the results and minimum 4 insights here. The insights must follow the What-why-how method!)
 
 ### Results and Insights: Juan David Salguero
-[[Interview's Transcription]]
+[Interview's Transcription](https://github.com/ISIS3510-MOBILE-T34/T34-Wiki/wiki/Interview's-Transcription)
 
 ### Results and Insights: Daniel Clavijo
 
