@@ -29,11 +29,13 @@ As a team, we wrote some notes with our thoughts on different ideas that we foun
 |1| Students are trying to control and keep track of their pensum and semester progress. | They are trying to have precise information to make relevant and correct decisions for their academic future. | They try to keep track in different apps like notes or excel | Every student which wants to have better knowledge about their pensum and semester progress | Each semester can end up being very different in contrast to what was initially planned and adapting to those changes can ve very tedious. Not doing it can bring negative impact in academic life.|
 <br/>
 [Personal finances transcript.pdf](https://github.com/user-attachments/files/16638362/Personal.finances.transcript.pdf)
+<br/>
 |Problem Number | What? | Why? | How? | Who? | Insight |
 |--------------|-------|------|------|------|---------|
 |1| People are trying to log their transactions and create budgets| They are trying to be aware of their money flows so they can make correct and beneficial decisions.| They try to keep track in spreadsheets and register their incomes and outcomes. | Every person who wants to improve their awareness over their money | Although a lot of people want to take better financial decision our society has never thought us how we should manage and track money, specially when we just start making it.|
 <br/>
 [Shared calendar transcript .pdf](https://github.com/user-attachments/files/16638431/Shared.calendar.transcript.pdf)
+<br/>
 |Problem Number | What? | Why? | How? | Who? | Insight |
 |--------------|-------|------|------|------|---------|
 |1| People are trying to organize their time and schedules| They are trying to be aware of their money flows so they can make correct and beneficial decisions.| They try to keep track in spreadsheets and register their incomes and outcomes. | Every person who wants to improve their awareness over their money | Although a lot of people want to take better financial decision our society has never thought us how we should manage and track money, specially when we just start making it.|
