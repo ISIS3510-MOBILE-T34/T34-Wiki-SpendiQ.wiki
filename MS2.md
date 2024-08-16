@@ -74,6 +74,10 @@ The following table contains information that was obtained from the interview:
 
 ### Results and Insights: Juan Diego Ortega 
 [Interview Audios](https://uniandes-my.sharepoint.com/:f:/g/personal/j_ortegam_uniandes_edu_co/Em9-See1-EJHmbmPie85kCoB4l5oGEAtcu-6pOgz6d2LVg?e=Wit56J)
+|Problem Number | What? | Why? | How? | Who? | Insight |
+|--------------|-------|------|------|------|---------|
+|3| WIP |WIP |WIP | WIP | WIP|
+|4| WIP |WIP |WIP | WIP | WIP|
 
 ### Results and Insights: Nicolas Diaz Montana
 
