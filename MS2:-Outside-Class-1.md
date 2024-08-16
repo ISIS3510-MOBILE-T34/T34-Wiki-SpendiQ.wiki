@@ -45,6 +45,24 @@ The following table contains information that was obtained from the interview:
 
 ### Results and Insights: Jose Florez
 
+**Interview Transcript - Santiago Castro:**
+
+[Interview_SantiagoCastro.txt](https://github.com/user-attachments/files/16631917/Interview_SantiagoCastro.txt)
+
+**Interview Transcript - Alejandro Jaramillo:**
+
+[Interview_AlejandroJaramillo.txt](https://github.com/user-attachments/files/16631918/Interview_AlejandroJaramillo.txt)
+
+| Problem Number | What? | Why? | How? | Who? | Insight |
+|----------------|-------|------|------|------|---------|
+| 1              | Students struggle to track their academic progress and manage course prerequisites effectively. | Scheduling conflicts, unexpected assignments, and managing prerequisites make it challenging to stay on top of academic workload. | A tool that integrates course tracking, prerequisites management, and scheduling, with features to prioritize tasks based on deadlines and complexity. | Independent students, students with heavy course loads, and those seeking to optimize their academic performance. | Students require a tool that offers a comprehensive overview of their academic progress, helping them manage tasks efficiently and plan their semesters better. |
+| 2              | Families and groups struggle to manage and coordinate schedules effectively, leading to conflicts. | Important schedule changes can get lost in group chats, causing confusion, or are forgotten, leading to missed updates and overlapping plans. | A shared calendar app that integrates messaging, sends notifications, and updates schedules in real-time, ensuring everyone stays informed. | Family members, project teams, and group leaders responsible for managing and coordinating events. | A streamlined, integrated tool could reduce confusion caused by multiple communication channels and improve coordination within groups, enhancing productivity and reducing scheduling conflicts. |
+| 3              | New students struggle with campus navigation, though some find the layout intuitive after a short period. | Initial unfamiliarity with the campus can cause confusion, but this is quickly resolved as students become more familiar with the environment. | An interactive map app that provides real-time navigation, but tailored towards new students who need additional guidance in their first few weeks. | Freshmen, transfer students, and visitors who are new to the campus layout. | While navigation apps can be helpful for newcomers, they may not be necessary for everyone. A more focused tool for those unfamiliar with the campus would be more valuable. |
+| 4              | Students manage their finances using bank apps but may seek better tools for comprehensive financial management. | Forgetting to log expenses or managing finances manually can be challenging, but automated bank apps help mitigate this. | A finance app that integrates with bank apps and offers enhanced features for budgeting, expense tracking, and financial planning. | Students who are already comfortable with digital financial tools but could benefit from additional planning features. | The need for a finance app exists, but it must offer significant added value beyond what existing bank apps provide to be considered useful. |
+
+![Entrevista_SantiagoCastro_AlejandroJaramillo](https://github.com/user-attachments/assets/d5eebb5f-fd6c-43a6-a6f8-26ec7b9530d3)
+
+
 ### Results and Insights: Juan Diego Ortega 
 
 ### Results and Insights: Nicolas Diaz Montana
