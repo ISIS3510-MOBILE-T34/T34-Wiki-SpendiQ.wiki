@@ -93,7 +93,9 @@ The following table contains information that was obtained from the interview:
 
 ### Results and Insights: Alonso Hernandez
 
-Link to the interview transcript: [Transcript - Interview to Santiago from Alonso](https://docs.google.com/document/d/1TdDFovwFiWeMMS5GoQJ_nd_DEgikECPqfNSAQrFiqd8/edit?usp=sharing)
+Link to the Interview Summary: [Interview Summary Audio](https://drive.google.com/file/d/1sRoQS6rfD_0elGhRw30sBxy1kb0wsAFl/view?usp=sharing)
+
+Link to the Interview Transcript: [Transcript - Interview to Santiago from Alonso](https://docs.google.com/document/d/1TdDFovwFiWeMMS5GoQJ_nd_DEgikECPqfNSAQrFiqd8/edit?usp=sharing)
 
 The following table contains information that was obtained from the interview with one of my university friends called Santiago Rodriguez who has been approximately 4 years studying in the engineering faculty.
 
