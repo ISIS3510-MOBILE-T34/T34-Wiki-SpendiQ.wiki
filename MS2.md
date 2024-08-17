@@ -76,7 +76,7 @@ The following table contains information that was obtained from the interview:
 [Interview Audios](https://uniandes-my.sharepoint.com/:f:/g/personal/j_ortegam_uniandes_edu_co/Em9-See1-EJHmbmPie85kCoB4l5oGEAtcu-6pOgz6d2LVg?e=Wit56J)
 |Problem Number | What? | Why? | How? | Who? | Insight |
 |--------------|-------|------|------|------|---------|
-|3| College students and employees have some difficulty organizing their income and prioritizing their expenses. |WIP |WIP | WIP | WIP|
+|3| College students and employees have some difficulty organizing their income and prioritizing their expenses. |There is a lack of record keeping in day-to-day transactions, so that, at the end of the month, part of the money is not used for savings or investment. There is also a lack of control at the time of spending and distributing funds. |This problem directly affects people's quality of life. Many times, being already in the red at the end of the month, people tend to skip daily meals or even start borrowing money, completely eliminating the concept of saving.| Mainly employees, due to the freedom they have because of their salary. Also, university students who receive an allowance or some type of financial support. | WIP|
 |4| WIP |WIP |WIP | WIP | WIP|
 
 ### Results and Insights: Nicolas Diaz Montana
