@@ -25,7 +25,7 @@ Following, there is a list of pages which make up the Index of contents for our 
 | 1      | Alonso Hernández Tavera | f.hernandezt@uniandes.edu  | 202012367   |
 | 2      | Juan Diego Medina   |  j.ortegam@uniandes.edu.co  |    |
 | 3      | Juan David Salguero        |  j.salguero@uniandes.edu.co   |    |
-| 4      | Jose David Florez    |    jd.florezr1@uniandes.edu.co   |     |
+| 4      | Jose David Florez    |    jd.florezr1@uniandes.edu.co   |  202121507   |
 | 5      | Daniel Clavijo    |  d.clavijog@uniandes.edu.co   |     |
 | 6      | Nicolás Diaz Montaña     |  n.diaz9@uniandes.edu.co  |    |
 
