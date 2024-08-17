@@ -118,6 +118,9 @@ https://youtu.be/J76WhA6XpIQ
 
 ![JM-1](https://github.com/user-attachments/assets/e6c62077-18ee-40a5-93ec-c24d4bcd2587)
 
+### **5.2 Journey Map for the "Personal Finances Support" App Idea**
+
+![Journey Map #1](https://github.com/user-attachments/assets/8cec7782-88da-44a1-b2d3-ff9da6602856)
 
 
 ## 6. Brainstorming
