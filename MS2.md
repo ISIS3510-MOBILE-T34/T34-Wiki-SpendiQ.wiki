@@ -106,13 +106,16 @@ I talked to him about each of the problems behind the 4 ideas that we chose from
 | 3 | Students often struggle to navigate the large and complex campus, making it difficult to find essential locations such as places to eat, study spots, or specific buildings, and many students also want to learn about the university's history but lack a motivating way to do so. | The campus is extensive and continues to grow, but the maps and navigation aids provided are often outdated, lacking detail, or not easily accessible. Additionally, there are few engaging resources that combine navigation with historical information, leaving students with limited means to explore and appreciate the campus's rich history. | Without a good navigation tool and a motivating way to learn about the campus history, students may miss out on valuable resources and opportunities for cultural enrichment. This can add unnecessary stress during their adjustment period and diminish their connection to the university's heritage. | This problem affects students in both their first and last semesters—first semesters struggle with basic navigation and finding essential locations, while last semesters, who might be more interested in the university's history, lack engaging ways to explore it. Visitors and faculty can also benefit from better navigation and historical insights. | Developing an interactive campus map application that not only provides real-time updates and detailed information about buildings, dining options, and study spots, but also integrates historical facts and stories in an engaging way, could significantly enhance the campus experience. This tool would help students and staff make the most of the campus’s offerings, fostering a more connected and informed university community while also promoting an appreciation of the university's history |
 | 4 | Many people want to manage their finances better but struggle to consistently use personal finance and budgeting tools, often abandoning them after failing to log every transaction. | Most existing finance apps require users to manually input each transaction, which is not practical for everyone, especially for those with busy lifestyles. The effort required to keep these apps updated can lead to users forgetting or neglecting to log transactions, resulting in incomplete financial records that render the tools ineffective | Without accurate and up-to-date financial records, users find it difficult to stick to budgets, track spending, or achieve their savings goals. This can lead to overspending, financial stress, and ultimately, the abandonment of budgeting altogether, especially for students who are often on tight budgets | This issue is common among students and young professionals who may not have established strong financial habits yet. It also affects anyone who struggles with the discipline required to maintain manual finance records, making them more vulnerable to financial mismanagement. | A personal finance system that automates transaction tracking or significantly simplifies the logging process would be a valuable tool for users. Such a system could help individuals maintain better control over their finances, reduce the burden of manual entry, and encourage consistent use, leading to more effective budgeting and financial planning |
 
-## 4. Insights Video
+## **4. Insights Video**
 
 https://youtu.be/J76WhA6XpIQ
 
-## 5. Journey Maps
+## **5. Journey Maps**
 
-(We should deliver 2 Journey Maps. Let's do one per sub-team)
+### **5.1 Journey Map for the "Campus Explora" App Idea**
+
+![JM-1](https://github.com/user-attachments/assets/e6c62077-18ee-40a5-93ec-c24d4bcd2587)
+
 
 
 ## 6. Brainstorming
