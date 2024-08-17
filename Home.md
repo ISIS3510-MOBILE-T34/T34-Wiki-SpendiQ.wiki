@@ -1,4 +1,4 @@
-## Welcome to the Team 34's Wiki for the Mobile Apps Development Course in Los Andes University, Bogotá!
+## Welcome to the Team 34's Wiki for the Mobile Apps Development Course in Los Andes University, Bogotá.
 
 <table>
   <tr>
