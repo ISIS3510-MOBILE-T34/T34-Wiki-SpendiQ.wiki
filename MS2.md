@@ -93,7 +93,9 @@ The following table contains information that was obtained from the interview:
 
 ### Results and Insights: Alonso Hernandez
 
-The following table contains information that was obtained from the interview with one of my university friend who has been approximately 4 years studying in the engineering faculty.
+Link to the interview transcript: 
+
+The following table contains information that was obtained from the interview with one of my university friends called Santiago Rodriguez who has been approximately 4 years studying in the engineering faculty.
 
 I talked to him about each of the problems behind the 4 ideas that we chose from the Padlet. I completed this table with information from my interview.
 
