@@ -124,7 +124,7 @@ https://youtu.be/J76WhA6XpIQ
 
 ## 7. Prototipo - Personal Finance and Budgeting System
 
-[Prototype: Personal Finance and Budgeting App](https://docs.google.com/presentation/d/1RUaJ2H-62E_cQ3esuXaJvfhWiPpJLVUV21zoX1Rdnj8/edit?usp=sharing)
+**Visualización del Prototipo en Slides: ** [Prototype: Personal Finance and Budgeting App](https://docs.google.com/presentation/d/1RUaJ2H-62E_cQ3esuXaJvfhWiPpJLVUV21zoX1Rdnj8/edit?usp=sharing)
 
 ![image](https://github.com/user-attachments/assets/559616aa-6312-47a0-98db-55975af91ad5)
 
