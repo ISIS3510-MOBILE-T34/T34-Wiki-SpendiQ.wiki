@@ -124,7 +124,7 @@ https://youtu.be/J76WhA6XpIQ
 
 [brainstorm moviles.pdf](https://github.com/user-attachments/files/16642605/brainstorm.moviles.pdf)
 
-## 7. Prototipo - Personal Finance and Budgeting System
+## 7. Prototype- Personal Finance and Budgeting System
 
 **Visualización del Prototipo en Slides:** [Prototype: Personal Finance and Budgeting App](https://docs.google.com/presentation/d/1RUaJ2H-62E_cQ3esuXaJvfhWiPpJLVUV21zoX1Rdnj8/edit?usp=sharing)
 
@@ -135,4 +135,35 @@ https://youtu.be/J76WhA6XpIQ
 ![image](https://github.com/user-attachments/assets/2a3a38b8-9065-4eb8-9aab-c19b596862a5)
 
 
+## **8. Video: Prototype Description Based on the Brainstorming**
 
+
+### **Evidence of the Participation of each team member in the Brainstorming Process**
+
+After class number 1 in week 1, the team created a google docs in order for each of the 6 members to write ideas (diverging method) related to a Campus App or Sustainable App. This is the final version of that document:
+
+- [Brainstorming (First Edition) - Week 1](https://docs.google.com/document/d/1YUgGvxqao2zf3FWqHEQtpARLJb-U_RSc7qHeyYhrey4/edit?usp=sharing)
+
+After each member wrote their ideas, we organized a google meets meeting in order to explain them, discuss them, clarify them, and finally chose the TOP 1 best idea from each person. The best ideas appear highlighted.
+
+These are some screenshots that the team took from that meeting which was in WEEK 1:
+
+![image](https://github.com/user-attachments/assets/9f9db350-d93d-455a-b097-0a2ddfa99bc1)
+
+![image](https://github.com/user-attachments/assets/d5292e7e-1d6d-41d8-9ab8-ac12d85e52d6)
+
+And this is the proof that shows that the document was created after the first class on week 1:
+
+![image](https://github.com/user-attachments/assets/e99999b7-f918-4d6b-8226-1a8fdb67ce6f)
+
+In addition, after choosing the TOP 4 ideas, we discussed in the class in order to get the TOP 2 ideas. Then, we explained in more details the way we imagined the app. With this information we build the final version of the Brainstorm, which can be found above.
+
+These are some evidences of that participation:
+
+![image](https://github.com/user-attachments/assets/dad54cbf-5055-4b6c-b1b4-97a0cc175ce4)
+
+_**(Aportes de Juan Diego Medina)**_
+
+![image](https://github.com/user-attachments/assets/614a49f4-6e1c-480a-a24c-3c57acb624a8)
+
+_**(Aportes de Alonso Hernandez)**_
