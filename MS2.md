@@ -76,7 +76,7 @@ The following table contains information that was obtained from the interview:
 [Interview Audios](https://uniandes-my.sharepoint.com/:f:/g/personal/j_ortegam_uniandes_edu_co/Em9-See1-EJHmbmPie85kCoB4l5oGEAtcu-6pOgz6d2LVg?e=Wit56J)
 |Problem Number | What? | Why? | How? | Who? | Insight |
 |--------------|-------|------|------|------|---------|
-|3| WIP |WIP |WIP | WIP | WIP|
+|3| College students and employees have some difficulty organizing their income and prioritizing their expenses. |WIP |WIP | WIP | WIP|
 |4| WIP |WIP |WIP | WIP | WIP|
 
 ### Results and Insights: Nicolas Diaz Montana
