@@ -124,23 +124,13 @@ https://youtu.be/J76WhA6XpIQ
 
 ## 7. Prototipo - Personal Finance and Budgeting System
 
-![home](https://github.com/user-attachments/assets/89631c55-9cbb-41e6-8d8d-58b8e63b7809)
+[Prototype: Personal Finance and Budgeting App](https://docs.google.com/presentation/d/1RUaJ2H-62E_cQ3esuXaJvfhWiPpJLVUV21zoX1Rdnj8/edit?usp=sharing)
 
-![signin](https://github.com/user-attachments/assets/ed3b8a06-2afe-49bf-9871-e80b343ce7c0)
+![image](https://github.com/user-attachments/assets/559616aa-6312-47a0-98db-55975af91ad5)
 
-![signup](https://github.com/user-attachments/assets/efaa7c83-ecd9-4cff-8c4a-0dcfc0b35c91)
+![image](https://github.com/user-attachments/assets/d0a7d2c5-d0e9-43a0-8692-5a32ed367143)
 
-![transaction](https://github.com/user-attachments/assets/6ede54ff-0f5a-47af-9c90-9514f8ff15e2)
-
-![statistics](https://github.com/user-attachments/assets/58522a62-e425-477c-aab4-0e23aaa8ad15)
-
-![settings](https://github.com/user-attachments/assets/679e6365-ce67-4f94-8436-9f5c7ce5867b)
-
-![profile](https://github.com/user-attachments/assets/4c3edb01-bcb2-449c-b6e5-fac6c2e3e098)
-
-![edit_profile](https://github.com/user-attachments/assets/3f13aa6d-3429-4ad1-afff-14ac5a0ee069)
-
-![language](https://github.com/user-attachments/assets/d9432441-999c-4712-b6a7-18cd1d1e3219)
+![image](https://github.com/user-attachments/assets/2a3a38b8-9065-4eb8-9aab-c19b596862a5)
 
 
 
