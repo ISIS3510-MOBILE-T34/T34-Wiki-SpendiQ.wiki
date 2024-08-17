@@ -30,7 +30,7 @@ Following, there is a list of pages which make up the Index of contents for our 
 | 6      | Nicolás Diaz Montaña     |  n.diaz9@uniandes.edu.co  |    |
 
 
-## Sprint 1
+## Sprint 1: Mobile App Topic Definition and Design Thinking Approach Application
 
 ### [[MS1]]
 ### [[MS2]]
