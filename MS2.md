@@ -115,6 +115,12 @@ https://youtu.be/J76WhA6XpIQ
 
 [brainstorm moviles.pdf](https://github.com/user-attachments/files/16642605/brainstorm.moviles.pdf)
 
+## 7. Prototipo baja fidelidad
+![1](https://github.com/user-attachments/assets/d0492f01-5305-4470-8420-e4a5f7813f48)
+
+![2](https://github.com/user-attachments/assets/14cc91d3-af3a-4583-89db-f36d1cc4d3ac)
+
+![3](https://github.com/user-attachments/assets/fd0cc62a-605c-415d-9911-13867c42b2b3)
 
 
 
