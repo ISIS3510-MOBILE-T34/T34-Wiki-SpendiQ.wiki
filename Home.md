@@ -22,7 +22,7 @@ Following, there is a list of pages which make up the Index of contents for our 
 ## Team members
 | Number | Name              | E-mail                 | Uniandes Code |
 |--------|-------------------|------------------------|---------------|
-| 1      | Alonso Hernández Tavera | f.hernandezt@uniandes.edu  | 202012367   |
+| 1      | Alonso Hernández| f.hernandezt@uniandes.edu  | 202012367   |
 | 2      | Daniel Clavijo    |  d.clavijog@uniandes.edu.co   |     |
 | 3      | Juan Diego Ortega|  j.ortegam@uniandes.edu.co  |   202014624 |
 | 4      | Juan David Salguero        |  j.salguero@uniandes.edu.co   |    |
