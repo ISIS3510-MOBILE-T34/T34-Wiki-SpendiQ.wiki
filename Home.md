@@ -27,7 +27,7 @@ Following, there is a list of pages which make up the Index of contents for our 
 | 3      | Juan Diego Ortega|  j.ortegam@uniandes.edu.co  |   202014624 |
 | 4      | Juan David Salguero        |  j.salguero@uniandes.edu.co   |    |
 | 5      | Jose David Florez    |    jd.florezr1@uniandes.edu.co   |  202121507   |
-| 6      | Nicolás Diaz Montaña     |  n.diaz9@uniandes.edu.co  |    |
+| 6      | Nicolás Diaz Montaña     |  n.diaz9@uniandes.edu.co  |  202021006  |
 
 
 ## Sprint 1: Topic Definition and Design Thinking
