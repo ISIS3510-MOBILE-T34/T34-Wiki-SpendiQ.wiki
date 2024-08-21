@@ -17,7 +17,12 @@ As a team, we wrote some notes with our thoughts on different ideas that we foun
 3. **Campus Interactive Map Application:** Newcomers to the campus usually have difficulties getting around it and knowing where to go to have lunch/coffee or finding nice places to study.
 4. **Personal Finance and Budgeting System:** People often want to improve or track their finances but the actual tools might no be enough because is usual to forget logging every transaction manually and that leads to abandoning the tool.
 
-## 3. Interview Results
+## 3.1 Interview Structure
+- Introduction
+- Interview Questions
+- Conclusion
+
+## 3.2 Interview Results
 
 (Each team member should do 1 interview, validating the Top 4 problems chosen, then write the results and minimum 4 insights here. The insights must follow the What-why-how method!)
 
