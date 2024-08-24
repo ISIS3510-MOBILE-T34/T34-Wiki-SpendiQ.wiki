@@ -145,3 +145,12 @@ Made by: Nicolas Diaz Montana
 
 ## 5. Description of the solution
 
+Our innovative mobile application aims to revolutionize personal finance management by leveraging automation, context-aware systems, and data analytics to enhance users' financial awareness and decision-making processes. At its core, the app utilizes Natural Language Processing (NLP) to analyze native text messages from banks, automatically categorizing and logging transactions while respecting user privacy and working within the limitations of current banking notification systems. This automation eliminates the need for manual input, making financial tracking effortless for users. The app goes beyond simple transaction recording by employing the device's GPS to track user location, correlating spending patterns with geographical data to provide real-time, location-based financial awareness notifications. By analyzing the user's financial habits and transaction history, the app generates tailored advice and offers actionable insights for better money management, effectively serving as a personal financial advisor in the user's pocket. To ensure robust data processing and analysis, the app utilizes the device's internal sensors for data collection and implements secure backend systems, prioritizing data security and user privacy throughout the process. All of this powerful functionality is presented through a user-friendly interface designed for intuitive navigation and easy comprehension of financial data, complete with visualizations of spending patterns and financial health indicators, as well as clear, actionable notifications and alerts.
+
+** Technical Implementation: **
+- iOS version developed in Swift
+- Android version developed in Kotlin
+- Backend systems for data processing and machine learning algorithms
+
+Our Minimum Viable Product (MVP) will demonstrate the core functionality of automated transaction recording, basic context-aware notifications, and initial personalized insights. This MVP will serve as a proof of concept, showcasing the potential for revolutionizing personal finance management through smart, context-aware technology.
+By automating tedious tasks and providing context-based insights, our application aims to empower users to make more informed financial decisions, ultimately leading to improved financial health and reduced stress around money management.
