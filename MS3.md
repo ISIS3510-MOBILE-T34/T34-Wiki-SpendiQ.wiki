@@ -122,6 +122,9 @@ Made by: Nicolás Diaz
 
 Made by: Alonso Hernandez Tavera
 
+![image](https://github.com/user-attachments/assets/f53cc989-5302-42ab-af82-c89332467784)
+
+
 
 ## 4. Personas profiles
 
