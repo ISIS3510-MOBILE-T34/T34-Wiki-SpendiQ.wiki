@@ -14,7 +14,7 @@ For the second version of our Brainstorming process, we once again proposed new 
 
 Now, we will explain how we implemented both steps of this strategy during our Brainstorm process and Final idea selection:
 
-## **1. Divergence Step**
+### **1. Divergence Step**
 
 We created a Microsoft Whiteboard to 
 
