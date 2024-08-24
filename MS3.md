@@ -50,6 +50,8 @@ Each member identified with a different note color, and the final Whiteboard can
 
 [Convergence Step: Whiteboard to Explore Potential Features of TOP 4 ideas](https://uniandes-my.sharepoint.com/:wb:/g/personal/j_ortegam_uniandes_edu_co/EYIE8uRNNiBPo_4FmupNdxUBWCchOKiIINtq7yzdxwO15A?e=9ropGe)
 
+### Final Decision Process
+
 After having expanded the potential features of each idea, the team had a face to face meeting during one class activity and set the goal to define the final idea for the mobile apps using again the Convergence Method explained in the course. For that, we used **the following complementary strategy**:
 
 1. As having a **clear Context Aware System (CAS) and clear potential Smart Features is key for the App idea we had to choose**, the team began thinking in possible features inside the ideas which could include them.
