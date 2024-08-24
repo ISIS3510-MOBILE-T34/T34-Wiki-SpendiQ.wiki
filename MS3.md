@@ -31,7 +31,7 @@ And here is an evidence of that meeting we had to review all the divergent ideas
 
 After having all the ideas, we met remotely to explain our own ideas to all the team, propose important questions to solve for each one and also for choosing the top 1 best idea from each member. At this point,** we were Applying the Convergence step**, because we reviewed all the diverse ideas in the meeting and within our comments, we mentioned details related to the four categories proposed by the course: 1. Long shot, 2. Most likely to delight, 3. The darling and 4. The most rational:
 
-<img src="https://github.com/user-attachments/assets/d8bbd74e-9482-424f-bcb9-a64d7e603ffe" width="400" height="300">
+<img src="https://github.com/user-attachments/assets/d8bbd74e-9482-424f-bcb9-a64d7e603ffe" width="500" height="300">
 
 The ideas that we considered inside the group of **Most likely to delight** were those TOP 1 ideas from each team member. 
 
