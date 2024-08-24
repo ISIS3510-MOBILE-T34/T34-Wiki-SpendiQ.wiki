@@ -16,6 +16,10 @@ Now, we will explain how we implemented both steps of this strategy during our B
 
 ### **1. Divergence Step**
 
+a. First, we proposed a big set of diverse ideas (each member thought in at least 3 ideas) which had very different focus between them. Those ideas were described by the team in the following document:
+
+
+
 We created a Microsoft Whiteboard to 
 
 
