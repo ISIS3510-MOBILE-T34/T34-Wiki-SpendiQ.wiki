@@ -124,8 +124,12 @@ Made by: Alonso Hernandez Tavera
 
 
 ## 4. Personas profiles
+
 ### **1. Sofía Chavez: Young Professional** 
+
 ![Persona](https://github.com/user-attachments/assets/84651316-7c01-4965-83d1-df629f81f66f)
+
+Made by: Daniel Clavijo and Juan David Salguero
 
 
 ## 5. Description of the solution
