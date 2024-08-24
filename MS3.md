@@ -137,6 +137,11 @@ Made by: Daniel Clavijo and Juan David Salguero
 
 Made by: Jose David Florez Ruiz
 
+### **2. Tim Wolfe: Student** 
+
+![Persona3](https://github.com/user-attachments/assets/8a14bc2b-5393-44df-aca1-9c42d6ddbe9d)
+
+Made by: Nicolas Diaz Montana
 
 ## 5. Description of the solution
 
