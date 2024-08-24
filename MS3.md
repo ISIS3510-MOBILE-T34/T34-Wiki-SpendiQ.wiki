@@ -14,13 +14,15 @@ For the second version of our Brainstorming process, we once again proposed new 
 
 Now, we will explain how we implemented both steps of this strategy during our Brainstorm process and Final idea selection:
 
-### **1. Divergence Step**
+### **Divergence Step**
 
 First, we proposed a big set of diverse ideas (each member thought in at least 3 ideas) which had very different focus between them. Those ideas were described by the team in the following document:
 
 [Divergence Step: Many ideas from each Team member](https://docs.google.com/document/d/1YUgGvxqao2zf3FWqHEQtpARLJb-U_RSc7qHeyYhrey4/edit?usp=sharing)
 
-### **2. Convergence Step**
+## 2. Decision process
+
+### **Convergence Step**
 
 After having all the ideas, we met remotely to explain our own ideas to all the team, propose important questions to solve for each one and also for choosing the top 1 best idea from each member. At this point,** we were Applying the Convergence step**, because we reviewed all the diverse ideas in the meeting and within our comments, we mentioned details related to the four categories proposed by the course: 1. Long shot, 2. Most likely to delight, 3. The darling and 4. The most rational:
 
@@ -42,8 +44,6 @@ In order to review the potential of these final ideas for our mobile apps, we de
 Each member identified with a different note color, and the final Whiteboard can be seen in the following link:
 
 [Convergence Step: Whiteboard to Explore Potential Features of TOP 4 ideas](https://uniandes-my.sharepoint.com/:wb:/g/personal/j_ortegam_uniandes_edu_co/EYIE8uRNNiBPo_4FmupNdxUBWCchOKiIINtq7yzdxwO15A?e=9ropGe)
-
-## 2. Decision process
 
 ## 3. Empathy maps
 
