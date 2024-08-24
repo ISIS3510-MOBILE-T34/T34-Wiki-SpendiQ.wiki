@@ -128,6 +128,12 @@ Made by: Alonso Hernandez Tavera
 
 ## 4. Personas profiles
 
+After finishing the 5 empathy maps for the 5 prospective users identified by the team, we followed the Design Thinking process for understanding our potential users with the implementation of another tool called the "User Persona Profile".
+
+A User Persona Profile is the abstraction of a set of characteristics and behaviors identified in different prospective users of a solution. Personas are like stereotypes built of people that manage to closely identify a part of the population to which we dedicate our mobile application.
+
+In our case, we chose to create 3 different personas (working in pairs of two people), they correspond to the following profiles:
+
 ### **1. Sofía Chavez: Young Professional** 
 
 ![Persona](https://github.com/user-attachments/assets/84651316-7c01-4965-83d1-df629f81f66f)
@@ -138,13 +144,13 @@ Made by: Daniel Clavijo and Juan David Salguero
 
 ![Persona Jeison](https://github.com/user-attachments/assets/dbe02a07-d6c4-43f1-a07b-20fe31284695)
 
-Made by: Jose David Florez Ruiz
+Made by: Jose David Florez Ruiz and Juan Diego Ortega
 
 ### **3. Tim Wolfe: Student** 
 
 ![Persona3](https://github.com/user-attachments/assets/8a14bc2b-5393-44df-aca1-9c42d6ddbe9d)
 
-Made by: Nicolas Diaz Montana
+Made by: Nicolas Diaz Montana and Alonso Hernandez Tavera
 
 ## 5. Description of the solution
 
