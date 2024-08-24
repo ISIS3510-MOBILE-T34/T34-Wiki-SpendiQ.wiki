@@ -41,7 +41,7 @@ In order to review the potential of these final ideas for our mobile apps, we de
 
 Each member identified with a different note color, and the final Whiteboard can be seen in the following link:
 
-[Whiteboard](https://uniandes-my.sharepoint.com/:wb:/g/personal/j_ortegam_uniandes_edu_co/EYIE8uRNNiBPo_4FmupNdxUBWCchOKiIINtq7yzdxwO15A?e=9ropGe)
+[Convergence Step: Whiteboard to Explore Potential Features of TOP 4 ideas](https://uniandes-my.sharepoint.com/:wb:/g/personal/j_ortegam_uniandes_edu_co/EYIE8uRNNiBPo_4FmupNdxUBWCchOKiIINtq7yzdxwO15A?e=9ropGe)
 
 ## 2. Decision process
 
