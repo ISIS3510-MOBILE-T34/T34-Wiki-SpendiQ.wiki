@@ -20,6 +20,11 @@ First, we proposed a big set of diverse ideas (each member thought in at least 3
 
 [Divergence Step: Many ideas from each Team member](https://docs.google.com/document/d/1YUgGvxqao2zf3FWqHEQtpARLJb-U_RSc7qHeyYhrey4/edit?usp=sharing)
 
+And here is an evidence of that meeting we had to review all the divergent ideas:
+
+<img src="https://github.com/user-attachments/assets/9c138f15-93d3-4766-8fee-cb1a93d489ea" width="600" height="500">
+
+
 ## 2. Decision process
 
 ### **Convergence Step**
