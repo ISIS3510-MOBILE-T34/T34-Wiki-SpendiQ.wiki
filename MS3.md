@@ -68,11 +68,34 @@ Evidence of this final convergence step is shown in the following pictures:
 
 ### **Final Decision Process Result:**
 
-The Team will work on a Mobile App for Android and iOS focused in a Machine-Assisted way of managing a person's Personal Finances
-
+The Team will work on a Mobile App for Android and iOS **focused in a Machine-Assisted way of managing a person's Personal Finances.**
 
 
 ## 3. Empathy maps
+
+Following our Design Thinking method implementation for our project, we switch focus on putting ourselves in our prospective users' shoes. For that end, a very good tool, which was introduced and explain the the course (The book and lessons), are the empathy maps.
+
+The empathy maps are a way of understanding the prospective users of our mobile app by thinking about the things they:
+
+1. Think
+2. See
+3. Feel
+4. Do
+
+But, before doing the actual maps, we thought in 5 prospective users that can find very useful our future **Assisted Personal Finances App**
+
+To achieve that, during a class, we asked the professor a question and he gave us very valuable information about financial apps, he said that the prospective users could be divided by:
+
+a. Age
+b. If they are from an Urban or Rural area
+
+According to that, we chose the following distribution:
+
+1. 3 Empathy maps about **young students from University who live in urban area** (the majority because we believe they will be people who use our app the most)
+2. 1 Empathy map about an **Older Adult**
+3. 1 Empathy map about a young person who lives in a **rural area of Colombia**
+
+As our app can potentially be used by any kind of person, we did this distribution. The results of the Empathy maps can be seen in the following images: 
 
 ## 4. Personas profiles
 
