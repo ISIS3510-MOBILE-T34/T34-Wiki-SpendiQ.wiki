@@ -22,7 +22,7 @@ First, we proposed a big set of diverse ideas (each member thought in at least 3
 
 And here is an evidence of that meeting we had to review all the divergent ideas:
 
-<img src="https://github.com/user-attachments/assets/9c138f15-93d3-4766-8fee-cb1a93d489ea" width="600" height="500">
+<img src="https://github.com/user-attachments/assets/9c138f15-93d3-4766-8fee-cb1a93d489ea" width="900" height="500">
 
 
 ## 2. Decision process
