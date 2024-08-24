@@ -62,6 +62,7 @@ After having expanded the potential features of each idea, the team had a face t
 
 Evidence of this final convergence step is shown in the following pictures:
 
+<img src="https://github.com/user-attachments/assets/e9d29c91-9156-482b-9257-c65c6509b8ef" width="900" height="700">
 
 
 ## 3. Empathy maps
