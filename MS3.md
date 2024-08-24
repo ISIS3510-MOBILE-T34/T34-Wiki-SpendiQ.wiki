@@ -131,9 +131,9 @@ Made by: Alonso Hernandez Tavera
 
 Made by: Daniel Clavijo and Juan David Salguero
 
-### **2. Santiago Castro: Student** 
+### **2. Jeison Rodriguez: Student** 
 
-![Persona Castro drawio](https://github.com/user-attachments/assets/dbe02a07-d6c4-43f1-a07b-20fe31284695)
+![Persona Jeison](https://github.com/user-attachments/assets/dbe02a07-d6c4-43f1-a07b-20fe31284695)
 
 Made by: Jose David Florez Ruiz
 
