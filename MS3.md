@@ -131,6 +131,12 @@ Made by: Alonso Hernandez Tavera
 
 Made by: Daniel Clavijo and Juan David Salguero
 
+### **2. Santiago Castro: Student** 
+
+![Persona Castro drawio](https://github.com/user-attachments/assets/dbe02a07-d6c4-43f1-a07b-20fe31284695)
+
+Made by: Jose David Florez Ruiz
+
 
 ## 5. Description of the solution
 
