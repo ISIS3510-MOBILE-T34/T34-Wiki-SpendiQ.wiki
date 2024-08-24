@@ -118,6 +118,8 @@ Made by: Nicolás Diaz
 
 ### **4. Jorge Ortega: Public Administrator** 
 
+![image](https://github.com/user-attachments/assets/22eca14e-c99c-4afd-b3bf-80db0da97d8f)
+
 ### **5. David Salazar: Rural Area Young Student** 
 
 Made by: Alonso Hernandez Tavera
