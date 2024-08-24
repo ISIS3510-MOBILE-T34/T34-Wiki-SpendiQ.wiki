@@ -99,12 +99,28 @@ As our app can potentially be used by any kind of person, we did this distributi
 
 ### **1. Paula Salguero: Urban Area Young Student**
 
+Made by: Juan David Salguero and Daniel Clavijo
+
 ![image](https://github.com/user-attachments/assets/374bac75-219b-4a85-a79b-aa7bc40fc898)
 
 
 ### **2. Santiago Castro: Urban Area Young Student** 
 
+Made by: Jose Florez
+
 ![image](https://github.com/user-attachments/assets/715a1122-c4ab-40ad-ad75-a980cebb67e9)
+
+### **3. Germán Moreno: Urban Area Young Student** 
+
+Made by: Nicolás Diaz
+
+![image](https://github.com/user-attachments/assets/41eef605-5f20-4c0a-b1c1-e324b5ee9ec8)
+
+### **4. Germán Moreno: Urban Area Young Student** 
+
+### **5. David Salazar: Rural Area Young Student** 
+
+Made by: Alonso Hernandez Tavera
 
 
 ## 4. Personas profiles
