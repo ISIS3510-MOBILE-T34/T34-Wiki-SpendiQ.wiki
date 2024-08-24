@@ -16,13 +16,13 @@ Now, we will explain how we implemented both steps of this strategy during our B
 
 ### **1. Divergence Step**
 
-* First, we proposed a big set of diverse ideas (each member thought in at least 3 ideas) which had very different focus between them. Those ideas were described by the team in the following document:
+First, we proposed a big set of diverse ideas (each member thought in at least 3 ideas) which had very different focus between them. Those ideas were described by the team in the following document:
 
 [Divergence Step: Many ideas from each Team member](https://docs.google.com/document/d/1YUgGvxqao2zf3FWqHEQtpARLJb-U_RSc7qHeyYhrey4/edit?usp=sharing)
 
 ### **2. Convergence Step**
 
-* After having all the ideas, we met remotely to explain our own ideas to all the team, propose important questions to solve for each one and also for choosing the top 1 best idea from each member. At this point,** we were Applying the Convergence step**, because we reviewed all the diverse ideas in the meeting and within our comments, we mentioned details related to the four categories proposed by the course: 1. Long shot, 2. Most likely to delight, 3. The darling and 4. The most rational:
+After having all the ideas, we met remotely to explain our own ideas to all the team, propose important questions to solve for each one and also for choosing the top 1 best idea from each member. At this point,** we were Applying the Convergence step**, because we reviewed all the diverse ideas in the meeting and within our comments, we mentioned details related to the four categories proposed by the course: 1. Long shot, 2. Most likely to delight, 3. The darling and 4. The most rational:
 
 <img src="https://github.com/user-attachments/assets/d8bbd74e-9482-424f-bcb9-a64d7e603ffe" width="400" height="300">
 
