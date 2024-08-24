@@ -148,13 +148,13 @@ Now we will show those built profiles graphically:
 
 Made by: Daniel Clavijo and Juan David Salguero
 
-### **2. Jeison Rodriguez: Student** 
+### **2. Jeison Rodriguez: High School Student** 
 
 ![Persona Jeison](https://github.com/user-attachments/assets/dbe02a07-d6c4-43f1-a07b-20fe31284695)
 
 Made by: Jose David Florez Ruiz and Juan Diego Ortega
 
-### **3. Tim Wolfe: Student** 
+### **3. Tim Wolfe: University Student** 
 
 ![Persona3](https://github.com/user-attachments/assets/8a14bc2b-5393-44df-aca1-9c42d6ddbe9d)
 
