@@ -95,7 +95,17 @@ According to that, we chose the following distribution:
 2. 1 Empathy map about an **Older Adult**
 3. 1 Empathy map about a young person who lives in a **rural area of Colombia**
 
-As our app can potentially be used by any kind of person, we did this distribution. The results of the Empathy maps can be seen in the following images: 
+As our app can potentially be used by any kind of person, we did this distribution. The results of the Empathy maps can be seen in the following images:
+
+### **1. Paula Salguero: Urban Area Young Student**
+
+![image](https://github.com/user-attachments/assets/374bac75-219b-4a85-a79b-aa7bc40fc898)
+
+
+### **2. Santiago Castro: Urban Area Young Student** 
+
+![image](https://github.com/user-attachments/assets/715a1122-c4ab-40ad-ad75-a980cebb67e9)
+
 
 ## 4. Personas profiles
 
