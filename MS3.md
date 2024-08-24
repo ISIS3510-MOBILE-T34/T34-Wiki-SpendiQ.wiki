@@ -177,5 +177,6 @@ For data handling and security, the app integrates the phone's built-in sensors 
 - Android version developed in Kotlin
 - Backend systems for data processing and machine learning algorithms
 
-Our Minimum Viable Product (MVP) will demonstrate the core functionality of automated transaction recording, basic context-aware notifications, and initial personalized insights. This MVP will serve as a proof of concept, showcasing the potential for revolutionizing personal finance management through smart, context-aware technology.
-By automating tedious tasks and providing context-based insights, our application aims to empower users to make more informed financial decisions, ultimately leading to improved financial health and reduced stress around money management.
+Our Minimum Viable Product (MVP) is set to showcase our app’s essential functions, including automated transaction logging, basic context-aware notifications, and initial personalized insights. This MVP is a proof of concept to show how our app could transform personal finance management using smart, context-aware technology.
+
+By automating routine tasks and offering insights tailored to specific situations, our app is designed to help users make better financial choices. This can lead to better financial health and less stress about managing money.
