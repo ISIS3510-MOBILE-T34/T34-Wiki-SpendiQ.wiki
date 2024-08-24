@@ -66,7 +66,7 @@ Evidence of this final convergence step is shown in the following pictures:
 
 <img src="https://github.com/user-attachments/assets/e9d29c91-9156-482b-9257-c65c6509b8ef" width="900" height="700">
 
-## **Final Decision Process Result:** The Team will work on a Mobile App for Android and iOS focused in a Machine-Assisted way of managing a person's Personal Finances
+### **Final Decision Process Result:** The Team will work on a Mobile App for Android and iOS focused in a Machine-Assisted way of managing a person's Personal Finances
 
 ## 3. Empathy maps
 
