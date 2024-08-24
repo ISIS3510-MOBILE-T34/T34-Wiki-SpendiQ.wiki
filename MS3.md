@@ -16,7 +16,15 @@ Now, we will explain how we implemented both steps of this strategy during our B
 
 ### **Divergence Step**
 
-First, we proposed a big set of diverse ideas (each member thought in at least 3 ideas) which had very different focus between them. Those ideas were described by the team in the following document:
+First, we proposed a big set of diverse ideas following these characteristics:
+
+* Each member thinks in at least 3 ideas
+* The ideas should be related to very different topics
+* The ideas should be applicable to the Campus context or be related to a sustainability problem
+* Each idea had to be described in text and/or in the planned meeting
+* The ideas should offer something to differentiate enough from other current implementations
+
+Those ideas were described by the team in the following document:
 
 [Divergence Step: Many ideas from each Team member](https://docs.google.com/document/d/1YUgGvxqao2zf3FWqHEQtpARLJb-U_RSc7qHeyYhrey4/edit?usp=sharing)
 
