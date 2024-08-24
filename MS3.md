@@ -50,6 +50,20 @@ Each member identified with a different note color, and the final Whiteboard can
 
 [Convergence Step: Whiteboard to Explore Potential Features of TOP 4 ideas](https://uniandes-my.sharepoint.com/:wb:/g/personal/j_ortegam_uniandes_edu_co/EYIE8uRNNiBPo_4FmupNdxUBWCchOKiIINtq7yzdxwO15A?e=9ropGe)
 
+After having expanded the potential features of each idea, the team had a face to face meeting during one class activity and set the goal to define the final idea for the mobile apps using again the Convergence Method explained in the course. For that, we used **the following complementary strategy**:
+
+1. As having a **clear Context Aware System (CAS) and clear potential Smart Features is key for the App idea we had to choose**, the team began thinking in possible features inside the ideas which could include them.
+
+2. After analyzing the Shared Calendar idea, we decided it could be very simple and no actual innovative ideas could be applied to it in order to deliver a quality project, **so we decided to put this idea out**.
+
+3. Having 3 ideas left, we used the classroom whiteboard to write explicitly the CAS and Smart Features identified, and, after asking Professor Mario for his validation in each one, the team decided the **TOP 2 most interesting implementations would be: 1. Campus Explorer App, 2. Personal Finances App**.
+
+4. To decide the final one, we started thinking realistically about the team each one would take and **decided to stay finally with the Personal Finances App idea** because it could be implemented inside the course limits and very good features can be developed which may differentiate us from other similar apps. In contrast, the Campus Explorer app would take a lot more of time to be implemented in a version which we imagined we could include the CAS and Smart Features.
+
+Evidence of this final convergence step is shown in the following pictures:
+
+
+
 ## 3. Empathy maps
 
 ## 4. Personas profiles
