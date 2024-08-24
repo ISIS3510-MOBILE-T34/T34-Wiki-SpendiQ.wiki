@@ -22,17 +22,24 @@ Now, we will explain how we implemented both steps of this strategy during our B
 
 ### **2. Convergence Step**
 
-After having all the ideas, we met remotely to explain our own ideas to all the team, propose important questions to solve for each one and also for choosing the top 1 best idea from each member. At this point, we were Applying the Convergence step, because we reviewed all the diverse ideas in the meeting and within our comments, we mentioned details related to the four categories proposed by the course: 1. Long shot, 2. Most likely to delight, 3. The darling and 4. The most rational:
+* After having all the ideas, we met remotely to explain our own ideas to all the team, propose important questions to solve for each one and also for choosing the top 1 best idea from each member. At this point,** we were Applying the Convergence step**, because we reviewed all the diverse ideas in the meeting and within our comments, we mentioned details related to the four categories proposed by the course: 1. Long shot, 2. Most likely to delight, 3. The darling and 4. The most rational:
 
 <img src="https://github.com/user-attachments/assets/d8bbd74e-9482-424f-bcb9-a64d7e603ffe" width="400" height="300">
 
+The ideas that we considered inside the group of **Most likely to delight** were those TOP 1 ideas from each team member. 
 
+Consecutively, as the team nedeed to choose only one of the 6 ideas, we met after one of the course sessions in person to reduce those options to only 4 and come up with more specific ideas for each one.
 
+**The 4 ideas that stayed after that filter** were the following:
 
-We created a Microsoft Whiteboard to 
+1. Pensum Tracker
+2. Campus Explorer
+3. Personal Finance App
+4. Shared Calendar
 
+In order to review the potential of these final ideas for our mobile apps, we decided to create a **Microsoft Whiteborad** and each team member wrote some notes for each idea to explore potential features which could be differential from other similar apps in the market.
 
-
+Each member identified with a different note color, and the final Whiteboard can be seen in the following link:
 
 [Whiteboard](https://uniandes-my.sharepoint.com/:wb:/g/personal/j_ortegam_uniandes_edu_co/EYIE8uRNNiBPo_4FmupNdxUBWCchOKiIINtq7yzdxwO15A?e=9ropGe)
 
