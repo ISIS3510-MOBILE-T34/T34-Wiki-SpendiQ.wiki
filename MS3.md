@@ -86,8 +86,8 @@ But, before doing the actual maps, we thought in 5 prospective users that can fi
 
 To achieve that, during a class, we asked the professor a question and he gave us very valuable information about financial apps, he said that the prospective users could be divided by:
 
-a. Age
-b. If they are from an Urban or Rural area
+* a. Age
+* b. If they are from an Urban or Rural area
 
 According to that, we chose the following distribution:
 
