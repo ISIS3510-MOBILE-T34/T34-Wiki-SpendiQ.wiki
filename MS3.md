@@ -116,7 +116,7 @@ Made by: Nicolás Diaz
 
 ![image](https://github.com/user-attachments/assets/41eef605-5f20-4c0a-b1c1-e324b5ee9ec8)
 
-### **4. Germán Moreno: Urban Area Young Student** 
+### **4. Jorge Ortega: Public Administrator** 
 
 ### **5. David Salazar: Rural Area Young Student** 
 
