@@ -134,6 +134,14 @@ A User Persona Profile is the abstraction of a set of characteristics and behavi
 
 In our case, we chose to create 3 different personas (working in pairs of two people), they correspond to the following profiles:
 
+1. Young Professional
+2. High School Student
+3. University Student
+
+**We believe these 3 persona profiles are the ones that represent approximately the 95% of the total amount of users who will download and constantly employ our mobile app** for improving their daily finances and make valuable economical plans for their future.
+
+Now we will show those built profiles graphically:
+
 ### **1. Sofía Chavez: Young Professional** 
 
 ![Persona](https://github.com/user-attachments/assets/84651316-7c01-4965-83d1-df629f81f66f)
