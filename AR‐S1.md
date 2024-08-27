@@ -1,7 +1,7 @@
 # IOS app review
-App name: CodeEdit for macOS
+**App name:** CodeEdit for macOS
 <br>
-repository link: https://github.com/CodeEditApp/CodeEdit?tab=readme-ov-file
+**repository link:** https://github.com/CodeEditApp/CodeEdit?tab=readme-ov-file
 <br/>
 ## App description
 ### Problem and motivation
@@ -47,6 +47,16 @@ This is an open source project so people is able to contributte freely but in ca
 <img width="1512" alt="image" src="https://github.com/user-attachments/assets/9faffbf1-24d3-474a-8f3c-fcad67ea6167">
 <img width="1512" alt="image" src="https://github.com/user-attachments/assets/76b124d9-72ce-427d-bb0c-5da73e961ec5">
 (All photos were taken from the github page from this project)
+## Repository description
+## Bussines Questions
+# Android App review
+**App name:** anki-android
+<br>
+**repository link:** https://github.com/ankidroid/Anki-Android
+<br/>
+## App description
+## Repository description
+## Bussines Questions
 
 
 
