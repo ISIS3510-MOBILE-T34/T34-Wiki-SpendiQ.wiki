@@ -1,4 +1,4 @@
-# IOS app review
+# 1. IOS app review
 **App name:** CodeEdit for macOS
 <br>
 **repository link:** https://github.com/CodeEditApp/CodeEdit?tab=readme-ov-file
@@ -49,7 +49,7 @@ This is an open source project so people is able to contributte freely but in ca
 (All photos were taken from the github page from this project)
 ## Repository description
 ## Bussines Questions
-# Android App review
+# 2. Android App review
 **App name:** anki-android
 <br>
 **repository link:** https://github.com/ankidroid/Anki-Android
