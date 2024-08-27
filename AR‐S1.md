@@ -14,7 +14,7 @@ This app is very well documented and so for that they describe the problem and t
 **intention:** We think developers working on projects not written for Apple platforms deserve that same macOS-native experience we get with Xcode while unlocking the full potential of the Mac.
 <br/>
 <br/>
-The idea they are generating is CodeEdit: a code editor that allows users to have a native experience in MacOS even if they are not doing an IOS-oriented project
+The idea they are generating is CodeEdit: a code editor that allow users to have a native experience in MacOS even if they are not doing an IOS-oriented project
 
 ### features
 according to the app community the main features are:
