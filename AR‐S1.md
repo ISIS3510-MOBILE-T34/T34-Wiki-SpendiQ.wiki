@@ -20,9 +20,7 @@ The idea they are generating is CodeEdit: a code editor that allow users to have
 
 We think the main feature is ofcourse, supporting not IOS-oriented projects but added to that is the capability to transition from a lightweight experience like TextEdit to a complete rich-feature experience like Xcode.
 ![image](https://github.com/user-attachments/assets/d6951b8f-5764-4989-80c9-68eb02e1d9f6)
-
-
-according to the app community the main features are:
+According to the app's community included features are:
 - syntax highlighting
 - code completion
 - project find and replace
@@ -32,7 +30,6 @@ according to the app community the main features are:
 - git integration
 - code review
 - extensions
-<br/>
 <br/>
 Here is a more Xcode experience but notice how the files are not Swift files but jsx
 <img width="1512" alt="image" src="https://github.com/user-attachments/assets/06f54ee9-2c79-435a-80c2-bba1097d6c4a">
@@ -49,7 +46,7 @@ This is an open source project so people is able to contributte freely but in ca
 <img width="1512" alt="image" src="https://github.com/user-attachments/assets/08b816dd-6877-4884-8ff8-e4ccd59c29aa">
 <img width="1512" alt="image" src="https://github.com/user-attachments/assets/9faffbf1-24d3-474a-8f3c-fcad67ea6167">
 <img width="1512" alt="image" src="https://github.com/user-attachments/assets/76b124d9-72ce-427d-bb0c-5da73e961ec5">
-
+(All photos were taken from the github page from this project)
 
 
 
