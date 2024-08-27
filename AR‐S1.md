@@ -17,6 +17,11 @@ This app is very well documented and so for that they describe the problem and t
 The idea they are generating is CodeEdit: a code editor that allow users to have a native experience in MacOS even if they are not doing an IOS-oriented project
 
 ### features
+
+We think the main feature is ofcourse, supporting not IOS-oriented projects but added to that is the capability to transition from a lightweight experience like TextEdit to a complete rich-feature experience like Xcode.
+![image](https://github.com/user-attachments/assets/d6951b8f-5764-4989-80c9-68eb02e1d9f6)
+
+
 according to the app community the main features are:
 - syntax highlighting
 - code completion
@@ -27,8 +32,6 @@ according to the app community the main features are:
 - git integration
 - code review
 - extensions
-<br/>
-However, they're also aiming to create a lightweight experience like TextEdit but capable of scaling to a rich-feature experience comparable to Xcode.
 <br/>
 <br/>
 Here is a more Xcode experience but notice how the files are not Swift files but jsx
