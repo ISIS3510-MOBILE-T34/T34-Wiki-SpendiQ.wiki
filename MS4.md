@@ -9,7 +9,7 @@ The sections by themselves, are steps that show our progressive work in this pro
 
 ## 1. Problem Selected and Solution Proposed
 ### Problem
-The chosen problem was **the lack of awareness people have around their financial habits**. In consecuence, they don´t quite know how or which decisions should they take to reach some financial goal, saving amount or desire product. Also, this lack of awareness avoids people to find and analyze unhealthy financial habits in order to fix them and/or find better ones in order to have more control over their money. lastly, current financial apps, ask the user to manually log all transactions which may be a tedious task making the habit of transaction recording very tedious. 
+The chosen problem was **the lack of awareness people have around their financial habits**. In consecuence, they don´t quite know how or which decisions should they take to reach some financial goal, saving amount or desire product. Also, this lack of awareness avoids people to find and analyze unhealthy financial habits in order to fix them and/or find better ones with the purpose of having more control over their money. lastly, current financial solutions ask the user to manually log all transactions which may be a tedious task for a lot of people. 
 
 ### Solution
 The idea is to innovate in the field of personal finances apps by generating an app that automates the tedious task of recording money transactions and using this data to not only give the user personlaized recommendations but also, to use context-aware-systems to improve fianancial awareness and decision making based on the geographical and spatial context of the user.
