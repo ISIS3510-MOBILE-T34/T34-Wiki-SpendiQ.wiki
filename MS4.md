@@ -8,7 +8,8 @@ The sections by themselves, are steps that show our progressive work in this pro
 - [MS4 Deliverable](//TODO)
 
 ## 1. Problem Selected and Solution Proposed
-// TODO
+### Problem
+The chosen problem was **the lack of awareness people have around their financial habits**. In consecuence, they don´t quite know how or which decisions should they take to reach some financial goal, saving amount or desire product. Also, this lack of awareness avoids people to find and analyze unhealthy financial habits in order to fix them and/or find better ones in order to have more control over their money.
 
 ## 2. Analytics Persona
 // TODO
