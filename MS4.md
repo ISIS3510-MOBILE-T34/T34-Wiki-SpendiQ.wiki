@@ -67,7 +67,7 @@ The idea is to innovate in the field of personal finances apps by generating an 
 * Solution: Develop a savings plan that accounts for income variability, and regularly review and adjust your savings strategy based on income changes.
 
 ### 4. Context Canva
-![User Oriented Design Thinking - Team 34](https://github.com/user-attachments/assets/93038e17-c855-4e95-9cbf-0d0aaf7fe83e)
+<img width="1287" alt="image" src="https://github.com/user-attachments/assets/316b6ef9-16c6-40cb-8cb6-b622cd19b28a">
 
 ### 5. Business Questions
 
