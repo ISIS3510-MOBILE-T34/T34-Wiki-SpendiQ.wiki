@@ -70,5 +70,10 @@ The idea is to innovate in the field of personal finances apps by generating an 
 <img width="1287" alt="image" src="https://github.com/user-attachments/assets/316b6ef9-16c6-40cb-8cb6-b622cd19b28a">
 
 ### 5. Business Questions
+#### Type 1
+1. In which platform and OS version has the app experienced the most crashes in the last 30 days?
+#### Type 2
+#### Type 3
+#### Type 4
 
 ### 6. VD Map
