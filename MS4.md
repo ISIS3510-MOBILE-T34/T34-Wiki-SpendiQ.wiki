@@ -15,7 +15,8 @@ The chosen problem was **the lack of awareness people have around their financia
 The idea is to innovate in the field of personal finances apps by generating an app that automates the tedious task of recording money transactions and using this data to not only give the user personlaized recommendations but also, to use context-aware-systems to improve fianancial awareness and decision making based on the geographical and spatial context of the user.
 
 ## 2. Analytics Persona
-// TODO
+
+![Analytic Persona](https://github.com/user-attachments/assets/d100e608-6be0-4dc4-be51-8ba69ebba092)
 
 ## 3. Problem-Alternative- Solutions
 #### Problem 1: The lack of consistency in recording minor expenses leads to an imbalance in the budget, creating the illusion of having more money than available.
@@ -66,14 +67,28 @@ The idea is to innovate in the field of personal finances apps by generating an 
 * Alternative: Implement a percentage-based savings strategy to accommodate income fluctuations while still saving consistently.
 * Solution: Develop a savings plan that accounts for income variability, and regularly review and adjust your savings strategy based on income changes.
 
-### 4. Context Canva
+## 4. Context Canva
 <img width="1287" alt="image" src="https://github.com/user-attachments/assets/316b6ef9-16c6-40cb-8cb6-b622cd19b28a">
 
-### 5. Business Questions
+## 5. Business Questions
 #### Type 1
-1. In which platform and OS version has the app experienced the most crashes in the last 30 days?
-#### Type 2
-#### Type 3
-#### Type 4
+* In which platform and OS version has the app experienced the most crashes in the last 30 days?
 
-### 6. VD Map
+#### Type 2
+* At which time of the day do users most frequently log into their daily cash expenses?
+* How many days has been since the app gave the user any financial guidance? 
+* Does the app report to the user about their specific limit every time they surpass it?
+* Does the app send a notification, every time the user is located in an expensive location?
+
+#### Type 3
+* How does the frequency of manual expense entry versus automated transaction importing correlate with user retention and overall satisfaction with the app?
+* How many times a day, on average, do users go between checking their budget statistics in the app?
+* Which features of our budgeting tools are used most frequently by users who have successfully reduced their monthly expenses by 10% or more?
+
+#### Type 4
+* What percentage of our app users show spending patterns indicative of being able to pay for premium features?
+
+#### Type 5
+* How does the frequency of setting and achieving savings goals correlate with user retention rates and the likelihood of upgrading to premium features?
+
+## 6. VD Map
