@@ -42,24 +42,40 @@ The Problems-Alternative-Solutions (PAS) framework is a structured approach to p
 <img width="1287" alt="image" src="https://github.com/user-attachments/assets/316b6ef9-16c6-40cb-8cb6-b622cd19b28a">
 
 ## 5. Business Questions
-#### Type 1
-* In which platform and OS version has the app experienced the most crashes in the last 30 days?
+### Type 1 (1 question)
+- **In which platform and OS version has the app experienced the most crashes in the last 30 days?**
+  - **Type 1 Justification:** Focuses on app performance and internal data (crashes) across different platforms.
 
-#### Type 2
-* At which time of the day do users most frequently log into their daily cash expenses?
-* How many days has been since the app gave the user any financial guidance? 
-* Does the app report to the user about their specific limit every time they surpass it?
-* Does the app send a notification, every time the user is located in an expensive location?
+### Type 2 (4 questions)
+- **At which time of the day do users most frequently log into their daily cash expenses?**
+  - **Type 2 Justification:** Directly relates to user behavior and interaction with the app to improve user experience.
+  
+- **How many days has it been since the app gave the user any financial guidance?**
+  - **Type 2 Justification:** Focuses on personalized user interaction and potential for improving direct user engagement.
 
-#### Type 3
-* How does the frequency of manual expense entry versus automated transaction importing correlate with user retention and overall satisfaction with the app?
-* How many times a day, on average, do users go between checking their budget statistics in the app?
-* Which features of our budgeting tools are used most frequently by users who have successfully reduced their monthly expenses by 10% or more?
+- **Does the app report to the user about their specific limit every time they surpass it?**
+  - **Type 2 Justification:** Addresses direct user notification for improved financial management experience.
 
-#### Type 4
-* What percentage of our app users show spending patterns indicative of being able to pay for premium features?
+- **Does the app send a notification every time the user is located in an expensive location?**
+  - **Type 2 Justification:** Involves context-aware user interaction to enhance the app’s utility in real-time.
 
-#### Type 5
-* How does the frequency of setting and achieving savings goals correlate with user retention rates and overall financial health indicators?
+### Type 3 (3 questions)
+- **How does the frequency of manual expense entry versus automated transaction importing correlate with user retention and overall satisfaction with the app?**
+  - **Type 3 Justification:** Analyzes feature usage patterns to inform potential feature improvements or adjustments.
+
+- **How many times a day, on average, do users go between checking their budget statistics in the app?**
+  - **Type 3 Justification:** Examines feature engagement frequency to assess its value and potential enhancements.
+
+- **Which features of our budgeting tools are used most frequently by users who have successfully reduced their monthly expenses by 10% or more?**
+  - **Type 3 Justification:** Identifies successful feature usage patterns to guide future feature development or promotion.
+
+### Type 4 (1 question)
+- **What percentage of our app users show spending patterns indicative of being able to pay for premium features?**
+  - **Type 4 Justification:** Aims to identify potential revenue opportunities based on user data analysis.
+
+### Type 5 (1 question)
+- **How does the frequency of setting and achieving savings goals correlate with user retention rates and overall financial health indicators?**
+  - **Type 5 Justification:** Combines user behavior analysis (Type 2/3) with business metrics (Type 4) to inform overall app strategy.
+
 
 ## 6. VD Map
