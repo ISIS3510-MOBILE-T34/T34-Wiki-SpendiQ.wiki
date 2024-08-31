@@ -36,6 +36,7 @@ Following, there is a list of pages which make up the Index of contents for our 
 ### [[MS2]]
 ### [[MS3]]
 ### [[MS4]]
+### [[Sprint 1 - Final Deliverable]]
 
 ## Sprint 2
 ### [[MS5]]
