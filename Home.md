@@ -32,24 +32,24 @@ Following, there is a list of pages which make up the Index of contents for our 
 
 ## Sprint 1: Topic Definition and Design Thinking
 ### **MicroSprints**
-### [[MS1]]
-### [[MS2]]
-### [[MS3]]
-### [[MS4]]
+- ### [[MS1]]
+- ### [[MS2]]
+- ### [[MS3]]
+- ### [[MS4]]
 ### **App Reports**
-### [[App Report 1 (Swift)]]
-### [[App Report 1 (Kotlin)]]
+- ### [[App Report 1 (Swift)]]
+- ### [[App Report 1 (Kotlin)]]
 ### **Final Deliverable**
-### [[Sprint 1]]
+- ### [[Sprint 1]]
 
 ## Sprint 2
 ### **MicroSprints**
-### [[MS5]]
-### [[MS6]]
-### [[MS7]]
-### [[MS8]]
+- ### [[MS5]]
+- ### [[MS6]]
+- ### [[MS7]]
+- ### [[MS8]]
 ### **App Reports**
-### [[App Report 2 (Swift)]]
-### [[App Report 2 (Kotlin)]]
+- ### [[App Report 2 (Swift)]]
+- ### [[App Report 2 (Kotlin)]]
 ### **Final Deliverable**
-### [[Sprint 2]]
+- ### [[Sprint 2]]
