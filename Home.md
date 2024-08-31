@@ -25,7 +25,7 @@ Following, there is a list of pages which make up the Index of contents for our 
 | 6      | Nicolás Diaz Montaña     |  n.diaz9@uniandes.edu.co  |  202021006  |
 
 
-## Sprint 1: Topic Definition and Design Thinking
+## Sprint 1: Powerful Context
 ### **MicroSprints**
 - ### [[MS1]]
 - ### [[MS2]]
@@ -37,7 +37,7 @@ Following, there is a list of pages which make up the Index of contents for our 
 ### **Final Deliverable**
 - ### [[Sprint 1]]
 
-## Sprint 2
+## Sprint 2: Design and ... more design
 ### **MicroSprints**
 - ### [[MS5]]
 - ### [[MS6]]
