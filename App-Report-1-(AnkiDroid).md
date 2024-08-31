@@ -1,6 +1,6 @@
 ## 1. AnkiDroid description
 
-### General description
+### General description :ledger:
 Anki is a program that makes remembering things easy. Because using Anki is much more efficient than conventional study methods, you can both decrease the time you spend studying and increase the amount of things you learn.
 <br>
 It helps you memorize things by automatically repeating them across increasing intervals based on your responses, with no need for you to keep track of what to study or when to study it. You create notes (or download shared decks) with content you need to memorize, and the scheduler will make sure you see the content when you need to. Here you can learn different topics like:
@@ -8,7 +8,7 @@ It helps you memorize things by automatically repeating them across increasing i
 Anyone who needs to remember things in their daily life can benefit from Anki. Since this program is content agnostic and supports images, audio, videos and scientific notation (via LaTeX), the possibilities are endless. With Anki you can, for example:
 
 - learn a language :globe_with_meridians:
-- study for medical and law exams  :notebook:
+- study for medical and law exams  :books:
 - memorize people's names and faces :man:
 - review geography :mount_fuji:
 - remember long poems very well :page_with_curl:
@@ -23,7 +23,7 @@ But, what are those concepts? Well, here are the answers.
 
 - The ***spaced repetition*** technique is a scientifically proven method that involves reviewing information at closer intervals, boosting your memory, and making it less likely you’ll forget everything. Studies show it can significantly improve learning and reduce the time spent studying. 
 
-
+### Key concepts :key:
 
 
 ### Core functionalities
