@@ -105,9 +105,15 @@ They also have a very complete wiki that explains everything in more detail than
 
 a. The data source would primarily come from the app’s event logs. Each time a user engages with the "Find and Replace" functionality, an event is recorded in these logs, capturing not just the action but also relevant metadata such as timestamps, the context of usage, and potentially the type of file or document being edited. This data could be accumulated in an internal analytics system, or it might be integrated with an external analytics service like Google Analytics, provided data privacy is maintained. Additionally, telemetry data plays a crucial role here by continuously tracking usage patterns across different sessions, which can then be stored in a centralized database for further analysis. If the app supports offline usage, some of this data might be temporarily cached locally on the user’s device before syncing with the server, ensuring that even offline interactions are accounted for when the data is aggregated and analyzed.
 
+b. This information is displayed on the mobile app in a user-friendly dashboard under a "Usage Statistics" section. The app present this data in the form of a simple bar chart or list that shows the frequency of use for different features, including "Find and Replace." This not only allows users to see their recent activity but also helps them understand which tools they rely on the most, potentially improving their workflow by highlighting underused features that could be beneficial.
+
+
+
 **BQ 2:** _How much time does a typical user spend using the 'Split View' functionality compared to other features?_
 
 a. The data would be sourced from various tracking mechanisms within the app. Specifically, session tracking would be implemented to measure the duration of time the "Split View" is active, starting when the user engages the feature and stopping when they navigate away or close the application. The app might also collect detailed user interaction data, monitoring which UI components are actively in use and for how long. This data would be sent to a backend service that is designed to handle large volumes of time-series data, making it possible to analyze patterns over time. Cloud-based analytics tools like AWS CloudWatch could be employed to log this information, providing an in-depth understanding of how long users engage with "Split View" relative to other features, and enabling the identification of potential areas for UX/UI improvement.
+
+b. The app could display this data as part of a broader "Time Spent" analysis. Within a dedicated section of the app, users see pie timelines that break down their session time by feature, with "Split View" highlighted alongside other commonly used tools. This visual representation enable users to gain insights into their productivity patterns and adjust their usage to maximize efficiency, perhaps by prioritizing features that save them the most time.
 
 **Type 4: Benefits from Data**
 <br/>
@@ -116,6 +122,7 @@ a. The data would be sourced from various tracking mechanisms within the app. Sp
 
 a. The data source would consist of detailed user activity logs, which capture every interaction with these advanced features along with precise timestamps. Server-side logging would be particularly useful here, especially for actions that require communication with external servers, such as Git commands that involve pulling or pushing code. These server logs can provide a clear picture of peak usage times by aggregating data on when these commands are most frequently executed. Moreover, the app’s telemetry system would continuously monitor and collect granular data on the usage of advanced features, correlating this data with specific times of day. This telemetry data might then be stored in a data warehouse, where it can be analyzed alongside external factors like industry trends or user demographics, providing deeper insights that could inform business decisions, such as optimizing the app’s performance during peak hours or identifying prime times for targeted promotions.
 
+c. By analyzing peak usage times, the app’s developers can optimize performance during those hours, ensuring that the app runs smoothly when user activity is highest. Additionally, this information can be leveraged for strategic business decisions, such as timing the release of new features or updates when users are most active, or for placing targeted promotions and in-app messages that align with user habits. Ultimately, this data-driven approach can lead to improved user satisfaction, better retention rates, and the potential for increased revenue through targeted marketing and premium feature upsells.
 
 
 
