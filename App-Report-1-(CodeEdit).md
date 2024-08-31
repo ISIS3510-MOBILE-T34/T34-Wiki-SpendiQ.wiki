@@ -46,8 +46,48 @@ This is an open source project so people is able to contributte freely but in ca
 <img width="1512" alt="image" src="https://github.com/user-attachments/assets/08b816dd-6877-4884-8ff8-e4ccd59c29aa">
 <img width="1512" alt="image" src="https://github.com/user-attachments/assets/9faffbf1-24d3-474a-8f3c-fcad67ea6167">
 <img width="1512" alt="image" src="https://github.com/user-attachments/assets/76b124d9-72ce-427d-bb0c-5da73e961ec5">
-(All photos were taken from the github page from this project)
+(All photos were taken from the GitHub page from this project)
+
+### Downloads
+Currently, this repository has 20.8k starts, 997 forks, and 33 releases. also, the last commit was a week ago, indicating that this is an active project and people are working on it.
+<br/>
+<br/>
+It may be relevant to mention that the project has currently 10 sponsors and 40 past sponsors. 
+<br/>
+<br/>
+What we find interesting about this repository is how well-organized it is. it seems to be a very serious project in which the leading team is trying to achieve the purpose they initially had and have a very clear path on how to do it. 
+
 ## Repository description
+As we already said, this is a very well-organized repository with a readme file that contains images, descriptions, and everything a new user needs to know to understand both the project and the community. 
+### Statistics
+As for the languages used:
+<br/>
+1. Swift: 98.5%
+2. Shell: 1.2%
+3. Other: 0.3%
+This is a good indicator that this is a native IOS app
+
+***
+
+As for the repository, the main stats are:
+1. 2049 commits (the last one from a week ago)
+2. 19 branches
+3. 20.8 starts
+4. 997 forks
+5. 33 releases (the last one from a week ago)
+6. 5 v.x releases and 28 from alpha versions
+7. 126 contributors
+8. 219 issues (they can be from UI, Architecture/API, or Editor view)
+9. 987 pull requests (10 open and 977 closed)
+
+Here we can see some GitHub insights to prove that the contributions to this project are consistent
+<img width="1512" alt="image" src="https://github.com/user-attachments/assets/a705d403-4ab7-4802-bd52-602d0cddab91">
+<img width="1512" alt="image" src="https://github.com/user-attachments/assets/f250854b-a789-4ab4-9340-7e9e039b5223">
+<img width="1512" alt="image" src="https://github.com/user-attachments/assets/9f5c915d-4d29-46e8-8675-8e561245d5ad">
+
+
+
+
 ## Bussines Questions
 
 
