@@ -36,6 +36,6 @@ Following, there is a list of pages which make up the Index of contents for our 
 ### [[MS2]]
 ### [[MS3]]
 ### [[MS4]]
-### [[MS5]]
 
 ## Sprint 2
+### [[MS5]]
