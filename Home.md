@@ -37,10 +37,19 @@ Following, there is a list of pages which make up the Index of contents for our 
 ### [[MS3]]
 ### [[MS4]]
 ### **App Reports**
-### [[App Report - Swift]]
-### [[App Report - Kotlin]]
+### [[App Report 1 (Swift)]]
+### [[App Report 1 (Kotlin)]]
 ### **Final Deliverable**
 ### [[Sprint 1]]
 
 ## Sprint 2
+### **MicroSprints**
 ### [[MS5]]
+### [[MS6]]
+### [[MS7]]
+### [[MS8]]
+### **App Reports**
+### [[App Report 2 (Swift)]]
+### [[App Report 2 (Kotlin)]]
+### **Final Deliverable**
+### [[Sprint 2]]
