@@ -18,54 +18,25 @@ The idea is to innovate in the field of personal finances apps by generating an 
 
 ![Analytic Persona](https://github.com/user-attachments/assets/0d45cd9c-5b71-492a-8a67-0da75b159ad8)
 
-## 3. Problem-Alternative- Solutions
-#### Problem 1: The lack of consistency in recording minor expenses leads to an imbalance in the budget, creating the illusion of having more money than available.
-* Alternative: Address this problem by using automated tools or apps that track and categorize small expenses.
-* Solution: Implement a habit of daily expense logging and review your spending regularly to catch and adjust for any discrepancies.
+## 3. Problems-Alternative-Solutions (PAS) Framework
 
-#### Problem 2: Minor expenses that are not recorded are often overlooked in financial summaries, leading to a poor interpretation of spending habits.
-* Alternative: Use a budgeting app that automatically integrates with your bank accounts to capture all transactions.
-* Solution: Regularly reconcile your expenses with your bank statements to ensure all expenditures are accounted for.
+The Problems-Alternative-Solutions (PAS) framework is a structured approach to problem-solving and decision-making. It identifies key problems, considers alternative approaches to address these issues, and provides practical solutions.
 
-#### Problem 3: Anxiety about financial management hinders informed decision-making, leading to poor money management.
-* Alternative: Consider seeking financial counseling or using stress-reduction techniques to manage anxiety.
-* Solution: Educate yourself on financial basics and create a structured plan to reduce uncertainty and stress.
+| **Problem**                                                                                             | **Alternative**                                                                                                  | **Solution**                                                                                                                      |
+|---------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------|
+| **Problem 1:** The lack of consistency in recording minor expenses leads to an imbalance in the budget, creating the illusion of having more money than available. | Address this problem by using automated tools or apps that track and categorize small expenses.                   | Implement a habit of daily expense logging and review your spending regularly to catch and adjust for any discrepancies.            |
+| **Problem 2:** Minor expenses that are not recorded are often overlooked in financial summaries, leading to a poor interpretation of spending habits. | Use a budgeting app that automatically integrates with your bank accounts to capture all transactions.             | Regularly reconcile your expenses with your bank statements to ensure all expenditures are accounted for.                           |
+| **Problem 3:** Anxiety about financial management hinders informed decision-making, leading to poor money management. | Consider seeking financial counseling or using stress-reduction techniques to manage anxiety.                      | Educate yourself on financial basics and create a structured plan to reduce uncertainty and stress.                                 |
+| **Problem 4:** Financial stress contributes to procrastination in managing finances, increasing the risk of debt or liquidity issues. | Set specific, manageable financial tasks with deadlines to reduce the feeling of being overwhelmed.                | Break down financial management tasks into smaller, actionable steps and tackle them systematically.                                |
+| **Problem 5:** Impulsive purchases driven by social pressure can lead to debt and loss of control over personal finances. | Develop a personal spending plan that includes limits on discretionary spending.                                   | Reflect on your financial goals before making a purchase and consider waiting 24 hours to avoid impulsive buying.                   |
+| **Problem 6:** Social pressure affects financial priorities, diverting resources from important needs to unnecessary expenses. | Prioritize your budget by focusing on essential needs and savings before considering discretionary purchases.       | Create a budget that aligns with your long-term financial goals, and stick to it despite external pressures.                        |
+| **Problem 7:** Confusion between essential and non-essential expenses leads to financial disorganization, preventing effective budgeting. | Use budgeting categories to clearly differentiate between needs and wants.                                         | Track your expenses in categories and review them periodically to ensure you're spending in line with your priorities.              |
+| **Problem 8:** Lack of clarity between necessary and optional expenses results in poor planning, affecting long-term financial stability. | Create a list of essential expenses and compare it with your discretionary spending to identify areas for adjustment. | Regularly assess your spending habits and adjust your budget to reflect your essential needs and financial goals.                   |
+| **Problem 9:** The inability to set clear financial goals hinders savings accumulation, preventing preparation for emergencies. | Set SMART (Specific, Measurable, Achievable, Relevant, Time-bound) goals to create a clear roadmap for your financial objectives. | Develop a detailed financial plan with short-term and long-term goals, and review your progress regularly.                          |
+| **Problem 10:** Lack of goal tracking reduces motivation to save, leading to abandonment of financial objectives. | Use apps or tools that provide visual progress tracking and reminders for financial goals.                         | Create a system of regular check-ins and adjustments to stay motivated and on track with your financial goals.                      |
+| **Problem 11:** The unpredictability of income makes it difficult to maintain a stable cash flow, complicating the management of recurring expenses. | Establish an emergency fund to buffer against income fluctuations and ensure stable expense coverage.               | Create a flexible budget that adjusts to variable income and prioritize essential expenses first.                                   |
+| **Problem 12:** Variability in income prevents consistent savings planning, creating uncertainty about achieving long-term goals. | Implement a percentage-based savings strategy to accommodate income fluctuations while still saving consistently.  | Develop a savings plan that accounts for income variability, and regularly review and adjust your savings strategy based on income changes. |
 
-#### Problem 4: Financial stress contributes to procrastination in managing finances, increasing the risk of debt or liquidity issues.
-* Alternative: Set specific, manageable financial tasks with deadlines to reduce the feeling of being overwhelmed.
-* Solution: Break down financial management tasks into smaller, actionable steps and tackle them systematically.
-
-#### Problem 5: Impulsive purchases driven by social pressure can lead to debt and loss of control over personal finances.
-* Alternative: Develop a personal spending plan that includes limits on discretionary spending.
-* Solution: Reflect on your financial goals before making a purchase and consider waiting 24 hours to avoid impulsive buying.
-
-#### Problem 6: Social pressure affects financial priorities, diverting resources from important needs to unnecessary expenses.
-* Alternative: Prioritize your budget by focusing on essential needs and savings before considering discretionary purchases.
-* Solution: Create a budget that aligns with your long-term financial goals, and stick to it despite external pressures.
-
-#### Problem 7: Confusion between essential and non-essential expenses leads to financial disorganization, preventing effective budgeting.
-* Alternative: Use budgeting categories to clearly differentiate between needs and wants.
-* Solution: Track your expenses in categories and review them periodically to ensure you're spending in line with your priorities.
-
-#### Problem 8: Lack of clarity between necessary and optional expenses results in poor planning, affecting long-term financial stability.
-* Alternative: Create a list of essential expenses and compare it with your discretionary spending to identify areas for adjustment.
-* Solution: Regularly assess your spending habits and adjust your budget to reflect your essential needs and financial goals.
-
-#### Problem 9: The inability to set clear financial goals hinders savings accumulation, preventing preparation for emergencies.
-* Alternative: Set SMART (Specific, Measurable, Achievable, Relevant, Time-bound) goals to create a clear roadmap for your financial objectives.
-* Solution: Develop a detailed financial plan with short-term and long-term goals, and review your progress regularly.
-
-#### Problem 10: Lack of goal tracking reduces motivation to save, leading to abandonment of financial objectives.
-* Alternative: Use apps or tools that provide visual progress tracking and reminders for financial goals.
-* Solution: Create a system of regular check-ins and adjustments to stay motivated and on track with your financial goals.
-
-#### Problem 11: The unpredictability of income makes it difficult to maintain a stable cash flow, complicating the management of recurring expenses.
-* Alternative: Establish an emergency fund to buffer against income fluctuations and ensure stable expense coverage.
-* Solution: Create a flexible budget that adjusts to variable income and prioritize essential expenses first.
-
-#### Problem 12: Variability in income prevents consistent savings planning, creating uncertainty about achieving long-term goals.
-* Alternative: Implement a percentage-based savings strategy to accommodate income fluctuations while still saving consistently.
-* Solution: Develop a savings plan that accounts for income variability, and regularly review and adjust your savings strategy based on income changes.
 
 ## 4. Context Canva
 <img width="1287" alt="image" src="https://github.com/user-attachments/assets/316b6ef9-16c6-40cb-8cb6-b622cd19b28a">
