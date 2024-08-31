@@ -83,6 +83,7 @@ As for the repository, the main stats are:
 ***
 
 Here we can see some GitHub insights to prove that the contributions to this project are consistent
+<br/>
 Code Frequency
 <img width="1512" alt="image" src="https://github.com/user-attachments/assets/a705d403-4ab7-4802-bd52-602d0cddab91">
 Pulse
