@@ -103,4 +103,4 @@ And, the names given to the relationship between two databases (like DBR1 - Data
 5. **DBR5(User DB ↔ Premium Features DB)**: Helps in identifying users who may be eligible or interested in premium features based on their spending patterns.
 6. **DBR6(User DB ↔ Savings Goals DB)**: This relationship helps in understanding how goal-setting impacts user retention and financial health.
 
-
+With the design of these databases, their connections and the Data Structures - Visualizations related to each question, it is possible to address the 10 business questions made for the interest of different Stakeholders.
