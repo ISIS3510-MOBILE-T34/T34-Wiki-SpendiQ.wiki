@@ -15,7 +15,7 @@
 | Name              | E-mail                 | Uniandes Code | Sub-Team |
 |-------------------|------------------------|---------------|----------|
 | Alonso Hernández| f.hernandezt@uniandes.edu  | 202012367   | Swift |
-| Daniel Clavijo    |  d.clavijog@uniandes.edu.co   |     | Swift|
+| Daniel Clavijo    |  d.clavijog@uniandes.edu.co   | 202122209    | Swift|
 | Juan David Salguero        |  j.salguero@uniandes.edu.co   |    | Swift|
 | Juan Diego Ortega|  j.ortegam@uniandes.edu.co  |   202014624 | Kotlin|
 | Jose David Florez    |    jd.florezr1@uniandes.edu.co   |  202121507   | Kotlin|
