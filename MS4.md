@@ -81,7 +81,7 @@ The Problems-Alternative-Solutions (PAS) framework is a structured approach to p
 
 ## 6. VD Map
 
-Now, we will present a Visualization Data Map made in order to design the necessary **analytics engines** we need for our mobile applications to answer the different business questions proposed before (the 10 questions).
+Now, we will present a Visualization Data Map made in order to design the necessary **analytics engines**, data structures and visualization ways that we need for our mobile applications to answer the different business questions proposed before (the 10 questions).
 
 To access the **full resolution image**, please enter the following link:
 [Full Resolution VD Map Image in Google Drive](https://drive.google.com/file/d/1pRLva9w_uuP18BEIKw_pKZaOwCRTCOYF/view?usp=sharing)
