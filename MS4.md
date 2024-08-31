@@ -80,3 +80,25 @@ The Problems-Alternative-Solutions (PAS) framework is a structured approach to p
 
 
 ## 6. VD Map
+
+Now, we will present a Visualization Data Map made in order to design the necessary **analytics engines** we need for our mobile applications to answer the different business questions proposed before (the 10 questions).
+
+To access the **full resolution image**, please enter the following link:
+[Full Resolution VD Map Image in Google Drive](https://drive.google.com/file/d/1pRLva9w_uuP18BEIKw_pKZaOwCRTCOYF/view?usp=sharing)
+
+Here, you find a previsualization of the final version of the Map:
+![VD Map - Team 34 - 202420](https://github.com/user-attachments/assets/4966f285-f289-4bbe-864b-ac1ed77e0b9a)
+
+The **Map's color codes** which relate with one type of business question are the following:
+![image](https://github.com/user-attachments/assets/c33ca025-a599-4170-b1e6-182bc738c394)
+
+And, the names given to the relationship between two databases (like DBR1 - Data Base Relation 1) can be explained as follows:
+
+1. **DBR1(User DB ↔ Transaction DB)**: This relationship helps analyze spending patterns, manual vs. automated entries, and their impact on user satisfaction and retention.
+2. **DBR2(User DB ↔ Budgeting Tools DB)**: Is essential to track which budgeting tools are used by users and how they contribute to financial success.
+3. **DBR3(User DB ↔ App Performance DB)**: This relationship allows tracking of crashes and issues per user, and correlating them with specific OS versions and platforms.
+4. **DBR4(User DB ↔ Notification DB)**: This connection helps in analyzing the effectiveness of notifications in improving user experience and financial behavior.
+5. **DBR5(User DB ↔ Premium Features DB)**: Helps in identifying users who may be eligible or interested in premium features based on their spending patterns.
+6. **DBR6(User DB ↔ Savings Goals DB)**: This relationship helps in understanding how goal-setting impacts user retention and financial health.
+
+
