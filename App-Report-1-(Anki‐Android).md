@@ -1,8 +1,4 @@
-# 1. Android App review
-**App name:** anki-android
-<br>
+## 1. Anki-Android description
+## 2. Repository description
 **repository link:** https://github.com/ankidroid/Anki-Android
-<br/>
-## App description
-## Repository description
-## Bussines Questions
+## 3. Business Questions
