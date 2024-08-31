@@ -31,7 +31,7 @@
 - ### [[MS3]]
 - ### [[MS4]]
 ### **App Reports**
-- ### [[App Report 1 (Anki‐Android)]]
+- ### [[App Report 1 (AnkiDroid)]]
 - ### [[App Report 1 (CodeEdit)]]
 ### **Final Deliverable**
 - ### [[Sprint 1]]
