@@ -90,7 +90,9 @@ Here, you find a previsualization of the final version of the Map:
 ![VD Map - Team 34 - 202420](https://github.com/user-attachments/assets/4966f285-f289-4bbe-864b-ac1ed77e0b9a)
 
 The **Map's color codes** which relate with one type of business question are the following:
+
 ![image](https://github.com/user-attachments/assets/c33ca025-a599-4170-b1e6-182bc738c394)
+
 
 And, the names given to the relationship between two databases (like DBR1 - Data Base Relation 1) can be explained as follows:
 
