@@ -98,9 +98,14 @@ They also have a very complete wiki that explains everything in more detail than
 
 
 ## Bussines Questions
+**Type 2: Direct User Experience Improvement**
+**BQ 1:** _How many times has the user used the 'Find and Replace' feature in the last week?_
 
+a. The data source would primarily come from the app’s event logs. Each time a user engages with the "Find and Replace" functionality, an event is recorded in these logs, capturing not just the action but also relevant metadata such as timestamps, the context of usage, and potentially the type of file or document being edited. This data could be accumulated in an internal analytics system, or it might be integrated with an external analytics service like Google Analytics, provided data privacy is maintained. Additionally, telemetry data plays a crucial role here by continuously tracking usage patterns across different sessions, which can then be stored in a centralized database for further analysis. If the app supports offline usage, some of this data might be temporarily cached locally on the user’s device before syncing with the server, ensuring that even offline interactions are accounted for when the data is aggregated and analyzed.
 
+**BQ 2:** _How much time does a typical user spend using the 'Split View' functionality compared to other features?_
 
+a. The data would be sourced from various tracking mechanisms within the app. Specifically, session tracking would be implemented to measure the duration of time the "Split View" is active, starting when the user engages the feature and stopping when they navigate away or close the application. The app might also collect detailed user interaction data, monitoring which UI components are actively in use and for how long. This data would be sent to a backend service that is designed to handle large volumes of time-series data, making it possible to analyze patterns over time. Cloud-based analytics tools like AWS CloudWatch could be employed to log this information, providing an in-depth understanding of how long users engage with "Split View" relative to other features, and enabling the identification of potential areas for UX/UI improvement.
 
 
 
