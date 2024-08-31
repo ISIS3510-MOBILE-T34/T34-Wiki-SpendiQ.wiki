@@ -42,3 +42,18 @@ But, what are those concepts? Well, here are the answers.
 
 ### Lines of code
 ## 3. Business Questions
+### Type 2 Business Questions
+
+#### Question 1: At what time of day do users most frequently engage in study sessions?
+- **Data Source:** User activity logs, including timestamps of study session starts.
+- **Display:** A heatmap in the app's statistics section showing peak study times, with a suggestion for the user's optimal study time based on their past behavior.
+
+#### Question 2: Which card types (text, image, audio) have the highest retention rates across all users?
+- **Data Source:** Card review history, including card type and retention success.
+- **Display:** A breakdown of retention rates by card type in the deck creation interface, encouraging users to incorporate high-retention card types.
+
+### Type 5/* Business Question
+
+#### Question: How does the adoption rate of new features correlate with both user satisfaction and app store ratings?
+- **Data Source:** Feature usage logs, in-app satisfaction surveys, and app store rating data.
+- **Benefit:** Helps prioritize feature development and allocate resources to areas that most impact user satisfaction and public perception, potentially improving user retention and acquisition.
