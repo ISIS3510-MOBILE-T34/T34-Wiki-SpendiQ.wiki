@@ -49,7 +49,10 @@ When you are creating cards, it is generally desirable to be able to create more
 
 Anki allows you to divide the content of your cards into separate pieces of information. You can tell Anki which pieces of information you want on each card, and Anki will take care of creating the cards for you, plus it will update them all if you make any future edits.
 
-## Core functionalities
+### Card Types :memo:
+
+### Note Types :black_nib:
+
 
 ## Revenue Model
 
