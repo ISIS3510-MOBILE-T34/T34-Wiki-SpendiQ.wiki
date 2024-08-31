@@ -89,6 +89,6 @@ The idea is to innovate in the field of personal finances apps by generating an 
 * What percentage of our app users show spending patterns indicative of being able to pay for premium features?
 
 #### Type 5
-* How does the frequency of setting and achieving savings goals correlate with user retention rates and the likelihood of upgrading to premium features?
+* How does the frequency of setting and achieving savings goals correlate with user retention rates and overall financial health indicators?
 
 ## 6. VD Map
