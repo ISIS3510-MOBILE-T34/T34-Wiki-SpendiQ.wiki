@@ -1,4 +1,4 @@
-# 1. IOS app review
+# 2. IOS app review
 **App name:** CodeEdit for macOS
 <br>
 **repository link:** https://github.com/CodeEditApp/CodeEdit?tab=readme-ov-file
