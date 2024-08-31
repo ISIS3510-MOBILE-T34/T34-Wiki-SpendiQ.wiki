@@ -7,14 +7,8 @@
            style="width: 100%; max-width: 800px; height: 150px; border-radius: 15px; box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.3); object-fit: cover; object-position: center;">
     </td>
   </tr>
-  <tr>
-    <td style="width: 60%; padding-left: 20px; vertical-align: top;">
-
-      Contents Index
-
-      TEAM 34
-  </tr>
 </table>
+
 Following, there is a list of pages which make up the Index of contents for our Organization.
 
 # Contents Index
