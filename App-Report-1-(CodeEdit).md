@@ -80,11 +80,19 @@ As for the repository, the main stats are:
 8. 219 issues (they can be from UI, Architecture/API, or Editor view)
 9. 987 pull requests (10 open and 977 closed)
 
+***
+
 Here we can see some GitHub insights to prove that the contributions to this project are consistent
+Code Frequency
 <img width="1512" alt="image" src="https://github.com/user-attachments/assets/a705d403-4ab7-4802-bd52-602d0cddab91">
+Pulse
 <img width="1512" alt="image" src="https://github.com/user-attachments/assets/f250854b-a789-4ab4-9340-7e9e039b5223">
+Contributors
 <img width="1512" alt="image" src="https://github.com/user-attachments/assets/9f5c915d-4d29-46e8-8675-8e561245d5ad">
 
+***
+They also have a very complete wiki that explains everything in more detail than the readme file in the main page
+<img width="1512" alt="image" src="https://github.com/user-attachments/assets/8c1292ea-c7d0-46b6-8cf8-9300e597bfe3">
 
 
 
