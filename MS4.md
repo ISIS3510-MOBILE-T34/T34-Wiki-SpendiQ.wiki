@@ -16,7 +16,7 @@ The idea is to innovate in the field of personal finances apps by generating an 
 
 ## 2. Analytics Persona
 
-![Analytic Persona](https://github.com/user-attachments/assets/d100e608-6be0-4dc4-be51-8ba69ebba092)
+![Analytic Persona](https://github.com/user-attachments/assets/0d45cd9c-5b71-492a-8a67-0da75b159ad8)
 
 ## 3. Problem-Alternative- Solutions
 #### Problem 1: The lack of consistency in recording minor expenses leads to an imbalance in the budget, creating the illusion of having more money than available.
