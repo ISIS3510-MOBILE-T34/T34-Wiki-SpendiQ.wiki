@@ -65,10 +65,10 @@ The Problems-Alternative-Solutions (PAS) framework is a structured approach to p
   - **Type 3 Justification:** This question is designed to analyze the impact of different app features on user engagement and satisfaction. By examining how users interact with manual versus automated features, the development team can identify which methods are more effective in retaining users and ensuring they are satisfied with the app. These insights can guide future development efforts, such as enhancing the most popular features or simplifying less-used ones, to optimize the overall user experience.
 
 - **How many times a day, on average, do users go between checking their budget statistics in the app?**
-  - **Type 3 Justification:** This question provides insights into user engagement with one of the app's core features—budget tracking. Understanding how frequently users interact with their budget statistics can help the development team assess the feature's value and identify opportunities for improvement. Frequent engagement might indicate that the feature is highly valued, whereas infrequent use could suggest that enhancements are needed to make the feature more user-friendly or informative.
+  - **Type 3 Justification:** This question provides insights into user engagement with one of the app's core features—budget tracking. Understanding how frequently users interact with their budget statistics can help the development team assess the feature's value and identify opportunities for improvement. Frequent engagement might indicate that the feature is highly valued, whereas infrequent use could suggest that enhancements are needed to make the feature more user-friendly or informative
 
 - **Which features of our budgeting tools are used most frequently by users who have successfully reduced their monthly expenses by 10% or more?**
-  - **Type 3 Justification:** By identifying which features are most effective in helping users achieve significant financial goals, this question informs the development team about which aspects of the app to promote or further develop. Understanding successful user behavior allows the team to prioritize features that have a proven impact on users' financial health, thereby enhancing the app's effectiveness and appeal.
+  - **Type 3 Justification:** By identifying which features are most effective in helping users achieve significant financial goals, this question informs the development team about which aspects of the app to promote or further develop. Understanding successful user behavior allows the team to prioritize features that have a proven impact on users' financial health, thereby enhancing the app's effectiveness and appeal
 
 ### Type 4 (1 question)
 - **What percentage of our app users show spending patterns indicative of being able to pay for premium features?**
@@ -76,7 +76,7 @@ The Problems-Alternative-Solutions (PAS) framework is a structured approach to p
 
 ### Type 5 (1 question)
 - **How does the frequency of setting and achieving savings goals correlate with user retention rates and overall financial health indicators?**
-  - **Type 5 Justification:** This question combines elements from multiple types, as it not only explores user behavior and engagement (Type 2/3) but also ties these factors to broader business metrics like retention and financial health (Type 4). By analyzing this correlation, the app can identify key drivers of user success and loyalty, which can inform both feature development and marketing strategies. The insights gained can help refine the app’s value proposition, making it more attractive to both existing and potential users.
+  - **Type 5 Justification:** This question combines elements from multiple types, as it not only explores user behavior and engagement (Type 2/3) but also ties these factors to broader business metrics like retention and financial health (Type 4). By analyzing this correlation, the app can identify key drivers of user success and loyalty, which can inform both feature development and marketing strategies. The insights gained can help refine the app’s value proposition, making it more attractive to both existing and potential users
 
 
 ## 6. VD Map
