@@ -1,3 +1,7 @@
+## **Full version of the App Report:**
+
+- [Full version of the App Report (Delivered by Bloque Neon)](https://docs.google.com/document/d/1g6Fn8F92Kr24HsoSq3TnzjwGdoV4B0ELwwwOJ37dXB8/edit?usp=sharing)
+
 # 1. AnkiDroid description
 
 ## General Description :ledger:
@@ -91,27 +95,28 @@ When you have found a deck you like or entered some notes in, it’s time to sta
 
 
 
-## 2. Repository description
+# 2. Repository description
 **Repository link:** https://github.com/ankidroid/Anki-Android
 
-### Languages used
+## Languages used
 
-### Commits
+## Commits
 
-### Lines of code
-## 3. Business Questions
-### Type 2 Business Questions
+## Lines of code
 
-#### Question 1: At what time of day do users most frequently engage in study sessions?
+# 3. Business Questions
+## Type 2 Business Questions
+
+### Question 1: At what time of day do users most frequently engage in study sessions?
 - **Data Source:** User activity logs, including timestamps of study session starts.
 - **Display:** A heatmap in the app's statistics section showing peak study times, with a suggestion for the user's optimal study time based on their past behavior.
 
-#### Question 2: Which card types (text, image, audio) have the highest retention rates across all users?
+### Question 2: Which card types (text, image, audio) have the highest retention rates across all users?
 - **Data Source:** Card review history, including card type and retention success.
 - **Display:** A breakdown of retention rates by card type in the deck creation interface, encouraging users to incorporate high-retention card types.
 
-### Type 5/* Business Question
+## Type 5/* Business Question
 
-#### Question: How does the adoption rate of new features correlate with both user satisfaction and app store ratings?
+### Question: How does the adoption rate of new features correlate with both user satisfaction and app store ratings?
 - **Data Source:** Feature usage logs, in-app satisfaction surveys, and app store rating data.
 - **Benefit:** Helps prioritize feature development and allocate resources to areas that most impact user satisfaction and public perception, potentially improving user retention and acquisition.
