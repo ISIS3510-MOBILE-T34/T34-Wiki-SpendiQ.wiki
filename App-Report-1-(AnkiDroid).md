@@ -56,9 +56,9 @@ Your 'collection' is all the material stored in Anki – your cards, notes, deck
 
 When you have found a deck you like or entered some notes in, it’s time to start studying.
 
-- **Decks**: Anki organizes study into "decks" and subdecks. When you select one, you can start a study session that includes new cards, learning cards, and review cards.
+- **Decks**: As explained, Anki organizes study into decks and subdecks. When you select one, you can start a study session that includes new cards, learning cards, and review cards.
 - **Study Process**: At the start, only the question is shown. After thinking of the answer, it is revealed, and you evaluate how well you remember it using buttons like "Again," "Hard," "Good," and "Easy." Depending on the chosen option, Anki adjusts the frequency with which you'll see the card again.
-- **Learning and Relearning Cards**: This involves learning steps with different intervals, such as 1 and 10 minutes by default. You can adjust these steps in the deck options.
+- **Learning and Relearning Cards**: This involves learning steps with different intervals, such as 1 and 10 minutes, by default. You can adjust these steps in the deck options.
 - **Review Cards**: After learning a card, it is reviewed at longer intervals. When answering, you can mark it as "Again," "Hard," "Good," or "Easy," which influences how often it will be reviewed in the future.
 - **Fuzz Factor**: Anki adds a small random factor to prevent cards introduced at the same time from always appearing together.
 - **Editing and More**: During study, you can edit notes, flag cards, suspend them, and perform other actions like setting the review date.
@@ -66,8 +66,26 @@ When you have found a deck you like or entered some notes in, it’s time to sta
 - **Keyboard Shortcuts**: There are multiple keyboard shortcuts to facilitate studying, such as using the spacebar to show answers and select "Good."
 - **Falling Behind**: If you fall behind, Anki prioritizes older cards. You can change the review order by creating a filtered deck.
 
+## Other features :star:
 
-## Revenue Model
+- Night mode
+- Whiteboard
+- Progress widget
+- Detailed statistics
+- Syncing with AnkiWeb
+- Write answers (optional)
+- Text-to-speech integration
+- More than 6000 pre-made decks
+- Spaced repetition (supermemo 2 algorithm)
+- Supported contents: text, images, sounds, MathJax
+- Add cards by intent from other applications like dictionaries
+
+## Revenue Model :moneybag:
+*More information about Anki's financing at the following [link](https://opencollective.com/ankidroid)*
+
+
+
+
 
 ## Downloads
 
