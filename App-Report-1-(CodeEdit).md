@@ -148,5 +148,9 @@ a. The data source would consist of detailed user activity logs, which capture e
 
 c. By analyzing peak usage times, the app’s developers can optimize performance during those hours, ensuring that the app runs smoothly when user activity is highest. Additionally, this information can be leveraged for strategic business decisions, such as timing the release of new features or updates when users are most active, or for placing targeted promotions and in-app messages that align with user habits. Ultimately, this data-driven approach can lead to improved user satisfaction, better retention rates, and the potential for increased revenue through targeted marketing and premium feature upsells.
 
+**Why is it type 4?**
+<br/>
+
+R/ This Business Question is classified as Type 4 because its primary objective is to leverage user data to create value for the business, rather than to enhance the direct user experience. In this case, the data on peak usage hours for advanced features such as Git integration or the built-in terminal can be used by the business to optimize performance, align marketing strategies, or even sell targeted advertisements during those high-usage periods. The focus is on extracting insights from user data to drive business decisions and generate revenue or improve the app's market positioning, which aligns with the goals of Type 4 questions.
 
 
