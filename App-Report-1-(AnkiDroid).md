@@ -51,7 +51,43 @@ Anki allows you to divide the content of your cards into separate pieces of info
 
 ### Card Types :memo:
 
+In order for Anki to create cards based on our notes, we need to give it a blueprint that says which fields should be displayed on the front or back of each card. This blueprint is called a 'card type'. Each type of note can have one or more card types; when you add a note, Anki will create one card for each card type.
+
+Each card type has two 'templates', one for the question and one for the answer. In the above French example, we wanted the recognition card to look like this:
+
+`Q: Bonjour` <br>
+`A: Hello`<br>
+   `Page #12`<br>
+To do this, we can set the question and answer templates to:
+
+`Q: {{French}}` <br>
+`A: {{English}} <br>` <br>
+   `Page #{{Page}}`
+
+By surrounding a field name in double curly brackets, we tell Anki to replace that section with the actual information in the field. Anything not surrounded by curly brackets remains the same on each card. (For instance, we don’t have to type “Page #” into the Page field when adding material – it’s added automatically to every card.)
+
 ### Note Types :black_nib:
+Anki allows you to create different types of notes for different material. Each type of note has its own set of fields and card types. It’s a good idea to create a separate note type for each broad topic you’re studying. In the above French example, we might create a note type called “French” for that. If we wanted to learn capital cities, we could create a separate note type for that as well, with fields such as “Country” and “Capital City”.
+
+When Anki checks for duplicates, it only compares other notes of the same type. Thus if you add a capital city called “Orange” using the capital city note type, you won’t see a duplicate message when it comes time to learn how to say “orange” in French.
+
+When you create a new collection, Anki automatically adds some standard note types to it. These note types are provided to make Anki easier for new users, but in the long run it’s recommended you define your own note types for the content you are learning. The standard note types are as follows:
+
+- Basic: Has Front and Back fields, and will create one card. Text you enter in Front will appear on the front of the card, and text you enter in Back will appear on the back of the card.
+
+    - Basic (and reversed card): Creates two cards for the text you enter: one from front→back and one from back→front.
+
+    - Basic (optional reversed card): This is a front→back card, and optionally a back→front card. To do this, it has a third field called “Add Reverse.” If you enter any text into that field, a reverse card will be created.
+
+    - Basic (type in the answer): This is essentially Basic, with an extra text box on the front where you can type your answer in, after flipping to the back your input would be checked and compared with the answer.
+
+    - Cloze: A note type which makes it easy to select text and turn it into a cloze deletion (e.g., “Man landed on the moon in […​]” → “Man landed on the moon in 1969”).
+
+    - Image Occlusion: Like the cloze notetype, but it works with images instead of text, which is especially useful when studying material that heavily relies on images, such as anatomy, geography, and more.
+
+### Collection :notebook_with_decorative_cover:
+Your 'collection' is all the material stored in Anki – your cards, notes, decks, note types, deck options, and so on.
+
 
 
 ## Revenue Model
