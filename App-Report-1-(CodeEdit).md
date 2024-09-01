@@ -94,6 +94,14 @@ As a team, we could recognize that the names of the branches are directly relate
 
 Although we think that having a separate branch for each feature is a good idea, the truth is that they are not really following a defined structure for naming the branches and it's difficult to identify the objective of each one of them. We know the main problem for this may be the nature of the project, which is open source, and different developers have their different preferences, but this makes us reflect on the importance of having an organized repository.
 
+now, talking about the **forks** amount, we identify that, by August the 31st, they have a total of 997:
+
+![image](https://github.com/user-attachments/assets/4bda0e5f-8422-440a-a0b8-5f43bac08b4d)
+
+This number can show us an approximate of the quantity of contributors that it has had over its existence, and it totally makes sense again, because we are talking about an open source project. The developers that wish to contribute, can fork the repository, make changes and then request to add them inside the main application.
+
+## **GitHub Insights Analyzed**
+
 Here we can see some GitHub insights to prove that the contributions to this project are consistent
 <br/>
 Code Frequency
