@@ -129,6 +129,8 @@ b. The peak hours of user activity would be visually represented on the "Usage f
 
 <img width="1340" alt="Peak_Hours" src="https://github.com/user-attachments/assets/4058c583-aa3c-4da7-968a-baca9a34d77b">
 
+Why is it type 2?
+R/ This Business Question is categorized as Type 2, even though it involves telemetry data, because its primary focus is on improving the direct user experience by providing actionable insights to the user. Unlike Type 1 questions, which are typically concerned with internal monitoring and stability, this BQ uses telemetry to create a visual representation (the "Usage frequency" graph) that users interact with directly. The graph helps users understand their behavior patterns or how the app is being used by others, enhancing their experience by making the app more informative and user-friendly. Therefore, the key difference lies in the end goal: while the data collection method might resemble Type 1, the intent and application of this data align with Type 2, which is centered around user experience improvement.
 
 **BQ 2:** _?_
 
