@@ -82,6 +82,18 @@ As for the repository, the main stats are:
 
 ***
 
+## **About branches and forks in the repository**
+
+![image](https://github.com/user-attachments/assets/c083be42-3abc-449f-a5ac-421b4c74f542)
+
+The project counts with a total of 19 branches but, in reality, only about 4 of them are active according to GitHub:
+
+![image](https://github.com/user-attachments/assets/a54c5ba0-5137-44ec-b5f7-c9ca8800b18d)
+
+As a team, we could recognize that the names of the branches are directly related to names of features that developers are working on. For example, in the branch "feat/1760/fuzzy-search-themes", we can see that the work is focused on a specific feature called "fuzzy-search-themes" which has a relative path inside the project. 
+
+Although we think that having a separate branch for each feature is a good idea, the truth is that they are not really following a defined structure for naming the branches and it's difficult to identify the objective of each one of them. We know the main problem for this may be the nature of the project, which is open source, and different developers have their different preferences, but this makes us reflect on the importance of having an organized repository.
+
 Here we can see some GitHub insights to prove that the contributions to this project are consistent
 <br/>
 Code Frequency
