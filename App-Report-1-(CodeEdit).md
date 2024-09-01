@@ -20,7 +20,7 @@ The idea they are generating is CodeEdit: a code editor that allow users to have
 
 We think the main feature is ofcourse, supporting not IOS-oriented projects but added to that is the capability to transition from a lightweight experience like TextEdit to a complete rich-feature experience like Xcode.
 ![image](https://github.com/user-attachments/assets/d6951b8f-5764-4989-80c9-68eb02e1d9f6)
-According to the app's community included features are:
+According to the app's community, the included features are:
 - syntax highlighting
 - code completion
 - project find and replace
