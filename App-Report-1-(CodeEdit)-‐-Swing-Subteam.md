@@ -3,6 +3,11 @@
 <br>
 **repository link:** https://github.com/CodeEditApp/CodeEdit?tab=readme-ov-file
 <br/>
+
+## **Full version of the App Report:**
+
+- [Full version of the App Report (Delivered by Bloque Neon)](https://docs.google.com/document/d/1Qa1AIRJvEYwopE004ie15MkeYOCzl2boVp0pxRTiABg/edit?usp=sharing)
+
 ## App description
 ### Problem and motivation
 This app is very well documented and so for that they describe the problem and the motivation they had to propose this idea.
