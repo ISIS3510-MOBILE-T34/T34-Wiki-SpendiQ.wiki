@@ -101,19 +101,20 @@ They also have a very complete wiki that explains everything in more detail than
 **Type 2: Direct User Experience Improvement**
 <br/>
 
-**BQ 1:** _How many times has the user used the 'Find and Replace' feature in the last week?_
+**BQ 1:** _What are the peak hours of user activity for the 'Usage frequency' graph displayed in the app?_
 
-a. The data source would primarily come from the app’s event logs. Each time a user engages with the "Find and Replace" functionality, an event is recorded in these logs, capturing not just the action but also relevant metadata such as timestamps, the context of usage, and potentially the type of file or document being edited. This data could be accumulated in an internal analytics system, or it might be integrated with an external analytics service like Google Analytics, provided data privacy is maintained. Additionally, telemetry data plays a crucial role here by continuously tracking usage patterns across different sessions, which can then be stored in a centralized database for further analysis. If the app supports offline usage, some of this data might be temporarily cached locally on the user’s device before syncing with the server, ensuring that even offline interactions are accounted for when the data is aggregated and analyzed.
+a. The data source for this question would be primarily derived from the app’s telemetry and usage logs, specifically focusing on when users interact with the features that populate the "Usage frequency" graph. Each interaction would be timestamped and recorded in a centralized database that aggregates this data over time. This information can then be analyzed to determine peak usage periods throughout the day. Additionally, the app could use real-time data streaming services to track and analyze user activity as it happens, providing up-to-the-minute insights into the busiest times for the app's usage.
 
-b. This information is displayed on the mobile app in a user-friendly dashboard under a "Usage Statistics" section. The app present this data in the form of a simple bar chart or list that shows the frequency of use for different features, including "Find and Replace." This not only allows users to see their recent activity but also helps them understand which tools they rely on the most, potentially improving their workflow by highlighting underused features that could be beneficial.
+b. The peak hours of user activity would be visually represented on the "Usage frequency" graph within the app. As shown in the image, this graph uses different-sized red dots to indicate the frequency of usage at different times of the day, with larger dots representing higher activity. Users can easily interpret this information at a glance, allowing them to understand when they or other users are most active. This visual feedback can be instrumental in helping users optimize their work schedules or identify periods of high traffic that might affect app performance.
+
+<img width="1340" alt="Peak_Hours" src="https://github.com/user-attachments/assets/4058c583-aa3c-4da7-968a-baca9a34d77b">
 
 
+**BQ 2:** _?_
 
-**BQ 2:** _How much time does a typical user spend using the 'Split View' functionality compared to other features?_
+a. 
 
-a. The data would be sourced from various tracking mechanisms within the app. Specifically, session tracking would be implemented to measure the duration of time the "Split View" is active, starting when the user engages the feature and stopping when they navigate away or close the application. The app might also collect detailed user interaction data, monitoring which UI components are actively in use and for how long. This data would be sent to a backend service that is designed to handle large volumes of time-series data, making it possible to analyze patterns over time. Cloud-based analytics tools like AWS CloudWatch could be employed to log this information, providing an in-depth understanding of how long users engage with "Split View" relative to other features, and enabling the identification of potential areas for UX/UI improvement.
-
-b. The app display this data as part of a broader "Time Spent" analysis. Within a dedicated section of the app, users see pie timelines that break down their session time by feature, with "Split View" highlighted alongside other commonly used tools. This visual representation enable users to gain insights into their productivity patterns and adjust their usage to maximize efficiency, perhaps by prioritizing features that save them the most time.
+b. 
 
 **Type 4: Benefits from Data**
 <br/>
