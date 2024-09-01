@@ -133,11 +133,33 @@ b. The peak hours of user activity would be visually represented on the "Usage f
 <br/>
 R/ This Business Question is categorized as Type 2, even though it involves telemetry data, because its primary focus is on improving the direct user experience by providing actionable insights to the user. Unlike Type 1 questions, which are typically concerned with internal monitoring and stability, this BQ uses telemetry to create a visual representation (the "Usage frequency" graph) that users interact with directly. The graph helps users understand their behavior patterns or how the app is being used by others, enhancing their experience by making the app more informative and user-friendly. Therefore, the key difference lies in the end goal: while the data collection method might resemble Type 1, the intent and application of this data align with Type 2, which is centered around user experience improvement.
 
-**BQ 2:** _?_
 
-a. 
+**BQ2: Is there a way to search and find a group of keywords in the files of the project I'm working on?**
 
-b. 
+Describe which is a possible data source for the BQs 
+
+The data source that we as a team believe is most closely related to the functionality that answers this question is a local analytics engine in the form of a database that stores all the code written in each file created and is subsequently capable of applying operations on the entire text.
+
+In the case of the current question, the local analytics engine is surely capable of performing an operation to find which line or lines of the written program contain the keywords being searched for. When it finds them, it returns this position to the program and, in the search section, shows the different files where it found the words and a drop-down view to display the line of code where they were found.
+
+For type 2 BQs describe/show how it is displayed on the mobile app
+
+Below is the application in operation, as you can see, it has a code editor view reminiscent of Visual Studio Code. In this case, the example is shown where the user wants to search for a keyword and, to do so, opens the "Find" tab and specifically with the "Text" and "Containing" settings.
+
+![image](https://github.com/user-attachments/assets/6bdaff9f-5970-43a8-bc07-598960f3ac72)
+
+The following example shows an example of a user who would like to search for the word "all" in the files of his project. As you can see, on the left, in the section dedicated to this functionality, there is a list of files where the searched word was found and a drop-down list in each one, which allows you to see the different lines of code where the word was found.
+
+![image](https://github.com/user-attachments/assets/0bde1dc8-edf1-4022-9f17-c2a98053139b)
+
+Additionally, in the same image you can see that, by clicking on the line "const [todos, setTodos] = ...", the user can be directed to the line of code in the editor where that keyword appears.
+
+
+**Why is it a Type 2 question?**
+
+This Business Question is a type 2 question, because it is completely focused on the user experience, for any user who wants to have an easier way to find a keyword within their project. The information is obtained locally and the application allows them to save time and work searching for parts of the code manually.
+
+
 
 **Type 4: Benefits from Data**
 <br/>
