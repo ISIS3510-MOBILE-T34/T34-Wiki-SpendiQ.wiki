@@ -1,6 +1,9 @@
 # 1. AnkiDroid description
 
 ## General Description :ledger:
+
+*More information about Anki at the following [link](https://docs.ankiweb.net)*
+
 Anki is a program designed to make remembering information easier. It’s more efficient than conventional study methods, allowing you to reduce study time while increasing the amount of information you can retain. The software helps you memorize content by automatically repeating it over increasing intervals based on your responses, removing the need to manually track what and when to study. You can create notes with the content you need to memorize or download pre-made decks. Anki's scheduler ensures you review content precisely when you need to.
 
 Anki is versatile and can be used for a variety of purposes:
