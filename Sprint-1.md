@@ -6,6 +6,7 @@
     - [1.4. Value proposal](#14-value-proposal) <br>
 
 - [2. PAS Structure](#2-pas-structure)  <br>
+    - [2.1. PAS 1](#21-pas-1) <br>
 - [3. Context Canva](#3-context-canva)  <br>
 - [4. Personas](#4-personas)  <br>
 - [5. Empathy maps](#5-empathy-maps)  <br>
@@ -25,6 +26,9 @@
 
 
 ## 2. PAS Structure
+### 2.1. PAS 1
+### 2.1. PAS 1
+### 2.1. PAS 1### 2.1. PAS 1
 
 Contenido de la sección 2...
 
