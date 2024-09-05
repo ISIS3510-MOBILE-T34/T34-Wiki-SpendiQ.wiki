@@ -77,12 +77,13 @@
 
 ## 4. Personas
 ### 4.1. Persona 1
+![image](https://github.com/user-attachments/assets/e8d42399-a197-42e3-8d95-a66af95cfef2)
 ### 4.2. Persona 2
 ![image](https://github.com/user-attachments/assets/bb5a64bb-689a-45e0-8108-e11b131e0b82)
-
 ### 4.3. Persona 3
 ![image](https://github.com/user-attachments/assets/22eca14e-c99c-4afd-b3bf-80db0da97d8f)
 ### 4.4. Persona 4
+![image](https://github.com/user-attachments/assets/6239eb4b-dab1-451d-84fa-32ff25458f2f)
 ### 4.5. Analytics persona
 
 
@@ -145,13 +146,15 @@ Video link -->
 
 ## 11. Team 34 Contributions
 #### 11.1. Alonso Hernández
+- [4.4. Persona 4](#44-persona-4) <br>
 #### 11.2. Daniel Clavijo 
 #### 11.3. Juan David Salguero
+- [4.1. Persona 1](#41-persona-1) <br>
 #### 11.4. Juan Diego Ortega
-- [4.4. Persona 4](#44-persona-4) <br>
+- [4.3. Persona 3](#42-persona-2) <br>
 
 #### 11.5. Jose David Florez
 #### 11.6. Nicolás Diaz 
-- [4.3. Persona 3](#43-persona-3) <br>
+- [4.2. Persona 2](#42-persona-2) <br>
 
 
