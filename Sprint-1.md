@@ -69,6 +69,8 @@
 
 
 ## 3. Context Canva
+![image](https://github.com/user-attachments/assets/176ea73f-9c36-4202-b030-500f9af93249)
+
 
 
 
