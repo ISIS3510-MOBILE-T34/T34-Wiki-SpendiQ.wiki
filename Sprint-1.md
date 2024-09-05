@@ -1,4 +1,4 @@
-## ÍNDEX
+## Índex
 [1. Problem, solution and revenue model description](#1-problem-solution-and-revenue-model-description)  
 [2. PAS Structure](#2-pas-structure)  
 [3. Context Canva](#3-context-canva)  
