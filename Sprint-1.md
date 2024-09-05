@@ -78,6 +78,8 @@
 ## 4. Personas
 ### 4.1. Persona 1
 ### 4.2. Persona 2
+![image](https://github.com/user-attachments/assets/bb5a64bb-689a-45e0-8108-e11b131e0b82)
+
 ### 4.3. Persona 3
 ![image](https://github.com/user-attachments/assets/22eca14e-c99c-4afd-b3bf-80db0da97d8f)
 ### 4.4. Persona 4
@@ -146,9 +148,10 @@ Video link -->
 #### 11.2. Daniel Clavijo 
 #### 11.3. Juan David Salguero
 #### 11.4. Juan Diego Ortega
-- [4.3. Persona 3](#43-persona-3) <br>
+- [4.4. Persona 4](#44-persona-4) <br>
 
 #### 11.5. Jose David Florez
 #### 11.6. Nicolás Diaz 
+- [4.3. Persona 3](#43-persona-3) <br>
 
 
