@@ -275,13 +275,13 @@ Video link --> *TO-DO*
 - [5.3. Empathy map 3](#53-empathy-map-3)
 - [4.2. Persona 2](#42-persona-2)
 - [6.2. Type 2](#62-type-2)
-- [Sprint 1 Delivery](#INDEX)
+- [Sprint 1 Delivery](#)
 #### 11.5. Jose David Florez
 - [2.9. PAS 9](#29-pas-9)
 - [2.10. PAS 10](#210-pas-10)
 - [4.2. Persona 2](#42-persona-2)
 - [6.3. Type 3](#63-type-3)
-- [6.4. Type 4](#64-type-4) <br>
+- [6.4. Type 4](#64-type-4)
 #### 11.6. Nicolás Diaz 
 - [2.11. PAS 11](#211-pas-11)
 - [2.12. PAS 12](#212-pas-12)
