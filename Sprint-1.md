@@ -172,8 +172,11 @@ The Problems-Alternative-Solutions (PAS) framework is a structured approach to p
 **3. Which features of our budgeting tools are used most frequently by users who have successfully reduced their monthly expenses by 10% or more?** <br>
 &emsp;**Justification:** By identifying which features are most effective in helping users achieve significant financial goals, this question informs the development team about which aspects of the app to promote or further develop. Understanding successful user behavior allows the team to prioritize features that have a proven impact on users' financial health, thereby enhancing the app's effectiveness and appeal
 
-**4. How does the use of location-based contextual notifications affect user retention and overall satisfaction with the app?** <br>
-&emsp;**Justification:** Location-based contextual notifications have the potential to enrich the user experience by providing relevant information at the right time. By analyzing the relationship between the frequency of these notifications and user retention, the team can assess whether this feature actually provides value or is intrusive. In addition, if users who receive such personalized alerts tend to use the app for a longer period of time, it could be an indication that this approach should be enhanced.
+**4. What percentage of recommendations given based on a person's current location were followed by users in the last month?** <br>
+&emsp;**Justification:** This question seeks concrete data on the effectiveness of location-based notifications. Knowing how many recommendations have been followed allows the development team to assess the real impact of this functionality on users' financial decision making. This analysis is key to determine if the feature is meeting its objective, or if it needs to be improved to maximize user interaction and added value.
+
+
+
 
 
 ### 6.4. Type 4
