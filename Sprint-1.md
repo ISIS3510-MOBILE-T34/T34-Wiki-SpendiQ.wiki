@@ -146,6 +146,8 @@ Video link -->
 #### 11.2. Daniel Clavijo 
 #### 11.3. Juan David Salguero
 #### 11.4. Juan Diego Ortega
+- [4.3. Persona 3](#43-persona-3) <br>
+
 #### 11.5. Jose David Florez
 #### 11.6. Nicolás Diaz 
 
