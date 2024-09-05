@@ -9,7 +9,7 @@
 [8. Functional scenarios](#8-functional-scenarios)  
 [9. Quality scenarios](#9-quality-scenarios)  
 [10. Ethics component](#10-ethics-component)
-[11. Team 34 contributions](#11-team-34-contribitions) 
+[11. Team 34 contributions](#11-team-34-contributions) 
 
 ## 1. Problem, solution and revenue model description
 
