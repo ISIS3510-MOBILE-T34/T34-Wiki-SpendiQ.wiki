@@ -8,7 +8,8 @@
 [7. VD Map](#7-vd-map)  
 [8. Functional scenarios](#8-functional-scenarios)  
 [9. Quality scenarios](#9-quality-scenarios)  
-[10. Ethics component](#10-ethics-component)  
+[10. Ethics component](#10-ethics-component)
+[11. Team 34 contributions](#11-team-34-contribitions) 
 
 ## 1. Problem, solution and revenue model description
 
@@ -50,5 +51,7 @@ Contenido de la sección 9...
 
 Contenido de la sección 10...
 
+## 11. Team 34 contributions
 
+makinas de chambeo
 
