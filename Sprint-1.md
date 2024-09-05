@@ -115,22 +115,24 @@ The Problems-Alternative-Solutions (PAS) framework is a structured approach to p
 
 ## 4. Personas
 ### 4.1. Persona 1
-![image](https://github.com/user-attachments/assets/e8d42399-a197-42e3-8d95-a66af95cfef2)
+
 ### 4.2. Persona 2
-![image](https://github.com/user-attachments/assets/bb5a64bb-689a-45e0-8108-e11b131e0b82)
+
 ### 4.3. Persona 3
-![image](https://github.com/user-attachments/assets/22eca14e-c99c-4afd-b3bf-80db0da97d8f)
-### 4.4. Persona 4
-![image](https://github.com/user-attachments/assets/6239eb4b-dab1-451d-84fa-32ff25458f2f)
+
 ### 4.5. Analytics persona
 
 
 
 ## 5. Empathy maps
 ### 5.1. Empathy map 1
+![image](https://github.com/user-attachments/assets/e8d42399-a197-42e3-8d95-a66af95cfef2)
 ### 5.2. Empathy map 2
+![image](https://github.com/user-attachments/assets/bb5a64bb-689a-45e0-8108-e11b131e0b82)
 ### 5.3. Empathy map 3
+![image](https://github.com/user-attachments/assets/22eca14e-c99c-4afd-b3bf-80db0da97d8f)
 ### 5.4. Empathy map 4
+![image](https://github.com/user-attachments/assets/6239eb4b-dab1-451d-84fa-32ff25458f2f)
 
 
 
@@ -186,24 +188,26 @@ Video link -->
 #### 11.1. Alonso Hernández
 - [2.1. PAS 1](#21-pas-1)
 - [2.2. PAS 2](#22-pas-2)
-- [4.4. Persona 4](#44-persona-4) 
+- [5.4. Empathy map 4](#54-empathy-map-4) <br>
 #### 11.2. Daniel Clavijo 
 - [2.3. PAS 3](#23-pas-3)
 - [2.4. PAS 4](#24-pas-4)
 #### 11.3. Juan David Salguero
 - [2.5. PAS 5](#25-pas-5)
 - [2.6. PAS 6](#26-pas-6)
-- [4.1. Persona 1](#41-persona-1) 
+- [5.1. Empathy map 1](#51-empathy-map-1) <br>
 #### 11.4. Juan Diego Ortega
 - [2.7. PAS 7](#27-pas-7)
 - [2.8. PAS 8](#28-pas-8)
-- [4.3. Persona 3](#42-persona-2) 
+- [5.3. Empathy map 3](#53-empathy-map-3) <br>
 #### 11.5. Jose David Florez
 - [2.9. PAS 9](#29-pas-9)
 - [2.10. PAS 10](#210-pas-10)
 #### 11.6. Nicolás Diaz 
 - [2.11. PAS 11](#211-pas-11)
 - [2.12. PAS 12](#212-pas-12)
-- [4.2. Persona 2](#42-persona-2) 
+- [5.2. Empathy map 2](#52-empathy-map-2) <br>
+
+
 
 
