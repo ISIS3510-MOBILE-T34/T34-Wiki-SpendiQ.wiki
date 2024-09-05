@@ -5,16 +5,16 @@
     - [1.3. Revenue model](#13-revenue-model) <br>
     - [1.4. Value proposal](#14-value-proposal) <br>
 
-[2. PAS Structure](#2-pas-structure)  <br>
-[3. Context Canva](#3-context-canva)  <br>
-[4. Personas](#4-personas)  <br>
-[5. Empathy maps](#5-empathy-maps)  <br>
-[6. Business Questions](#6-business-questions)  <br>
-[7. VD Map](#7-vd-map)  <br>
-[8. Functional scenarios](#8-functional-scenarios)  <br>
-[9. Quality scenarios](#9-quality-scenarios)  <br>
-[10. Ethics component](#10-ethics-component) <br>
-[11. Team 34 contributions](#11-team-34-contributions) <br>
+-[2. PAS Structure](#2-pas-structure)  <br>
+-[3. Context Canva](#3-context-canva)  <br>
+-[4. Personas](#4-personas)  <br>
+-[5. Empathy maps](#5-empathy-maps)  <br>
+-[6. Business Questions](#6-business-questions)  <br>
+-[7. VD Map](#7-vd-map)  <br>
+-[8. Functional scenarios](#8-functional-scenarios)  <br>
+-[9. Quality scenarios](#9-quality-scenarios)  <br>
+-[10. Ethics component](#10-ethics-component) <br>
+-[11. Team 34 contributions](#11-team-34-contributions) <br>
 
 ## 1. Detail description
 ### 1.1. Selected problem
