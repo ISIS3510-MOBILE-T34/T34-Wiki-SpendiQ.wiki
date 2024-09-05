@@ -28,10 +28,21 @@
     - [6.5. Type 5](#65-type-5) <br>
 - [7. VD Map](#7-vd-map)  <br>
 - [8. Functional scenarios](#8-functional-scenarios)  <br>
+ &emsp;[8.1. FS 1](#81-FS-1) &emsp; &nbsp; &nbsp; &nbsp;[8.2. FS 2](#82-FS-2) &emsp; &nbsp; &nbsp; &nbsp;&nbsp;[8.3. FS 3](#83-FS-3) &emsp; &nbsp;&nbsp;&nbsp;[8.4. FS 4](#84-FS-4) <br>
+ &emsp;[8.5. FS 5](#85-FS-5) &emsp; &nbsp; &nbsp; &nbsp;[8.6. FS 6](#86-FS-6) &emsp; &nbsp; &nbsp;&nbsp;&nbsp; [8.7. FS 7](#87-FS-7) &emsp; &nbsp;&nbsp;&nbsp;[8.8. FS 8](#88-FS-8) <br>
+ &emsp;[8.9. FS 9](#89-FS-9) &emsp; &nbsp; &nbsp; &nbsp;[8.10. FS 10](#810-FS-10) &emsp; &nbsp; [8.11. FS 1](#811-FS-11) &emsp; &nbsp;[8.12. FS 12](#812-FS-12) <br>
 - [9. Quality scenarios](#9-quality-scenarios)  <br>
+ &emsp;[9.1. QS 1](#91-QS-1) &emsp; &nbsp; &nbsp; &nbsp;[9.2. QS 2](#92-QS-2) &emsp; &nbsp; &nbsp; &nbsp;&nbsp;[9.3. QS 3](#93-QS-3) &emsp; &nbsp;&nbsp;&nbsp;[9.4. QS 4](#94-QS-4) <br>
+ &emsp;[9.5. QS 5](#95-QS-5) &emsp; &nbsp; &nbsp; &nbsp;[9.6. QS 6](#96-QS-6) &emsp; &nbsp; &nbsp;&nbsp;&nbsp; [9.7. QS 7](#97-QS-7) &emsp; &nbsp;&nbsp;&nbsp;[9.8. QS 8](#98-QS-8) <br>
+ &emsp;[9.9. QS 9](#99-QS-9) &emsp; &nbsp; &nbsp; &nbsp;[9.10. QS 10](#910-QS-10) &emsp; &nbsp; [9.11. QS 1](#911-QS-11) &emsp; &nbsp;[9.12. QS 12](#912-QS-12) <br>
 - [10. Ethics component](#10-ethics-component) <br>
 - [11. Team 34 contributions](#11-team-34-contributions) <br>
-
+    - [11.1. Alonso Hernández](#111-alonso-heranndez) <br>
+    - [11.2. Daniel Clavijo](#112-daniel-clavijo) <br>
+    - [11.3. Juan David Salguero](#113-juan-david-salguero) <br>
+    - [11.4. Juan Diego Ortega](#114-juan-diego-ortega) <br>
+    - [11.5. Jose David Florez](#115-jose-david-florez) <br>
+    - [11.5. Nicolás Diaz](#116-nicolas-diaz) <br>
 
 
 ## 1. Detail description
@@ -91,22 +102,46 @@
 
 
 ## 8. Functional scenarios
-
+### 8.1. Functional scenario 1
+### 8.2. Functional scenario 2
+### 8.3. Functional scenario 3
+### 8.4. Functional scenario 4
+### 8.5. Functional scenario 5
+### 8.6. Functional scenario 6 
+### 8.7. Functional scenario 7
+### 8.8. Functional scenario 8
+### 8.9. Functional scenario 9
+### 8.10. Functional scenario 10
+### 8.11. Functional scenario 11
+### 8.12. Functional scenario 12
 
 
 ## 9. Quality scenarios
-
+### 9.1. Quiality scenario 1
+### 9.2. Quiality scenario 2
+### 9.3. Quiality scenario 3
+### 9.4. Quiality scenario 4
+### 9.5. Quiality scenario 5
+### 9.6. Quiality scenario 6 
+### 9.7. Quiality scenario 7
+### 9.8. Quiality scenario 8
+### 9.9. Quiality scenario 9
+### 9.10. Quiality scenario 10
+### 9.11. Quiality scenario 11
+### 9.12. Quiality scenario 12
 
 
 ## 10. Ethics component
-
 Video link -->
 
-## 11. Team 34 contributions
-#### Alonso
-#### Daniel
-#### Juan David
-#### Juan Diego
-#### José
-#### Nicolás
+
+
+## 11. Team 34 Contributions
+#### Alonso Hernández
+#### Daniel Clavijo 
+#### Juan David Salguero
+#### Juan Diego Ortega
+#### Jose David Florez
+#### Nicolás Diaz 
+
 
