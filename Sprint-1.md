@@ -1,5 +1,10 @@
 ## Índex
-[1. Problem, solution and revenue model description](#1-problem-solution-and-revenue-model-description) <br>
+- [1. Datail description](#1-detail-description) <br>
+    - [1.1. Selected problem](#1-1-selected-problem) <br>
+    - [1.2. Proposed solution](#1-detail-description) <br>
+    - [1.3. Revenue model](#1-detail-description) <br>
+    - [1.4. Value proposal](#1-detail-description) <br>
+
 [2. PAS Structure](#2-pas-structure)  <br>
 [3. Context Canva](#3-context-canva)  <br>
 [4. Personas](#4-personas)  <br>
@@ -11,9 +16,13 @@
 [10. Ethics component](#10-ethics-component) <br>
 [11. Team 34 contributions](#11-team-34-contributions) <br>
 
-## 1. Problem, solution and revenue model description
+## 1. Detal description
+### 1.1. Selected problem
+### 1.2. Proposed solution
+### 1.3. Revenue model
+### 1.4. Value proposal
 
-Contenido de la sección 1...
+
 
 ## 2. PAS Structure
 
