@@ -110,13 +110,19 @@ When you have found a deck you like or entered some notes in, it’s time to sta
 ### Question 1: At what time of day do users most frequently engage in study sessions?
 - **Data Source:** User activity logs, including timestamps of study session starts.
 - **Display:** A heatmap in the app's statistics section showing peak study times, with a suggestion for the user's optimal study time based on their past behavior.
+- **Justification:** This is a Type 2 question because it directly enhances the user experience by providing personalized insights on optimal study times based on their behavior.
+
 
 ### Question 2: Which card types (text, image, audio) have the highest retention rates across all users?
 - **Data Source:** Card review history, including card type and retention success.
 - **Display:** A breakdown of retention rates by card type in the deck creation interface, encouraging users to incorporate high-retention card types.
+- **Justification:** This is a Type 2 question, as it helps users optimize their learning experience by highlighting which card types lead to the highest retention.
 
-## Type 5/* Business Question
+## Type */5 Business Question
 
 ### Question: How does the adoption rate of new features correlate with both user satisfaction and app store ratings?
 - **Data Source:** Feature usage logs, in-app satisfaction surveys, and app store rating data.
 - **Benefit:** Helps prioritize feature development and allocate resources to areas that most impact user satisfaction and public perception, potentially improving user retention and acquisition.
+- **Justification:** This is a Type */5 question because it combines Type 2's focus on improving user experience through satisfaction with Type 4's emphasis on strategic business insights by analyzing the impact of feature adoption on app store ratings.
+
+
