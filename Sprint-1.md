@@ -163,10 +163,10 @@ The Problems-Alternative-Solutions (PAS) framework is a structured approach to p
 #### 1. How does the frequency of manual expense entry versus automated transaction importing correlate with user retention and overall satisfaction with the app?
 &emsp;**Justification:** This question is designed to analyze the impact of different app features on user engagement and satisfaction. By examining how users interact with manual versus automated features, the development team can identify which methods are more effective in retaining users and ensuring they are satisfied with the app. These insights can guide future development efforts, such as enhancing the most popular features or simplifying less-used ones, to optimize the overall user experience.
 
-#### 2. How many times a day, on average, do users go between checking their budget statistics in the app?**
+#### 2. How many times a day, on average, do users go between checking their budget statistics in the app?
 &emsp;**Justification:** This question provides insights into user engagement with one of the app's core features—budget tracking. Understanding how frequently users interact with their budget statistics can help the development team assess the feature's value and identify opportunities for improvement. Frequent engagement might indicate that the feature is highly valued, whereas infrequent use could suggest that enhancements are needed to make the feature more user-friendly or informative
 
-#### 3. Which features of our budgeting tools are used most frequently by users who have successfully reduced their monthly expenses by 10% or more?**
+#### 3. Which features of our budgeting tools are used most frequently by users who have successfully reduced their monthly expenses by 10% or more?
 &emsp;**Justification:** By identifying which features are most effective in helping users achieve significant financial goals, this question informs the development team about which aspects of the app to promote or further develop. Understanding successful user behavior allows the team to prioritize features that have a proven impact on users' financial health, thereby enhancing the app's effectiveness and appeal
 
 #### 4. TO-DO
