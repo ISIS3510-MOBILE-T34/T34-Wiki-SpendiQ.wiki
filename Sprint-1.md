@@ -14,7 +14,7 @@
     - [4.1. Persona 1](#41-persona-1) <br>
     - [4.2. Persona 2](#42-persona-2) <br>
     - [4.3. Persona 3](#43-persona-3) <br>
-    - [4.4. Persona 3](#44-persona-4) <br>
+    - [4.4. Persona 4](#44-persona-4) <br>
     - [4.5. Analytics persona](#45-analytics-persona) <br>
 - [5. Empathy maps](#5-empathy-maps)  <br>
     - [5.1. Empathy map 1](#51-empathy-map-1) <br>
