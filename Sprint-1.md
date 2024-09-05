@@ -1,5 +1,5 @@
 ## Índex
-[1. Problem, solution and revenue model description](#1-problem-solution-and-revenue-model-description)  
+[1. Problem, solution and revenue model description](#1-problem-solution-and-revenue-model-description) 
 [2. PAS Structure](#2-pas-structure)  
 [3. Context Canva](#3-context-canva)  
 [4. Personas](#4-personas)  
@@ -8,7 +8,7 @@
 [7. VD Map](#7-vd-map)  
 [8. Functional scenarios](#8-functional-scenarios)  
 [9. Quality scenarios](#9-quality-scenarios)  
-[10. Ethics component](#10-ethics-component)
+[10. Ethics component](#10-ethics-component) <br>
 [11. Team 34 contributions](#11-team-34-contributions) 
 
 ## 1. Problem, solution and revenue model description
