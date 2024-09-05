@@ -42,7 +42,7 @@
     - [11.3. Juan David Salguero](#113-juan-david-salguero) <br>
     - [11.4. Juan Diego Ortega](#114-juan-diego-ortega) <br>
     - [11.5. Jose David Florez](#115-jose-david-florez) <br>
-    - [11.5. Nicolás Diaz](#116-nicolas-diaz) <br>
+    - [11.6. Nicolás Diaz](#116-nicolas-diaz) <br>
 
 
 ## 1. Detail description
@@ -137,11 +137,11 @@ Video link -->
 
 
 ## 11. Team 34 Contributions
-#### Alonso Hernández
-#### Daniel Clavijo 
-#### Juan David Salguero
-#### Juan Diego Ortega
-#### Jose David Florez
-#### Nicolás Diaz 
+#### 11.1. Alonso Hernández
+#### 11.2.Daniel Clavijo 
+#### 11.3.Juan David Salguero
+#### 11.4.Juan Diego Ortega
+#### 11.5.Jose David Florez
+#### 11.6.Nicolás Diaz 
 
 
