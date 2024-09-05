@@ -75,27 +75,38 @@
 ### 5.3. Empathy map 3
 ### 5.4. Empathy map 4
 
-## 6. Business Questions
 
-Contenido de la sección 6...
+
+## 6. Business Questions
+### 6.1. Type 1
+### 6.2. Type 2
+### 6.3. Type 3
+### 6.4. Type 4
+### 6.5. Type 5
+
+
 
 ## 7. VD Map
 
-Contenido de la sección 7...
+
 
 ## 8. Functional scenarios
 
-Contenido de la sección 8...
+
 
 ## 9. Quality scenarios
 
-Contenido de la sección 9...
+
 
 ## 10. Ethics component
 
-Contenido de la sección 10...
+Video link -->
 
 ## 11. Team 34 contributions
-
-makinas de chambeo
+#### Alonso
+#### Daniel
+#### Juan David
+#### Juan Diego
+#### José
+#### Nicolás
 
