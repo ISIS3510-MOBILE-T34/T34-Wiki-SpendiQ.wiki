@@ -256,7 +256,8 @@ Video link --> *TO-DO*
 - [2.2. PAS 2](#22-pas-2)
 - [4.3. Persona 3](#43-persona-3) <br>
 - [5.4. Empathy map 4](#54-empathy-map-4)
-- [6.2. Type 2](#62-type-2) <br>
+- [6.2. Type 2](#62-type-2)
+- [GitHub Project organization](https://github.com/orgs/ISIS3510-MOBILE-T34/projects/1/views/7)
 #### 11.2. Daniel Clavijo 
 - [2.3. PAS 3](#23-pas-3)
 - [2.4. PAS 4](#24-pas-4)
