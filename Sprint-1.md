@@ -14,8 +14,7 @@
     - [4.1. Persona 1](#41-persona-1) <br>
     - [4.2. Persona 2](#42-persona-2) <br>
     - [4.3. Persona 3](#43-persona-3) <br>
-    - [4.4. Persona 4](#44-persona-4) <br>
-    - [4.5. Analytics persona](#45-analytics-persona) <br>
+    - [4.4. Analytics persona](#44-analytics-persona) <br>
 - [5. Empathy maps](#5-empathy-maps)  <br>
     - [5.1. Empathy map 1](#51-empathy-map-1) <br>
     - [5.2. Empathy map 2](#52-empathy-map-2) <br>
@@ -115,12 +114,12 @@ The Problems-Alternative-Solutions (PAS) framework is a structured approach to p
 
 ## 4. Personas
 ### 4.1. Persona 1
-
+![Persona](https://github.com/user-attachments/assets/84651316-7c01-4965-83d1-df629f81f66f)
 ### 4.2. Persona 2
-
+![Persona Jeison](https://github.com/user-attachments/assets/dbe02a07-d6c4-43f1-a07b-20fe31284695)
 ### 4.3. Persona 3
-
-### 4.5. Analytics persona
+![Persona3](https://github.com/user-attachments/assets/8a14bc2b-5393-44df-aca1-9c42d6ddbe9d)
+### 4.4. Analytics persona
 
 
 
@@ -188,26 +187,31 @@ Video link -->
 #### 11.1. Alonso Hernández
 - [2.1. PAS 1](#21-pas-1)
 - [2.2. PAS 2](#22-pas-2)
-- [5.4. Empathy map 4](#54-empathy-map-4) <br>
+- [4.3. Persona 3](#43-persona-3) <br>
+- [5.4. Empathy map 4](#54-empathy-map-4)
 #### 11.2. Daniel Clavijo 
 - [2.3. PAS 3](#23-pas-3)
 - [2.4. PAS 4](#24-pas-4)
+- [4.1. Persona 1](#41-persona-1) <br>
 #### 11.3. Juan David Salguero
 - [2.5. PAS 5](#25-pas-5)
 - [2.6. PAS 6](#26-pas-6)
-- [5.1. Empathy map 1](#51-empathy-map-1) <br>
+- [4.1. Persona 1](#41-persona-1) <br>
+- [5.1. Empathy map 1](#51-empathy-map-1)
 #### 11.4. Juan Diego Ortega
 - [2.7. PAS 7](#27-pas-7)
 - [2.8. PAS 8](#28-pas-8)
-- [5.3. Empathy map 3](#53-empathy-map-3) <br>
+- [5.3. Empathy map 3](#53-empathy-map-3)
+- [4.2. Persona 2](#42-persona-2)
 #### 11.5. Jose David Florez
 - [2.9. PAS 9](#29-pas-9)
 - [2.10. PAS 10](#210-pas-10)
+- [4.2. Persona 2](#42-persona-2)
 #### 11.6. Nicolás Diaz 
 - [2.11. PAS 11](#211-pas-11)
 - [2.12. PAS 12](#212-pas-12)
+- [4.3. Persona 3](#43-persona-3) <br>
 - [5.2. Empathy map 2](#52-empathy-map-2) <br>
-
 
 
 
