@@ -11,6 +11,10 @@
  &emsp;[2.9. PAS 9](#29-pas-9) &emsp; &nbsp; &nbsp; &nbsp;[2.10. PAS 10](#210-pas-10) &emsp; &nbsp; [2.11. PAS 1](#211-pas-11) &emsp; &nbsp;[2.12. PAS 12](#212-pas-12) <br>
 - [3. Context Canva](#3-context-canva)  <br>
 - [4. Personas](#4-personas)  <br>
+    - [4.1. Persona 1](#41-persona-1) <br>
+    - [4.2. Persona 2](#42-persona-2) <br>
+    - [4.3. Persona 3](#43-persona-3) <br>
+    - [4.4. Analytics persona](#44-analytics-persona) <br>
 - [5. Empathy maps](#5-empathy-maps)  <br>
 - [6. Business Questions](#6-business-questions)  <br>
 - [7. VD Map](#7-vd-map)  <br>
@@ -46,6 +50,11 @@ Contenido de la sección 2...
 ## 3. Context Canva
 
 ## 4. Personas
+### 4.1. Persona 1
+### 4.2. Persona 2
+### 4.3. Persona 3
+### 4.4. Analytics persona
+
 
 Contenido de la sección 4...
 
