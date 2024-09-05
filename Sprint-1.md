@@ -1,4 +1,4 @@
-## ÍNDEX
+## INDEX
 - [1. Detail description](#1-detail-description) <br>
     - [1.1. Selected problem](#11-selected-problem) <br>
     - [1.2. Proposed solution](#12-proposed-solution) <br>
