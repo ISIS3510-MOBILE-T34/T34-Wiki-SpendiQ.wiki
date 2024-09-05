@@ -47,9 +47,13 @@
 
 ## 1. Detail description
 ### 1.1. Selected problem
+*TO-DO*
 ### 1.2. Proposed solution
+*TO-DO*
 ### 1.3. Revenue model
+*TO-DO*
 ### 1.4. Value proposal
+*TO-DO*
 
 
 
@@ -120,7 +124,7 @@ The Problems-Alternative-Solutions (PAS) framework is a structured approach to p
 ### 4.3. Persona 3
 ![Persona3](https://github.com/user-attachments/assets/8a14bc2b-5393-44df-aca1-9c42d6ddbe9d)
 ### 4.4. Analytics persona
-
+*TO-DO: "the goals are too general, you can specify more about the motivation and desire that the analytics persona could have"*
 
 
 ## 5. Empathy maps
@@ -137,45 +141,108 @@ The Problems-Alternative-Solutions (PAS) framework is a structured approach to p
 
 ## 6. Business Questions
 ### 6.1. Type 1
-### 6.2. Type 2
-### 6.3. Type 3
-### 6.4. Type 4
-### 6.5. Type 5
+#### 1. In which platform and OS version has the app experienced the most crashes in the last 30 days?
+&emsp;**Justification:** This question is critical for the development team as it provides actionable insights into the app's stability across different platforms and OS versions. By identifying the specific environments where the app is most prone to crashes, the development team can prioritize troubleshooting efforts, deploy targeted fixes, and optimize performance. This type of telemetry data is indispensable for maintaining the app's reliability and ensuring a seamless user experience, ultimately reducing user churn caused by technical issues. <br>
+#### 2. TO-DO
+&emsp;**Justification:** *TO-DO*
 
+### 6.2. Type 2
+#### 1. At which time of the day do users most frequently log into their daily cash expenses?
+&emsp;**Justification:** Understanding the time of day when users are most active allows the development team to tailor the app's user experience to these peak usage periods. For instance, this data can inform decisions about when to push updates or engage users with notifications. By aligning app interactions with user behavior, the app can enhance user satisfaction and increase engagement, leading to higher retention rates.
+
+#### 2. How many days has it been since the app gave the user any financial guidance?
+&emsp;**Justification:** This question focuses on the app’s ability to provide consistent, personalized financial advice, which is a key aspect of user experience. If users are not receiving timely guidance, it may signal a need for the development team to adjust the app's algorithms or notification system to ensure that users remain engaged and benefit from the app's features. Maintaining regular user engagement through personalized content is crucial for fostering long-term loyalty.
+
+#### 3. Does the app report to the user about their specific limit every time they surpass it?
+&emsp;**Justification:** This question assesses the effectiveness of the app's notification system in aiding users' financial management. By ensuring that users are promptly informed when they exceed their set limits, the app can help them make better financial decisions. This feature directly impacts the user experience by providing real-time feedback and encouraging responsible spending, which can enhance the perceived value of the app.
+
+#### 4. Does the app send a notification every time the user is located in an expensive location?
+&emsp;**Justification:** This question explores the app's context-aware functionality, which can significantly enhance user experience by providing timely and relevant notifications. By alerting users in real-time when they are in potentially costly areas, the app adds a layer of proactive financial management, which can be a unique selling point and a critical factor in user satisfaction and retention.
+
+### 6.3. Type 3
+#### 1. How does the frequency of manual expense entry versus automated transaction importing correlate with user retention and overall satisfaction with the app?
+&emsp;**Justification:** This question is designed to analyze the impact of different app features on user engagement and satisfaction. By examining how users interact with manual versus automated features, the development team can identify which methods are more effective in retaining users and ensuring they are satisfied with the app. These insights can guide future development efforts, such as enhancing the most popular features or simplifying less-used ones, to optimize the overall user experience.
+
+#### 2. How many times a day, on average, do users go between checking their budget statistics in the app?**
+&emsp;**Justification:** This question provides insights into user engagement with one of the app's core features—budget tracking. Understanding how frequently users interact with their budget statistics can help the development team assess the feature's value and identify opportunities for improvement. Frequent engagement might indicate that the feature is highly valued, whereas infrequent use could suggest that enhancements are needed to make the feature more user-friendly or informative
+
+#### 3. Which features of our budgeting tools are used most frequently by users who have successfully reduced their monthly expenses by 10% or more?**
+&emsp;**Justification:** By identifying which features are most effective in helping users achieve significant financial goals, this question informs the development team about which aspects of the app to promote or further develop. Understanding successful user behavior allows the team to prioritize features that have a proven impact on users' financial health, thereby enhancing the app's effectiveness and appeal
+
+#### 4. TO-DO
+&emsp;**Justification:** *TO-DO*
+
+### 6.4. Type 4
+#### What percentage of our app users show spending patterns indicative of being able to pay for premium features?
+&emsp;**Justification:** This question is crucial for identifying potential revenue opportunities. By analyzing user spending patterns, the app can segment its user base to target those most likely to convert to premium features. This data-driven approach enables the business to optimize its monetization strategy, ensuring that premium offerings are marketed to the users who are most likely to afford and benefit from them.
+
+#### 2. TO-DO
+&emsp;**Justification:** *TO-DO*
+
+### 6.5. Type 5
+#### How does the frequency of setting and achieving savings goals correlate with user retention rates and overall financial health indicators?**
+&emsp;**Justification:** This question combines elements from multiple types, as it not only explores user behavior and engagement (Type 2/3) but also ties these factors to broader business metrics like retention and financial health (Type 4). By analyzing this correlation, the app can identify key drivers of user success and loyalty, which can inform both feature development and marketing strategies. The insights gained can help refine the app’s value proposition, making it more attractive to both existing and potential users
+
+#### 2. TO-DO
+&emsp;**Justification:** *TO-DO*
 
 
 ## 7. VD Map
-
+*TO-DO: Arreglar las lineas del diagrama y aggregarle las nuevas BQ*
 
 
 ## 8. Functional scenarios
 ### 8.1. Functional scenario 1
+*TO-DO*
 ### 8.2. Functional scenario 2
+*TO-DO*
 ### 8.3. Functional scenario 3
+*TO-DO*
 ### 8.4. Functional scenario 4
+*TO-DO*
 ### 8.5. Functional scenario 5
+*TO-DO*
 ### 8.6. Functional scenario 6 
+*TO-DO*
 ### 8.7. Functional scenario 7
+*TO-DO*
 ### 8.8. Functional scenario 8
+*TO-DO*
 ### 8.9. Functional scenario 9
+*TO-DO*
 ### 8.10. Functional scenario 10
+*TO-DO*
 ### 8.11. Functional scenario 11
+*TO-DO*
 ### 8.12. Functional scenario 12
+*TO-DO*
 
 
 ## 9. Quality scenarios
 ### 9.1. Quiality scenario 1
+*TO-DO*
 ### 9.2. Quiality scenario 2
+*TO-DO*
 ### 9.3. Quiality scenario 3
+*TO-DO*
 ### 9.4. Quiality scenario 4
+*TO-DO*
 ### 9.5. Quiality scenario 5
+*TO-DO*
 ### 9.6. Quiality scenario 6 
+*TO-DO*
 ### 9.7. Quiality scenario 7
+*TO-DO*
 ### 9.8. Quiality scenario 8
+*TO-DO*
 ### 9.9. Quiality scenario 9
+*TO-DO*
 ### 9.10. Quiality scenario 10
+*TO-DO*
 ### 9.11. Quiality scenario 11
+*TO-DO*
 ### 9.12. Quiality scenario 12
+*TO-DO*
 
 
 ## 10. Ethics component
@@ -189,29 +256,37 @@ Video link -->
 - [2.2. PAS 2](#22-pas-2)
 - [4.3. Persona 3](#43-persona-3) <br>
 - [5.4. Empathy map 4](#54-empathy-map-4)
+- [6.2. Type 2](#62-type-2) <br>
 #### 11.2. Daniel Clavijo 
 - [2.3. PAS 3](#23-pas-3)
 - [2.4. PAS 4](#24-pas-4)
-- [4.1. Persona 1](#41-persona-1) <br>
+- [4.1. Persona 1](#41-persona-1)
+- [6.3. Type 3](#63-type-3)
+- [6.4. Type 4](#64-type-4) <br>
 #### 11.3. Juan David Salguero
 - [2.5. PAS 5](#25-pas-5)
 - [2.6. PAS 6](#26-pas-6)
-- [4.1. Persona 1](#41-persona-1) <br>
+- [4.1. Persona 1](#41-persona-1)
 - [5.1. Empathy map 1](#51-empathy-map-1)
+- [6.5. Type 5](#65-type-5) <br>
 #### 11.4. Juan Diego Ortega
 - [2.7. PAS 7](#27-pas-7)
 - [2.8. PAS 8](#28-pas-8)
 - [5.3. Empathy map 3](#53-empathy-map-3)
 - [4.2. Persona 2](#42-persona-2)
+- [6.2. Type 2](#62-type-2)
 #### 11.5. Jose David Florez
 - [2.9. PAS 9](#29-pas-9)
 - [2.10. PAS 10](#210-pas-10)
 - [4.2. Persona 2](#42-persona-2)
+- [6.3. Type 3](#63-type-3)
+- [6.4. Type 4](#64-type-4) <br>
 #### 11.6. Nicolás Diaz 
 - [2.11. PAS 11](#211-pas-11)
 - [2.12. PAS 12](#212-pas-12)
 - [4.3. Persona 3](#43-persona-3) <br>
-- [5.2. Empathy map 2](#52-empathy-map-2) <br>
+- [5.2. Empathy map 2](#52-empathy-map-2)
+- [6.1. Type 1](#61-type-1) 
 
 
 
