@@ -1,4 +1,4 @@
-## INDEX
+## ÍNDEX
 - [1. Detail description](#1-detail-description) <br>
     - [1.1. Selected problem](#11-selected-problem) <br>
     - [1.2. Proposed solution](#12-proposed-solution) <br>
@@ -6,7 +6,9 @@
     - [1.4. Value proposal](#14-value-proposal) <br>
 
 - [2. PAS Structure](#2-pas-structure)  <br>
- &emsp;[2.1. PAS 1](#21-pas-1) &emsp; [2.2. PAS 1](#22-pas-2) &emsp; 
+ &emsp;[2.1. PAS 1](#21-pas-1) &emsp; &nbsp; &nbsp; &nbsp;[2.2. PAS 1](#22-pas-2) &emsp; &nbsp; &nbsp; &nbsp;&nbsp;[2.3. PAS 3](#23-pas-3) &emsp; &nbsp;&nbsp;&nbsp;[2.4. PAS 4](#24-pas-4) <br>
+ &emsp;[2.5. PAS 5](#25-pas-5) &emsp; &nbsp; &nbsp; &nbsp;[2.6. PAS 6](#26-pas-6) &emsp; &nbsp; &nbsp;&nbsp;&nbsp; [2.7. PAS 7](#27-pas-7) &emsp; &nbsp;&nbsp;&nbsp;[2.8. PAS 8](#28-pas-8) <br>
+ &emsp;[2.9. PAS 9](#29-pas-9) &emsp; &nbsp; &nbsp; &nbsp;[2.10. PAS 10](#210-pas-10) &emsp; &nbsp; [2.11. PAS 1](#211-pas-11) &emsp; &nbsp;[2.12. PAS 12](#212-pas-12) <br>
 - [3. Context Canva](#3-context-canva)  <br>
 - [4. Personas](#4-personas)  <br>
 - [5. Empathy maps](#5-empathy-maps)  <br>
@@ -31,13 +33,17 @@
 ### 2.3. PAS 3
 ### 2.4. PAS 4
 ### 2.5. PAS 5
-### 2.6. PAS 6
+### 2.6. PAS 6 
+### 2.7. PAS 7
+### 2.8. PAS 8
+### 2.9. PAS 9
+### 2.10. PAS 10
+### 2.11. PAS 11
+### 2.12. PAS 12
 
 Contenido de la sección 2...
 
 ## 3. Context Canva
-
-Contenido de la sección 3...
 
 ## 4. Personas
 
