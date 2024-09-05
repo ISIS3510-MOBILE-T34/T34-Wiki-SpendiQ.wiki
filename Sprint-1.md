@@ -16,12 +16,19 @@
     - [4.3. Persona 3](#43-persona-3) <br>
     - [4.4. Analytics persona](#44-analytics-persona) <br>
 - [5. Empathy maps](#5-empathy-maps)  <br>
+    - [5.1. Empathy map 1](#51-empathy-map-1) <br>
+    - [5.2. Empathy map 2](#52-empathy-map-2) <br>
+    - [5.3. Empathy map 3](#53-empathy-map-3) <br>
+    - [5.4. Empathy map 3](#54-empathy-map-4) <br>
+
 - [6. Business Questions](#6-business-questions)  <br>
 - [7. VD Map](#7-vd-map)  <br>
 - [8. Functional scenarios](#8-functional-scenarios)  <br>
 - [9. Quality scenarios](#9-quality-scenarios)  <br>
 - [10. Ethics component](#10-ethics-component) <br>
 - [11. Team 34 contributions](#11-team-34-contributions) <br>
+
+
 
 ## 1. Detail description
 ### 1.1. Selected problem
@@ -45,9 +52,10 @@
 ### 2.11. PAS 11
 ### 2.12. PAS 12
 
-Contenido de la sección 2...
 
 ## 3. Context Canva
+
+
 
 ## 4. Personas
 ### 4.1. Persona 1
@@ -56,11 +64,12 @@ Contenido de la sección 2...
 ### 4.4. Analytics persona
 
 
-Contenido de la sección 4...
 
 ## 5. Empathy maps
-
-Contenido de la sección 5...
+### 5.1. Empathy map 1
+### 5.2. Empathy map 2
+### 5.3. Empathy map 3
+### 5.4. Empathy map 4
 
 ## 6. Business Questions
 
