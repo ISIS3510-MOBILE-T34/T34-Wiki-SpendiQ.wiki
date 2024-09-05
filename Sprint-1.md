@@ -37,12 +37,12 @@
  &emsp;[9.9. QS 9](#99-quiality-scenario-9) &emsp; &nbsp; &nbsp; &nbsp;[9.10. QS 10](#910-quiality-scenario-10) &emsp; &nbsp; [9.11. QS 1](#911-quiality-scenario-11) &emsp; &nbsp;[9.12. QS 12](#912-quiality-scenario-12) <br>
 - [10. Ethics component](#10-ethics-component) <br>
 - [11. Team 34 contributions](#11-team-34-contributions) <br>
-    - [11.1. Alonso Hernández](#111-alonso-herandez) <br>
+    - [11.1. Alonso Hernández](#111-alonso-herández) <br>
     - [11.2. Daniel Clavijo](#112-daniel-clavijo) <br>
     - [11.3. Juan David Salguero](#113-juan-david-salguero) <br>
     - [11.4. Juan Diego Ortega](#114-juan-diego-ortega) <br>
     - [11.5. Jose David Florez](#115-jose-david-florez) <br>
-    - [11.6. Nicolás Diaz](#116-nicolas-diaz) <br>
+    - [11.6. Nicolás Diaz](#116-nicolás-diaz) <br>
 
 
 ## 1. Detail description
