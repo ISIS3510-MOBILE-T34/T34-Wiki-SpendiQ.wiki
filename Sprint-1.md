@@ -183,8 +183,9 @@ The Problems-Alternative-Solutions (PAS) framework is a structured approach to p
 **1. What percentage of our app users show spending patterns indicative of being able to pay for premium features?** <br>
 &emsp;**Justification:** This question is crucial for identifying potential revenue opportunities. By analyzing user spending patterns, the app can segment its user base to target those most likely to convert to premium features. This data-driven approach enables the business to optimize its monetization strategy, ensuring that premium offerings are marketed to the users who are most likely to afford and benefit from them.
 
-**2. TO-DO** <br>
-&emsp;**Justification:** *TO-DO*
+**2. Which are the top 10 users who have made the most purchases in a specific area of the city in the last 3 months?**
+
+**Justification:** This question allows the app to identify its most active users within a particular geographic zone. By analyzing purchase data, the app can pinpoint these high-value customers and use this information to collaborate with restaurants in that area. The restaurants can then offer exclusive promotions or special gifts to these top users through the app, rewarding loyalty and encouraging continued spending. This strategy can also benefit our revenue model by receiving some commission or payment from the restaurants that can get the users to use those special offers and purchase more from them.
 
 ### 6.5. Type 5
 **1. How does the frequency of setting and achieving savings goals correlate with user retention rates and overall financial health indicators?** <br>
