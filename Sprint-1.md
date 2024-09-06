@@ -195,7 +195,13 @@ This question combines Type 2 (direct user experience improvement) with Type 1 (
 
 
 ## 7. VD Map
-*TO-DO: Arreglar las lineas del diagrama y aggregarle las nuevas BQ*
+The following diagram made with LucidChart corresponds to the updated VD-Map for the 14 Business Questions done for the Sprint 1.
+![Sprint 1 - VD Map - 14 BQ](https://github.com/user-attachments/assets/5a939b09-1d69-403c-a0fd-c1f2f506b38c)
+
+If you with to review this diagram with more quality, please access the following link:
+
+[Sprint 1 - VD Map - 14BQ](123)
+
 
 
 ## 8. Functional scenarios
