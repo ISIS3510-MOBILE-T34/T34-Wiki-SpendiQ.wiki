@@ -188,10 +188,10 @@ The Problems-Alternative-Solutions (PAS) framework is a structured approach to p
 **1. How does the frequency of setting and achieving savings goals correlate with user retention rates and overall financial health indicators?** <br>
 &emsp;**Justification:** This question combines elements from multiple types, as it not only explores user behavior and engagement (Type 2/3) but also ties these factors to broader business metrics like retention and financial health (Type 4). By analyzing this correlation, the app can identify key drivers of user success and loyalty, which can inform both feature development and marketing strategies. The insights gained can help refine the app’s value proposition, making it more attractive to both existing and potential users
 
-**2.According to the last month of operation, how does the use of location-based spending recommendations impact the frequency of user engagement with the app and overall app performance in terms of stability and load times?**
+**2.According to the last month of operation, did the use of location-based spending recommendations make an impact in the frequency of user engagement with the app and the app performance in terms of stability and load times?**
 
 **Justification:**
-This question combines Type 2 (direct user experience improvement) with Type 1 (app telemetry). It evaluates how providing personalized, location-based spending recommendations (Type 2) influences user engagement, such as how often users interact with the app, while also monitoring the app’s performance metrics like stability and load times (Type 1). This helps the app balance enhancing the user experience with maintaining smooth app performance, ensuring that personalized features don’t lead to performance degradation.
+This question combines Type 2 (direct user experience improvement) with Type 1 (app telemetry). It evaluates how providing personalized, location-based spending recommendations (Type 2) influences user engagement, such as how often users interact with the app, while also monitoring the app’s performance metrics like stability and load times (Type 1). This helps the development team know if the app balance is correct by enhancing the user experience with maintaining smooth app performance, ensuring that personalized features don’t lead to performance degradation.
 
 
 ## 7. VD Map
