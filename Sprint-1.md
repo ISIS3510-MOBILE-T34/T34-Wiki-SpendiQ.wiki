@@ -1,4 +1,4 @@
-# **Sprint 1 Development - SpendiQ Mobile App**
+# **Sprint 1 Development | SpendiQ Mobile App**
 
 ![Logo_and_slogan_final](https://github.com/user-attachments/assets/ec76cc57-60bd-430a-8195-ee1e73b77c9b)
 
