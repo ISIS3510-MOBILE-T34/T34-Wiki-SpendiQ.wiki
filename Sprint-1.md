@@ -1,7 +1,7 @@
 ## **1. General Information about the Project**
 
 ### 1.1. Selected problem
-The problem is the lack of awareness around financial habits, making it difficult for people to make informed decisions, achieve financial goals, or identify and fix unhealthy habits. Additionally, current financial solutions often require manual logging of transactions, which many find tedious.
+The problem we aim to alleviate is the lack of awareness around financial habits, making it difficult for people to make informed decisions related to spending money, achieving financial goals, or identifying and fixing unhealthy purchasing habits. After researching different popular apps for personal finances management, we identified that current solutions often require a manual registration of transactions, which users can find tedious and a main reason to stop using the apps.
 
 ### 1.2. Proposed solution
 
