@@ -1,6 +1,3 @@
-
-
-
 ## 1. Detail description
 ### 1.1. Selected problem
 The problem is the lack of awareness around financial habits, making it difficult for people to make informed decisions, achieve financial goals, or identify and fix unhealthy habits. Additionally, current financial solutions often require manual logging of transactions, which many find tedious.
@@ -304,6 +301,7 @@ Video link --> *TO-DO*
 - [6.3. Type 3](#63-type-3)
 - [6.4. Type 4](#64-type-4) <br>
 #### 11.3. Juan David Salguero
+- [1. Detail description](#1-detail-description)
 - [2.5. PAS 5](#25-pas-5)
 - [2.6. PAS 6](#26-pas-6)
 - [4.1. Persona 1](#41-persona-1)
