@@ -1,5 +1,5 @@
 ## ÍNDEX
-- [1. Detail description](#1-detail-description)
+
     - [1.1. Selected problem](#11-selected-problem)
     - [1.2. Proposed solution](#12-proposed-solution)
     - [1.3. Revenue model](#13-revenue-model)
