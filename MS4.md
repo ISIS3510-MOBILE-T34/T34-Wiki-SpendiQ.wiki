@@ -39,7 +39,8 @@ The Problems-Alternative-Solutions (PAS) framework is a structured approach to p
 
 
 ## 4. Context Canva
-<img width="1287" alt="image" src="https://github.com/user-attachments/assets/316b6ef9-16c6-40cb-8cb6-b622cd19b28a">
+
+![Context Canva - V](https://github.com/user-attachments/assets/cde337ea-2491-4dd0-9c1f-da137f62687d)
 
 ## 5. Business Questions
 
