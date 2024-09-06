@@ -1,3 +1,5 @@
+# Sprint 1 Development for the SpendiQ Mobile Development
+
 ## **1. General Information about the Project**
 
 ### 1.1. Selected problem
@@ -25,7 +27,7 @@ Our app simplifies personal finance management by **automating transaction track
 
 
 
-## 2. PAS Structure
+## **2. PAS Structure**
 The Problems-Alternative-Solutions (PAS) framework is a structured approach to problem-solving and decision-making. It identifies key problems, considers alternative approaches to address these issues, and provides practical solutions.
 
 ### 2.1. PAS 1
@@ -128,12 +130,12 @@ The Problems-Alternative-Solutions (PAS) framework is a structured approach to p
 
 
 
-## 3. Context Canva
+## **3. Context Canvas**
 ![image](https://github.com/user-attachments/assets/176ea73f-9c36-4202-b030-500f9af93249)
 
 
+## **4. Personas**
 
-## 4. Personas
 ### 4.1. Persona 1
 ![Persona](https://github.com/user-attachments/assets/84651316-7c01-4965-83d1-df629f81f66f)
 ### 4.2. Persona 2
