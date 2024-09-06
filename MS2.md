@@ -18,9 +18,27 @@ As a team, we wrote some notes with our thoughts on different ideas that we foun
 4. **Personal Finance and Budgeting System:** People often want to improve or track their finances but the actual tools might no be enough because is usual to forget logging every transaction manually and that leads to abandoning the tool.
 
 ## 3.1 Interview Structure
-- Introduction
-- Interview Questions
-- Conclusion
+
+### 1. **Introduction**
+   In the introduction phase, we establish the context for the interview, which is focused on understanding the interviewee’s experience with the problem our app is trying to solve. This includes:
+   - A brief introduction of ourselves and our project.
+   - A short explanation of the problem our app aims to address.
+   - Clarifying that the goal of the interview is to understand the interviewee's experience with this problem in their daily life or work.
+
+### 2. **Interview Questions**
+   The core section of the interview where we ask targeted questions to explore the interviewee's experience with the specific problem. Key areas covered include:
+   - **Problem Awareness**: We ask questions to understand if and how the interviewee has encountered the problem we are trying to solve.
+   - **Impact of the Problem**: Inquire about how this problem affects their daily life, workflow, or efficiency, and the scale of its impact.
+   - **Current Solutions**: We ask what, if any, solutions or workarounds they currently use to deal with the problem.
+   - **Challenges with Current Solutions**: Explore what issues or limitations they face with existing solutions, if any.
+   - **Ideal Solution**: Ask what an ideal solution to this problem would look like from their perspective.
+
+### 3. **Conclusion**
+   In the conclusion phase, we:
+   - Thank the interviewee for sharing their experiences and insights.
+   - Offer the interviewee an opportunity to share additional thoughts or ask questions.
+   - Explain how their input will help shape our app development and how we plan to address the problem.
+   - Provide details about the next steps in the process, and how they can expect to stay updated or involved moving forward.
 
 ## 3.2 Interview Results
 
