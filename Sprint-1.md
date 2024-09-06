@@ -1,4 +1,5 @@
-## 1. Detail description
+## **1. General Information about the Project**
+
 ### 1.1. Selected problem
 The problem is the lack of awareness around financial habits, making it difficult for people to make informed decisions, achieve financial goals, or identify and fix unhealthy habits. Additionally, current financial solutions often require manual logging of transactions, which many find tedious.
 
