@@ -237,30 +237,66 @@ With the design of these databases, their connections and the Data Structures - 
 
 
 ## 8. Functional scenarios
-### 8.1. Functional scenario 1
-*TO-DO*
-### 8.2. Functional scenario 2
-*TO-DO*
-### 8.3. Functional scenario 3
-*TO-DO*
-### 8.4. Functional scenario 4
-*TO-DO*
-### 8.5. Functional scenario 5
-*TO-DO*
-### 8.6. Functional scenario 6 
-*TO-DO*
-### 8.7. Functional scenario 7
-*TO-DO*
-### 8.8. Functional scenario 8
-*TO-DO*
-### 8.9. Functional scenario 9
-*TO-DO*
-### 8.10. Functional scenario 10
-*TO-DO*
-### 8.11. Functional scenario 11
-*TO-DO*
-### 8.12. Functional scenario 12
-*TO-DO*
+### 8.1. Functional scenario 1: Automatic Transaction Logging
+- User Action: Sofía receives a text message about a $50 purchase at a coffee shop
+- System Response: The app automatically logs the transaction
+- Execution Context: Sofía's phone is locked, but the app is running in the background
+Feature Template: Users need automatic expense logging to achieve accurately categorized transactions. (SMS parsing)
+### 8.2. Functional scenario 2: Manual Expense Entry
+- User Action: Tim opens the app and manually enters a $20 cash purchase for textbooks
+- System Response: The app adds the expense to Tim's "Education" category and updates his budget
+- Execution Context: Tim is using the app while on campus between classes
+- Feature Template: Users need manual expense input to achieve an updated and accurate budget. (form filling)
+### 8.3. Functional scenario 3: Budget Overview
+- User Action: Jeison taps on the "Budget" tab in the app
+- System Response: The app displays a visual breakdown of Jeison's spending across categories
+- Execution Context: Jeison is at home, connected to Wi-Fi
+- Feature Template: Users need budget visualization to achieve a clear spending breakdown across categories. (data visualization)
+### 8.4. Functional scenario 4: Setting a Savings Goal
+- User Action: Sofía sets a savings goal of $1000 for a vacation
+- System Response: The app creates a new savings tracker and suggests a monthly savings amount
+- Execution Context: Sofía is using the app during her lunch break at work
+- Feature Template: Users need savings goal setting to achieve a dedicated tracker and personalized savings suggestions. (goal setting interface)
+### 8.5. Functional scenario 5: Bill Reminder
+- User Action: Tim adds his monthly rent payment to the app
+- System Response: The app sets up a recurring reminder for the day before the rent is due
+- Execution Context: Tim is setting this up at the beginning of the semester
+- Feature Template: When bill information is entered, users need bill reminders to achieve timely payments. (notification system)
+### 8.6. Functional scenario 6: Location-Based Spending Alert
+- User Action: Jeison enters a shopping mall
+- System Response: The app sends a notification reminding Jeison of his remaining shopping budget
+- Execution Context: It's a weekend, and Jeison's phone GPS is active
+- Feature Template: When entering a shopping area, users need a budget reminder to achieve informed spending decisions. (GPS tracking and push notifications)
+### 8.7. Functional scenario 7: Expense Categorization
+- User Action: Sofía reviews an automatically logged transaction
+- System Response: The app allows Sofía to change the category from "Miscellaneous" to "Gifts"
+- Execution Context: Sofía is reviewing her expenses at the end of the day
+- Feature Template: Users need expense category editing to achieve accurate financial tracking. (category selection interface)
+### 8.8. Functional scenario 8: Spending Trend Analysis
+- User Action: Jeison taps on the "Insights" section of the app
+- System Response: The app shows Jeison's spending trends over the last 3 months
+- Execution Context: It's the end of the month, and Jeison is planning for the next month
+- Feature Template: Users need spending trend visualization to achieve insights into their financial habits. (data analysis and graphing)
+### 8.9. Functional scenario 9: Currency Conversion
+- User Action: Jeison enters an expense made in US dollars during a trip
+- System Response: The app converts the amount to Jeison's home currency and logs the expense
+- Execution Context: Jeison is using the app while on an international trip
+- Feature Template: When entering a foreign currency expense, users need automatic currency conversion to achieve consistent expense tracking in their home currency. (real-time exchange rate API)
+### 8.10. Functional scenario 10: Financial Goal Progress
+- User Action: Tim checks his progress towards saving for a new laptop
+- System Response: The app shows a progress bar and projects when Tim will reach his goal
+- Execution Context: Tim is considering making a purchase and wants to check his savings
+- Feature Template: Users need goal progress tracking to achieve motivation and a projected achievement date for their financial goals. (progress calculation and visualization)
+### 8.11. Functional scenario 11: Budget Adjustment
+- User Action: Tim adjusts his food budget category, increasing it by $50
+- System Response: The app updates the budget and recalculates Tim's overall financial plan
+- Execution Context: Tim is making changes after noticing he consistently overspends on food
+- Feature Template: Users need flexible budget modification to achieve realistic financial planning. (budget editing interface)
+### 8.12. Functional scenario 12: Custom Category Creation
+- User Action: Jeison creates a new expense category for his hobby expenses
+- System Response: The app adds the new category and prompts Jeison to set a budget for it
+- Execution Context: Jeison is reorganizing his budget categories
+- Feature Template: Users need personalized expense categorization to achieve tailored financial tracking. (custom category interface)
 
 
 ## 9. Quality scenarios
