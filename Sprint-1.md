@@ -1,10 +1,24 @@
 ## 1. Detail description
 ### 1.1. Selected problem
 The problem is the lack of awareness around financial habits, making it difficult for people to make informed decisions, achieve financial goals, or identify and fix unhealthy habits. Additionally, current financial solutions often require manual logging of transactions, which many find tedious.
+
 ### 1.2. Proposed solution
-The idea is to revolutionize personal finance apps by creating a solution that automates the tedious task of tracking transactions. This data will be used to provide personalized recommendations, while context-aware systems enhance financial awareness and decision-making by considering the user’s geographical and spatial context.
+
+The idea is to revolutionize personal finance apps by creating a solution that automates the tedious task of tracking transactions. This data will be used to provide personalized recommendations, while a set of context-aware systems built inside the app will enhance financial awareness and decision-making by considering the user’s geographical and spatial context. The main tools that the app uses for recommendations and tracking specific purchases are:
+
+1. The user's GPS included in their mobile phone (with a previous permission request displayed to them).
+2. The notifications that different bank apps or wallet apps display when a user makes a purchase with their credit card.
+
+
+
 ### 1.3. Revenue model
-The revenue model will be built on three key pillars: in-app advertising, a freemium model offering basic features for free with an option to upgrade to premium for advanced functionalities, and selling anonymized data to third parties, always ensuring user privacy and compliance with current regulations.
+
+**The revenue model will be built on three key pillars:**
+
+1. **Mainly:** A freemium model offering basic features for free with an option to upgrade to premium for advanced functionalities.
+2. In-app advertising, to display the targeted offers that restaurants and shops want to direct to some users who show specific buying patterns that are interesting to them.
+3. Selling anonymized data to third parties, always ensuring user privacy, their awareness of this process and compliance with current regulations.
+
 ### 1.4. Value proposal
 Our app simplifies personal finance management by **automating transaction tracking and delivering personalized insights based on spending habits and location**. With context-aware technology, users can effortlessly improve financial decisions and take control of their money without the hassle of manual logging
 
