@@ -23,8 +23,7 @@ The idea is to revolutionize personal finance apps by creating a solution that a
 3. Selling anonymized data to third parties, always ensuring user privacy, their awareness of this process and compliance with current regulations.
 
 ### 1.4. Value proposal
-Our app simplifies personal finance management by **automating transaction tracking and delivering personalized insights based on spending habits and location**. With context-aware technology, users can effortlessly improve financial decisions and take control of their money without the hassle of manual logging
-
+Our app simplifies personal finances management by **automating transaction tracking and delivering personalized insights based on spending habits and location**. With a context-aware technology, users can effortlessly improve financial decisions and take control of their money without the hassle of manual logging. Furthermore, only by purchasing with their credit card or mobile phone as they normally do, they will receive customized offers from restaurants or shops that are related to their preferences.
 
 
 ## **2. PAS Structure**
