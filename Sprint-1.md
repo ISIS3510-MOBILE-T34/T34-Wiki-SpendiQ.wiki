@@ -1,5 +1,8 @@
 # **Sprint 1 Development for the SpendiQ Mobile Development**
 
+![Logo_and_slogan_final](https://github.com/user-attachments/assets/ec76cc57-60bd-430a-8195-ee1e73b77c9b)
+
+
 ## **1. General Information about the Project**
 
 ### 1.1. Selected problem
