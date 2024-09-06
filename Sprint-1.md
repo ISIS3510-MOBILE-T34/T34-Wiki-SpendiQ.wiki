@@ -238,7 +238,7 @@ This question combines Type 2 (direct user experience improvement) with Type 1 (
 
 ## 7. VD Map
 The following diagram made with LucidChart corresponds to the updated VD-Map for the 14 Business Questions done for the Sprint 1.
-![Sprint 1 - VD Map - 14 BQ](https://github.com/user-attachments/assets/5a939b09-1d69-403c-a0fd-c1f2f506b38c)
+![Diagrams for 2024-10 semester - Mobile - VD Map](https://github.com/user-attachments/assets/fc4a34df-3309-4a05-8fff-903a22a9f674)
 
 If you with to review this diagram with more quality, please access the following link:
 
