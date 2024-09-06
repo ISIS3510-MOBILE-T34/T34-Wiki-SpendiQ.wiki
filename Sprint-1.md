@@ -418,46 +418,60 @@ Video link --> *TO-DO*
 
 ## 11. Team 34 Contributions
 #### 11.1. Alonso Hernández
+- [1. Detail description](#1-detail-description)
 - [2.1. PAS 1](#21-pas-1)
 - [2.2. PAS 2](#22-pas-2)
+- [3. Context Canvas](#3.context-canvas)
 - [4.3. Persona 3](#43-persona-3) <br>
 - [5.4. Empathy map 4](#54-empathy-map-4)
 - [6.2. Type 2](#62-type-2)
 - [7. VD Map](#7-vd-map)
 - [GitHub Project organization](https://github.com/orgs/ISIS3510-MOBILE-T34/projects/1/views/7)
-
 #### 11.2. Daniel Clavijo 
 - [2.3. PAS 3](#23-pas-3)
 - [2.4. PAS 4](#24-pas-4)
+- [3. Context Canvas](#3.context-canvas)
 - [4.1. Persona 1](#41-persona-1)
 - [6.3. Type 3](#63-type-3)
-- [6.4. Type 4](#64-type-4) <br>
+- [6.4. Type 4](#64-type-4)
+- [8. Funcional scenarios](#8-functional-scenarios)
 #### 11.3. Juan David Salguero
 - [1. Detail description](#1-detail-description)
 - [2.5. PAS 5](#25-pas-5)
 - [2.6. PAS 6](#26-pas-6)
+- [3. Context Canvas](#3.context-canvas)
 - [4.1. Persona 1](#41-persona-1)
 - [5.1. Empathy map 1](#51-empathy-map-1)
-- [6.5. Type 5](#65-type-5) <br>
+- [6.5. Type 5](#65-type-5)
+- [9. Quality scenarios](#9-quality-scenarios)
 #### 11.4. Juan Diego Ortega
 - [2.7. PAS 7](#27-pas-7)
 - [2.8. PAS 8](#28-pas-8)
+- [3. Context Canvas](#3.context-canvas)
 - [5.3. Empathy map 3](#53-empathy-map-3)
 - [4.2. Persona 2](#42-persona-2)
+- [4.4. Analytics Persona](#44-analytics-persona)
 - [6.2. Type 2](#62-type-2)
+- [7. VD Map](#7-vd-map)
 - [Sprint 1 Delivery](#)
 #### 11.5. Jose David Florez
 - [2.9. PAS 9](#29-pas-9)
 - [2.10. PAS 10](#210-pas-10)
+- [3. Context Canvas](#3.context-canvas)
 - [4.2. Persona 2](#42-persona-2)
+- [4.4. Analytics Persona](#44-analytics-persona)
 - [6.3. Type 3](#63-type-3)
 - [6.4. Type 4](#64-type-4)
+- [8. Funcional scenarios](#8-functional-scenarios)
 #### 11.6. Nicolás Diaz 
 - [2.11. PAS 11](#211-pas-11)
 - [2.12. PAS 12](#212-pas-12)
+- [3. Context Canvas](#3.context-canvas)
 - [4.3. Persona 3](#43-persona-3) <br>
 - [5.2. Empathy map 2](#52-empathy-map-2)
 - [6.1. Type 1](#61-type-1) 
+- [6.2. Type 2](#62-type-2)
+- [9. Quality scenarios](#9-quality-scenarios)
 
 
 
