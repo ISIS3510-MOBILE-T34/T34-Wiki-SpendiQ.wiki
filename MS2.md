@@ -38,7 +38,6 @@ As a team, we wrote some notes with our thoughts on different ideas that we foun
    - Thank the interviewee for sharing their experiences and insights.
    - Offer the interviewee an opportunity to share additional thoughts or ask questions.
    - Explain how their input will help shape our app development and how we plan to address the problem.
-   - Provide details about the next steps in the process, and how they can expect to stay updated or involved moving forward.
 
 ## 3.2 Interview Results
 
