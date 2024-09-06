@@ -190,3 +190,20 @@ _**(Aportes de Juan Diego Medina)**_
 ![image](https://github.com/user-attachments/assets/614a49f4-6e1c-480a-a24c-3c57acb624a8)
 
 _**(Aportes de Alonso Hernandez)**_
+
+### Brainstorming Process Description
+
+For **MicroSprint 2**, we followed the **Divergence and Convergence** strategy.
+
+### **Divergence Step**
+We first generated a wide range of ideas:
+- Each member proposed at least 3 diverse ideas.
+- Ideas had to be related to the campus context or sustainability issues.
+- All ideas were documented and discussed in a team meeting.
+
+### **Convergence Step**
+We then refined and selected the top ideas by:
+- Reviewing and discussing each idea in a group meeting.
+- Narrowing down to the four most impactful and feasible ideas based on their relevance and potential solutions.
+
+This process allowed us to systematically explore various solutions.
