@@ -1,4 +1,4 @@
-# Sprint 1 Development for the SpendiQ Mobile Development
+# **Sprint 1 Development for the SpendiQ Mobile Development**
 
 ## **1. General Information about the Project**
 
