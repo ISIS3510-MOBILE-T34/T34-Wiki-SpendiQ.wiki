@@ -1,6 +1,6 @@
 # **Sprint 1 Development - SpendiQ Mobile App**
 
-<img src="https://github.com/user-attachments/assets/ec76cc57-60bd-430a-8195-ee1e73b77c9b" width="500" height="300" alt="Logo_and_slogan_final">
+<img src="https://github.com/user-attachments/assets/ec76cc57-60bd-430a-8195-ee1e73b77c9b" width="500" height="400" alt="Logo_and_slogan_final">
 
 
 ## **1. General Information about the Project**
