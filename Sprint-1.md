@@ -220,6 +220,20 @@ If you with to review this diagram with more quality, please access the followin
 
 [Sprint 1 - VD Map - 14BQ](123)
 
+The **Map's color codes** which relate with one type of business question are the following:
+
+![image](https://github.com/user-attachments/assets/c33ca025-a599-4170-b1e6-182bc738c394)
+
+And, the names given to the relationship between two databases (like DBR1 - Data Base Relation 1) can be explained as follows:
+
+1. **DBR1(User DB ↔ Transaction DB)**: This relationship helps analyze spending patterns, manual vs. automated entries, and their impact on user satisfaction and retention.
+2. **DBR2(User DB ↔ Budgeting Tools DB)**: Is essential to track which budgeting tools are used by users and how they contribute to financial success.
+3. **DBR3(User DB ↔ App Performance DB)**: This relationship allows tracking of crashes and issues per user, and correlating them with specific OS versions and platforms.
+4. **DBR4(User DB ↔ Notification DB)**: This connection helps in analyzing the effectiveness of notifications in improving user experience and financial behavior.
+5. **DBR5(User DB ↔ Premium Features DB)**: Helps in identifying users who may be eligible or interested in premium features based on their spending patterns.
+6. **DBR6(User DB ↔ Savings Goals DB)**: This relationship helps in understanding how goal-setting impacts user retention and financial health.
+
+With the design of these databases, their connections and the Data Structures - Visualizations related to each question, it is possible to address the 14 business questions made for the interest of different Stakeholders.
 
 
 ## 8. Functional scenarios
