@@ -138,12 +138,15 @@ The Problems-Alternative-Solutions (PAS) framework is a structured approach to p
 
 ## **4. Personas**
 
-### 4.1. Persona 1
-![Persona](https://github.com/user-attachments/assets/84651316-7c01-4965-83d1-df629f81f66f)
-### 4.2. Persona 2
-![Persona Jeison](https://github.com/user-attachments/assets/dbe02a07-d6c4-43f1-a07b-20fe31284695)
-### 4.3. Persona 3
-![Persona3](https://github.com/user-attachments/assets/8a14bc2b-5393-44df-aca1-9c42d6ddbe9d)
+### 4.1. Prospective Persona 1
+![Persona 1](https://github.com/user-attachments/assets/84651316-7c01-4965-83d1-df629f81f66f)
+
+### 4.2. Prospective Persona 2
+![Persona 2](https://github.com/user-attachments/assets/dbe02a07-d6c4-43f1-a07b-20fe31284695)
+
+### 4.3. Prospective Persona 3
+![Persona 3](https://github.com/user-attachments/assets/8a14bc2b-5393-44df-aca1-9c42d6ddbe9d)
+
 ### 4.4. Analytics persona
 *TO-DO: "the goals are too general, you can specify more about the motivation and desire that the analytics persona could have"*
 
