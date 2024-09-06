@@ -16,7 +16,7 @@ The idea is to innovate in the field of personal finances apps by generating an 
 
 ## 2. Analytics Persona
 
-![Analytic Persona](https://github.com/user-attachments/assets/0d45cd9c-5b71-492a-8a67-0da75b159ad8)
+![Analytic Persona](https://github.com/user-attachments/assets/085666a1-7d68-4352-8a0f-e4670845cd4e)
 
 ## 3. Problems-Alternative-Solutions (PAS) Framework
 
