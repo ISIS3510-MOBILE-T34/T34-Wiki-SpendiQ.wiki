@@ -148,7 +148,7 @@ The Problems-Alternative-Solutions (PAS) framework is a structured approach to p
 ![Persona 3](https://github.com/user-attachments/assets/8a14bc2b-5393-44df-aca1-9c42d6ddbe9d)
 
 ### 4.4. Analytics persona
-*TO-DO: "the goals are too general, you can specify more about the motivation and desire that the analytics persona could have"*
+![image](https://github.com/user-attachments/assets/cf1d48ec-1323-4dde-8f8d-22e6b1ebafa2)
 
 
 ## 5. Empathy maps
