@@ -47,7 +47,7 @@
 
 ## 1. Detail description
 ### 1.1. Selected problem
-*TO-DO*
+*TO-DO* prueba
 ### 1.2. Proposed solution
 *TO-DO*
 ### 1.3. Revenue model
