@@ -427,6 +427,11 @@ Also, in order to complement this task management, we created a Microsoft Planne
 
 ![image](https://github.com/user-attachments/assets/81056ed2-8f30-4059-a561-9bb58a5314d2)
 
+At the end of the Sprint 1, we effectively completed the Milestone we prepared at the beginning with the different issues being closed:
+
+![image](https://github.com/user-attachments/assets/c55ccd9b-9441-4cab-bb5b-a47803cde668)
+
+
 Furthermore, we organized different meetings along the first sprint. Here, we will attach a screenshot showing the last meeting done before delivering the final version of the Sprint 1 in order to check everything is included.
 
 ![image](https://github.com/user-attachments/assets/783c70a7-fff3-4211-9891-ed3b237f0a96)
