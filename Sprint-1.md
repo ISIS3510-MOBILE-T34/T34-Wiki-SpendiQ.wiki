@@ -415,7 +415,7 @@ These scenarios represent potential race conditions and cover key quality attrib
 Video link --> *TO-DO*
 
 
-## 11. Team 34 Contributions
+## 11. Team 34 Workflow and Organization
 
 Now, we would like to show the tools we used during this Sprint in order to organize our tasks.
 
@@ -431,8 +431,9 @@ Furthermore, we organized different meetings along the first sprint. Here, we wi
 
 ![image](https://github.com/user-attachments/assets/783c70a7-fff3-4211-9891-ed3b237f0a96)
 
+## 12. Contributions
 
-#### 11.1. Alonso Hernández
+#### 12.1. Alonso Hernández
 - [1. Detail description](#1-detail-description)
 - [2.1. PAS 1](#21-pas-1)
 - [2.2. PAS 2](#22-pas-2)
@@ -442,7 +443,7 @@ Furthermore, we organized different meetings along the first sprint. Here, we wi
 - [6.2. Type 2](#62-type-2)
 - [7. VD Map](#7-vd-map)
 - [GitHub Project organization](https://github.com/orgs/ISIS3510-MOBILE-T34/projects/1/views/7)
-#### 11.2. Daniel Clavijo 
+#### 12.2. Daniel Clavijo 
 - [2.3. PAS 3](#23-pas-3)
 - [2.4. PAS 4](#24-pas-4)
 - [3. Context Canvas](#3.context-canvas)
@@ -450,7 +451,7 @@ Furthermore, we organized different meetings along the first sprint. Here, we wi
 - [6.3. Type 3](#63-type-3)
 - [6.4. Type 4](#64-type-4)
 - [8. Funcional scenarios](#8-functional-scenarios)
-#### 11.3. Juan David Salguero
+#### 12.3. Juan David Salguero
 - [1. Detail description](#1-detail-description)
 - [2.5. PAS 5](#25-pas-5)
 - [2.6. PAS 6](#26-pas-6)
@@ -459,7 +460,7 @@ Furthermore, we organized different meetings along the first sprint. Here, we wi
 - [5.1. Empathy map 1](#51-empathy-map-1)
 - [6.5. Type 5](#65-type-5)
 - [9. Quality scenarios](#9-quality-scenarios)
-#### 11.4. Juan Diego Ortega
+#### 12.4. Juan Diego Ortega
 - [2.7. PAS 7](#27-pas-7)
 - [2.8. PAS 8](#28-pas-8)
 - [3. Context Canvas](#3.context-canvas)
@@ -469,7 +470,7 @@ Furthermore, we organized different meetings along the first sprint. Here, we wi
 - [6.2. Type 2](#62-type-2)
 - [7. VD Map](#7-vd-map)
 - [Sprint 1 Delivery](#)
-#### 11.5. Jose David Florez
+#### 12.5. Jose David Florez
 - [2.9. PAS 9](#29-pas-9)
 - [2.10. PAS 10](#210-pas-10)
 - [3. Context Canvas](#3.context-canvas)
@@ -478,7 +479,7 @@ Furthermore, we organized different meetings along the first sprint. Here, we wi
 - [6.3. Type 3](#63-type-3)
 - [6.4. Type 4](#64-type-4)
 - [8. Funcional scenarios](#8-functional-scenarios)
-#### 11.6. Nicolás Diaz 
+#### 12.6. Nicolás Diaz 
 - [2.11. PAS 11](#211-pas-11)
 - [2.12. PAS 12](#212-pas-12)
 - [3. Context Canvas](#3.context-canvas)
