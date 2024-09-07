@@ -415,8 +415,23 @@ These scenarios represent potential race conditions and cover key quality attrib
 Video link --> *TO-DO*
 
 
-
 ## 11. Team 34 Contributions
+
+Now, we would like to show the tools we used during this Sprint in order to organize our tasks.
+
+First, we created and managed a personalized Kanban with the Github projects integrated issues manager:
+
+![image](https://github.com/user-attachments/assets/858e5c91-bb84-4b7f-ae18-166636eca973)
+
+Also, in order to complement this task management, we created a Microsoft Planner to have a general overview of the tasks each subteam and the complete team has.
+
+![image](https://github.com/user-attachments/assets/81056ed2-8f30-4059-a561-9bb58a5314d2)
+
+Furthermore, we organized different meetings along the first sprint. Here, we will attach a screenshot showing the last meeting done before delivering the final version of the Sprint 1 in order to check everything is included.
+
+![image](https://github.com/user-attachments/assets/783c70a7-fff3-4211-9891-ed3b237f0a96)
+
+
 #### 11.1. Alonso Hernández
 - [1. Detail description](#1-detail-description)
 - [2.1. PAS 1](#21-pas-1)
