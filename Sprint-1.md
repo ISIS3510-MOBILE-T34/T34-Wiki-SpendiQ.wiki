@@ -417,6 +417,8 @@ These scenarios represent potential race conditions and cover key quality attrib
 
 **[Watch on YouTube](https://www.youtube.com/watch?v=uJ5N5Wm5pCo)**
 
+Note: We initially attempted to upload the video directly to the repository and the wiki, but due to its file size, this was not feasible. As an alternative, the video has been uploaded to YouTube and can be accessed via the link provided above.
+
 ## 11. Team 34 Workflow and Organization
 
 Now, we would like to show the tools we used during this Sprint in order to organize our tasks.
