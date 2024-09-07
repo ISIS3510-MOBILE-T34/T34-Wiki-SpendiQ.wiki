@@ -412,8 +412,10 @@ These scenarios represent potential race conditions and cover key quality attrib
 
 
 ## 10. Ethics component
-Video link --> *TO-DO*
 
+[![Sprint 1 - Ethical implications](https://img.youtube.com/vi/uJ5N5Wm5pCo/0.jpg)](https://www.youtube.com/watch?v=uJ5N5Wm5pCo)
+
+**[Watch on YouTube](https://www.youtube.com/watch?v=uJ5N5Wm5pCo)**
 
 ## 11. Team 34 Workflow and Organization
 
