@@ -38,7 +38,6 @@
 
 ## Sprint 2: Design and ... more design
 ### **MicroSprints**
-- ### [[MS5]]
 - ### [[MS6]]
 - ### [[MS7]]
 - ### [[MS8]]
