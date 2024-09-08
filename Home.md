@@ -3,11 +3,10 @@
 <table>
   <tr>
     <td style="text-align: center;">
-      <img src="https://github.com/user-attachments/assets/abf4dae9-4122-4eaa-93ee-d39ba2db98fc" alt="Wiki BK img">
+      <img src="https://github.com/user-attachments/assets/abf4dae9-4122-4eaa-93ee-d39ba2db98fc" height="500" alt="Wiki BK img">
     </td>
   </tr>
     <td style="text-align: center;">
-
 
 
 
