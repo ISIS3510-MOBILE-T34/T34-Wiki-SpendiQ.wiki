@@ -49,6 +49,8 @@ Image taken from [Wikipedia: Helvetica](https://en.wikipedia.org/wiki/Helvetica)
 In this section, we would like to show a common route that a user could take when navigating our App.
 For showing this navigation pattern, we will take one of the proposed UI designs by the team, modify it lightly and provide a flow of actions that can be performed and the expected results in terms of the content that the app displays.
 
+In general, we want our app to be very simple to navigate in order for the users to keep using it with high frequency. For this, we want to follow the recommendation of having all information to 3 or 4 clicks of distance.
+
 **Navigation Pattern Example: Checking Detailed Information about 2 Specific Transactions within One Bank Account**
 
 Let's think about an user called Juan David, who opens SpendiQ at 11 a.m. in the morning in order to see his Bancolombia account balance.
