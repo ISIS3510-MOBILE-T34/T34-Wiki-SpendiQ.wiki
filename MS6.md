@@ -1,3 +1,5 @@
+# **First UI/UX Design Decisions**
+
 In this MicroSprint, whose delivery is optional, we will define the value proposal and UI/UX details of our proposal. You can find that information in the following sections:
 
 ## 1. SpendiQ Value Propositions
