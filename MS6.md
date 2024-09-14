@@ -6,6 +6,17 @@ In this MicroSprint, whose delivery is optional, we will define the value propos
 
 ### 2.1 Color Palette and Justification of the Choices
 
+1. Primary Color: #4A7AFF (Bright Blue)
+Justification: Blue is often associated with trust, stability, and professionalism, making it an excellent choice for a finance app. This bright shade is eye-catching and modern, conveying a sense of innovation and reliability.
+2. Secondary Color: #00C896 (Teal Green)
+Justification: Green traditionally symbolizes money and growth. This teal shade adds a fresh, contemporary feel while maintaining the financial association. It can be used for positive indicators like savings or income.
+3. Background Color: #F5F7FA (Light Gray-Blue)
+Justification: This light, neutral color provides a clean backdrop for the app's content. It's easy on the eyes for prolonged use and helps other colors stand out without causing visual fatigue.
+4. Text Color: #2D3748 (Dark Blue-Gray)
+Justification: This deep, muted color ensures good readability against the light background. It's softer than pure black, reducing eye strain while maintaining sufficient contrast for accessibility.
+
+This palette combines professional blues with fresh greens and warm accents, creating a balanced and trustworthy appearance suitable for a finance app. The colors work well together in both light and dark modes, offering flexibility in design. The combination aims to convey reliability and innovation while providing a pleasant user experience.
+
 ### 2.2 Fonts
 For SpendiQ, we have selected **Helvetica** as the primary font for the app. Helvetica is a **sans-serif** font, which is ideal for digital interfaces due to its clean, modern, and highly readable design. Here's why Helvetica works perfectly for our app:
 
