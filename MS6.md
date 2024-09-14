@@ -9,8 +9,24 @@ For the vast majority of transactions made today, banks issue a kind of confirma
 Another factor that SpendiQ takes into account is the location of the transactions. So with this information we will be able to detect consumption patterns, and be able to suggest to our users, depending on their goals, places like restaurants, bars or similar supermarkets that help them to save money. 
 
 
-
 ## 2. UI/UX Design Aspects
+
+For the UI prototype we tried to combine Neumorphism and a flat design as we thought that the neumorphic style was just perfect for a financial app to give the user a tech-modern sensation and the flat style to not overwhelm the user’s eyes in an attempt to create a simple and clean UI.
+
+![image](https://github.com/user-attachments/assets/71224a33-6a44-4cb0-9852-c1df71623437)
+
+We Also tried to divide the main section into three sections, the user accounts resume, the main section for the user to have a view of relevant information regarding its financial habits, goals and transactions recordings. 
+
+<div style="display: flex; gap: 10px;">
+  <img src="https://github.com/user-attachments/assets/7e02ada3-2794-4f47-9bff-29e1ae643892" alt="Imagen 1" style="width: 45%;" />
+  <img src="https://github.com/user-attachments/assets/1bcfaf4d-7b21-4690-a6cc-5be5b86503a6" alt="Imagen 2" style="width: 45%;" />
+</div>
+
+The last part but not defined quite well yet, is the CAS related section in where we are planning to give the users some combos, promos or relevant information based on its spatial location (thats why it is not visible yet in the mockup)
+
+We also define 4 main sections for the bottom bar which are, home, promos, accounts and profile which are quite familiar and intuitive to understand what is each of them about. The only new could be the promos section which is again, related to the CAS feature. 
+
+As for the UX we are yet defining all the flows but we’re trying to make every screen reachable within 3 clicks maximum. We also understand the importance of having icons big enough, paddings, margins and colors that generate a better experience for the users and being aware that each platform have safety areas like the notch or Dynamic Island from IOS and the bottom bars or buttons in android.
 
 ### 2.1 Color Palette and Justification of the Choices
 
