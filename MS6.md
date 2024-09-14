@@ -58,6 +58,17 @@ At first, he encounters the Main View, with a general overview of the accounts h
 
 ![image](https://github.com/user-attachments/assets/079cb981-ca97-4c34-a1cb-cc609827f48a)
 
+Now, let's consider that Juan David clicks in the Bancolombia account overview, he is now granted with a bigger section that shows a summary of the Income, Expenses and Last movement of the Bancolombia account.
+
+![image](https://github.com/user-attachments/assets/225e3aa9-815d-43a9-9d73-7c86d1809a1d)
+
+Now that he has seen the total income, outcome and last movement money amount, he would like to see a detailed list of the incomes he has had. To accomplish that, he clicks in the Income section and is presented with a list of well organized movements related to receiving money into his account.
+
+![image](https://github.com/user-attachments/assets/d7886a3c-759c-4296-a118-19a47abd7f45)
+
+He gets interested in knowing more details about his last money income transaction like: where he was when he received the money, what was the amount received, what's the name of the transaction and when did he receive it. To accomplish that, he does a final click in the first movement that appears in the list and is granted with the following detailed view.
+
+![image](https://github.com/user-attachments/assets/fe0ac0fb-d1dd-4803-9b37-95a785fa262a)
 
 
 
