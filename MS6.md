@@ -96,6 +96,8 @@ After Juan David clicks the "Last movement" space, he is shown the following inf
 
 Where he will be able to know the specific place where the transaction took place, the total amount of the movement and the date and time when it happened as well.
 
+**Reflection about the Shown Navigation Pattern**
+
 The previous navigation flow can help a user recognize the complete spacial-time context where the transactions in their accounts took place and this can lead to the main objective of helping the people have a better management of their personal finances without requiring them to manually input the information.
 
 
