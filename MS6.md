@@ -47,6 +47,10 @@ Image taken from [Wikipedia: Helvetica](https://en.wikipedia.org/wiki/Helvetica)
 
 ### 2.3 Icons and images that will be used in the app
 
+![WhatsApp Image 2024-09-14 at 1 31 12 AM](https://github.com/user-attachments/assets/7737e252-56f5-40d9-97ee-b52bf587355f)
+
+We chose to go with a combination of neumorphism and flat design elements. The purpose of this is to create an intuitive but at the same time eye-catching UI, so the users are kept engaged with the app. As neumorphism provides a soft, tactile feel, making elements look almost touchable, while flat design keeps the interface clean and straightforward. It also makes us unique compared to other finance-management apps, which are usually more flat focused. 
+
 ### 2.4 UI Prototype
 
 For the first App prototype, the team tried to divide the main section into three sections, the user accounts resume, the main section for the user to have a view of relevant information regarding its financial habits, goals and transactions recordings. 
