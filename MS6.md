@@ -46,4 +46,17 @@ Image taken from [Wikipedia: Helvetica](https://en.wikipedia.org/wiki/Helvetica)
 
 ### 2.4 Navigation Patterns
 
-In this section, we would like to show some common routes a user would take when navigating our App.
+In this section, we would like to show a common route that a user could take when navigating our App.
+For showing this navigation pattern, we will take one of the proposed UI designs by the team, modify it lightly and provide a flow of actions that can be performed and the expected results in terms of the content that the app displays.
+
+**Navigation Pattern Example: Checking Detailed Information about 2 Specific Transactions within One Bank Account**
+
+Let's think about an user called Juan David, who opens SpendiQ at 11 a.m. in the morning in order to see his Bancolombia account balance.
+At first, he encounters the Main View, with a general overview of the accounts he has linked into SpendiQ along with a Summary of the goals he has for saving money and the application navigation bar.
+
+![image](https://github.com/user-attachments/assets/079cb981-ca97-4c34-a1cb-cc609827f48a)
+
+
+
+
+
