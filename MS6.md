@@ -86,6 +86,18 @@ He gets interested in knowing more details about his last money income transacti
 
 ![image](https://github.com/user-attachments/assets/fe0ac0fb-d1dd-4803-9b37-95a785fa262a)
 
+Great. Now let's go back in time and let's imagine that now Juan David wants to know the details about the last movement or transaction that was registered in his SpendiQ App. For that, let's get back to this view:
+
+![image](https://github.com/user-attachments/assets/954c2881-e13b-46e2-8b8a-5174c60b705d)
+
+After Juan David clicks the "Last movement" space, he is shown the following information:
+
+![image](https://github.com/user-attachments/assets/bd07fe6d-bbd3-4244-b6e4-dd3b71cf6338)
+
+Where he will be able to know the specific place where the transaction took place, the total amount of the movement and the date and time when it happened as well.
+
+The previous navigation flow can help a user recognize the complete spacial-time context where the transactions in their accounts took place and this can lead to the main objective of helping the people have a better management of their personal finances without requiring them to manually input the information.
+
 
 
 
