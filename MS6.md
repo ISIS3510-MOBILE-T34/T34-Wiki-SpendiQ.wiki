@@ -1,6 +1,11 @@
 In this MicroSprint, whose delivery is optional, we will define the value proposal and UI/UX details of our proposal. You can find that information in the following sections:
 
 ## 1. SpendiQ Value Propositions
+SpendiQ is a personal finance mobile application that can be used by anyone with an active bank account or virtual wallet, but our main target audience is college students and early to middle-aged adults. Our purpose is, through technology, to make users aware of their daily expenses so that, given certain objectives, they can meet financial goals such as controlling weekly expenses, projecting savings or even suggesting places to save money.
+
+Our value proposition is different from the rest of the competition, given that the applications that are used today for the management of accounts and personal finances, are mostly offered by each of the banks or virtual wallets, so at the time of organizing finances, you must be aware of many accounts, taking away the fact that these applications do not have all the same features and facilities. SpendiQ proposes to gather in one place all your money (it will not be used to make payments or transfers), this way, you know in a couple of taps how much money you have in your bank accounts and virtual wallets. 
+
+Translated with DeepL.com (free version)
 
 ## 2. UI/UX Design Aspects
 
