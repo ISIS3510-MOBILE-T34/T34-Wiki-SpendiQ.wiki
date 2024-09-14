@@ -17,10 +17,8 @@ For the UI prototype we tried to combine Neumorphism and a flat design as we tho
 
 We Also tried to divide the main section into three sections, the user accounts resume, the main section for the user to have a view of relevant information regarding its financial habits, goals and transactions recordings. 
 
-<div style="display: flex; gap: 10px;">
-  <img src="https://github.com/user-attachments/assets/7e02ada3-2794-4f47-9bff-29e1ae643892" alt="Imagen 1" style="width: 45%;" />
-  <img src="https://github.com/user-attachments/assets/1bcfaf4d-7b21-4690-a6cc-5be5b86503a6" alt="Imagen 2" style="width: 45%;" />
-</div>
+| ![Imagen 1](https://github.com/user-attachments/assets/7e02ada3-2794-4f47-9bff-29e1ae643892) | ![Imagen 2](https://github.com/user-attachments/assets/1bcfaf4d-7b21-4690-a6cc-5be5b86503a6) |
+|---|---|
 
 The last part but not defined quite well yet, is the CAS related section in where we are planning to give the users some combos, promos or relevant information based on its spatial location (thats why it is not visible yet in the mockup)
 
