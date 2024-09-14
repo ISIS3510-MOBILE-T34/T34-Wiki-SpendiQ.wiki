@@ -17,17 +17,6 @@ For the UI prototype we tried to combine Neumorphism and a flat design as we tho
 
 ![image](https://github.com/user-attachments/assets/71224a33-6a44-4cb0-9852-c1df71623437)
 
-We Also tried to divide the main section into three sections, the user accounts resume, the main section for the user to have a view of relevant information regarding its financial habits, goals and transactions recordings. 
-
-| ![Imagen 1](https://github.com/user-attachments/assets/7e02ada3-2794-4f47-9bff-29e1ae643892) | ![Imagen 2](https://github.com/user-attachments/assets/1bcfaf4d-7b21-4690-a6cc-5be5b86503a6) |
-|---|---|
-
-The last part but not defined quite well yet, is the CAS related section in where we are planning to give the users some combos, promos or relevant information based on its spatial location (thats why it is not visible yet in the mockup)
-
-We also define 4 main sections for the bottom bar which are, home, promos, accounts and profile which are quite familiar and intuitive to understand what is each of them about. The only new could be the promos section which is again, related to the CAS feature. 
-
-As for the UX we are yet defining all the flows but we’re trying to make every screen reachable within 3 clicks maximum. We also understand the importance of having icons big enough, paddings, margins and colors that generate a better experience for the users and being aware that each platform have safety areas like the notch or Dynamic Island from IOS and the bottom bars or buttons in android.
-
 ### 2.1 Color Palette and Justification of the Choices
 
 1. Primary Color: #4A7AFF (Bright Blue)
@@ -59,6 +48,17 @@ Image taken from [Wikipedia: Helvetica](https://en.wikipedia.org/wiki/Helvetica)
 ### 2.3 Icons and images that will be used in the app
 
 ### 2.4 UI Prototype
+
+For the first App prototype, the team tried to divide the main section into three sections, the user accounts resume, the main section for the user to have a view of relevant information regarding its financial habits, goals and transactions recordings. 
+
+| ![Imagen 1](https://github.com/user-attachments/assets/7e02ada3-2794-4f47-9bff-29e1ae643892) | ![Imagen 2](https://github.com/user-attachments/assets/1bcfaf4d-7b21-4690-a6cc-5be5b86503a6) |
+|---|---|
+
+The last part but not defined quite well yet, is the CAS related section in where we are planning to give the users some combos, promos or relevant information based on its spatial location (thats why it is not visible yet in the mockup)
+
+We also define 4 main sections for the bottom bar which are, home, promos, accounts and profile which are quite familiar and intuitive to understand what is each of them about. The only new could be the promos section which is again, related to the CAS feature. 
+
+As for the UX we are yet defining all the flows but we’re trying to make every screen reachable within 3 clicks maximum. We also understand the importance of having icons big enough, paddings, margins and colors that generate a better experience for the users and being aware that each platform have safety areas like the notch or Dynamic Island from IOS and the bottom bars or buttons in android.
 
 ### 2.4 Navigation Patterns
 
