@@ -5,7 +5,6 @@ SpendiQ is a personal finance mobile application that can be used by anyone with
 
 Our value proposition is different from the rest of the competition, given that the applications that are used today for the management of accounts and personal finances, are mostly offered by each of the banks or virtual wallets, so at the time of organizing finances, you must be aware of many accounts, taking away the fact that these applications do not have all the same features and facilities. SpendiQ proposes to gather in one place all your money (it will not be used to make payments or transfers), this way, you know in a couple of taps how much money you have in your bank accounts and virtual wallets. 
 
-Translated with DeepL.com (free version)
 
 ## 2. UI/UX Design Aspects
 
