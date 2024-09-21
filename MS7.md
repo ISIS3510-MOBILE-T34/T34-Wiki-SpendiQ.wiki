@@ -17,8 +17,6 @@ In addition, one of the main features that SpendiQ is willing to have available 
 
 Each presented mock-up is related to one functionality that the app will implement in its final version. The different functionalities where distributed between the team members and each one made their own figma designs to show the way they will be achieved. The six functionalities that were designed and will be implemented are the following:
 
-use of at least one sensor in the phone oanswer type 2 questionsoare context awareoare considered smart featuresoallow usersauthenticationouse external services
-
 1. Notifications about discounts and featured restaurants/shops based on the user's location by their phone GPS (use of a sensor in the phone)
 2. Showing information valuable to the user about his recent expenses behavior and recommendations (Type 2 BQs)
 3. Giving recommendations of stores and restaurants to visit based on the user's favorite places, type of products, buying patterns and live location (GeoSmart Alerts CAS feature)
