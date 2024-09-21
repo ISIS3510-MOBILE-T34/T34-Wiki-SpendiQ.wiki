@@ -20,6 +20,24 @@ SpendiQ’s goal is to help users plan their personal finances in an efficient a
 
 ## 2. Mockups
 
+### 2.1. Home Page
+![1](https://github.com/user-attachments/assets/dcf52c72-70cb-4e1e-b522-3b493978c39a)
+
+### 2.2. Home Page Scroll
+![2](https://github.com/user-attachments/assets/83dff883-ac8f-463e-b30d-50b07c35defd)
+
+### 2.3. Account Listing
+![3](https://github.com/user-attachments/assets/2643856c-aec5-45a3-b3eb-b659bee15b81)
+
+### 2.4. Push Notifications (Home)
+![4](https://github.com/user-attachments/assets/13e06613-2b58-40ed-9fd1-ef641942b964)
+
+### 2.5. Push Notifications Displayed (Locked Phone Screen)
+![5](https://github.com/user-attachments/assets/2ff690b6-ef87-4d90-9b84-9d37434a6739)
+
+### 2.6. Push Notification Appearing (Unlocked Home Screen)
+![6](https://github.com/user-attachments/assets/7e597bd0-2783-4c18-8e3c-909d30eb75e2)
+
 ## 3. UI/UX
 
 For the UI prototype we tried to combine Neumorphism and a flat design as we thought that the neumorphic style was just perfect for a financial app to give the user a tech-modern sensation and the flat style to not overwhelm the user’s eyes in an attempt to create a simple and clean UI.
