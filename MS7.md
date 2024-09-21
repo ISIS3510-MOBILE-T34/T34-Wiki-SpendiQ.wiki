@@ -19,14 +19,6 @@ Location tracking is another key feature SpendiQ offers, allowing us to detect c
 SpendiQ’s goal is to help users plan their personal finances in an efficient and conscious way. We achieve this by first, tracking the movements of users' accounts through the SMS messages sent by banks and virtual wallets, automatically updating balances, and analyzing spending patterns. This allows us to notify users about recurring expenses or periods when spending tends to increase, offering suggestions that help them stay within their limits or goals. Second, by tracking users' location, we know which areas they frequent and how much they typically spend there. With this information, we can notify users if a location is high- or low-cost and suggest nearby alternatives that align with their budgetary goals.
 
 ## 2. UI/UX
-### 2.1. Color palette
-### 2.2. Fonts
-### 2.3. Icons
-### 2.4. Images and ilustrations
-### 2.4. UI Prototypes
-### 2.5. Navigational patterns
-
-## 2. UI/UX
 
 For the UI prototype we tried to combine Neumorphism and a flat design as we thought that the neumorphic style was just perfect for a financial app to give the user a tech-modern sensation and the flat style to not overwhelm the user’s eyes in an attempt to create a simple and clean UI.
 
