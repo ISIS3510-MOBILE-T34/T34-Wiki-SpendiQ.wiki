@@ -58,7 +58,7 @@ Now, the team will present the mock ups made to design the way how the implement
 
 | ![Promotions View List](https://github.com/user-attachments/assets/79a61e8a-e350-4662-a0bd-bf52374f67ea) | ![Promotions Detail #1](https://github.com/user-attachments/assets/ea2513e2-9984-4974-9251-3fbe684c61fa) |
 | :---: | :---: |
-| 2.7. Promotions View List | 2.8. Promotions Detail #1 |
+| 2.7. Promotions Based on the CAS View List | 2.8. CAS Promotions Detail (GeoSmart Alerts) #1 |
 
 ### 2.9. Promotions Detail #2 & 2.10. Authentication Home
 
