@@ -1,8 +1,8 @@
-## 1. SpendiQ Complemented value proposition
+## 1. SpendiQ Complemented Value Proposition
 
 🌟 We want users who use SpendiQ to feel that this mobile application helps them to plan their personal finances in an efficient and, above all, conscious way. 🌟
 
-How do we achieve this? 🤔 <br>
+**How do we achieve this?**<br>
 
 We have two main ways:
 
@@ -15,13 +15,13 @@ Also, if they go through places that align with the limits or objectives that th
 
 ## 1.1. SpendiQ Value Propositions (Consolidated)
 
-SpendiQ is a personal finance mobile application that can be used by anyone with an active bank account or virtual wallet, but our main target audience is college students and early to middle-aged adults. Our purpose is, through technology, to make users aware of their daily expenses so that, given certain objectives, they can meet financial goals such as controlling weekly expenses, projecting savings, or even suggesting places to save money.
+SpendiQ is a personal finance mobile application that can be used by anyone with active bank accounts or virtual wallets, but our main target audience is college students and early to middle-aged adults, who really struggle to make good spending decisions on a daily basis. Our purpose is, through technology and smart features, to make users aware of their daily expenses so that, given certain objectives, they can meet financial goals such as controlling weekly expenses, projecting savings, or even suggesting places to shop and save money.
 
-What sets SpendiQ apart from the competition is that the applications used today for personal finance management are mostly offered by individual banks or virtual wallets. This means that users have to juggle multiple apps to organize their finances, and these apps don’t all offer the same features or facilities. SpendiQ solves this by consolidating all your accounts—bank or virtual wallet—into one app. It won’t be used to make payments or transfers, but in just a couple of taps, you can easily check how much money you have across all your bank accounts and virtual wallets. 
+What sets SpendiQ apart from the competition is that the applications used today for personal finance management are mostly offered by individual banks or virtual wallets. This means that users have to **juggle** multiple apps to organize their income and expenses, and these apps don’t all offer the same features or facilities. SpendiQ solves this by consolidating all your financial movements being independent of the different banks that may be linked to the mobile device and which present notifications of the movements made. It won’t be used to make payments or transfers, but in just a couple of taps, users will be able to easily check how much money they have spent and received in their different bank accounts. 
 
-Additionally, SpendiQ automates tracking by using the text messages banks send to confirm transactions. Whether it's a deposit or transfer, we’ll read those SMS notifications to update your accounts automatically, keeping track of both income and expenses. For users who handle physical money, they can also create a “cash” account to track their cash purchases. 
+Additionally, SpendiQ automates tracking by using the text messages banks send to confirm transactions. Whether it's a deposit or transfer, the app can read those SMS notifications to update the user's accounts information automatically, keeping track of both income and expenses. For users who handle physical money, they can also create a “cash” account to track their cash purchases. 
 
-Location tracking is another key feature SpendiQ offers, allowing us to detect consumption patterns. Based on this, we can suggest money-saving options like more affordable restaurants, bars, or supermarkets that align with the user’s financial goals.
+The "Expenses Tracker" is one key smart feature that SpendiQ offers, this consists on analyzing the user's consumption patterns and, based on this, suggesting them money-saving options like more affordable restaurants, bars, or supermarkets that align with the user’s financial goals.
 
 SpendiQ’s goal is to help users plan their personal finances in an efficient and conscious way. We achieve this by first, tracking the movements of users' accounts through the SMS messages sent by banks and virtual wallets, automatically updating balances, and analyzing spending patterns. This allows us to notify users about recurring expenses or periods when spending tends to increase, offering suggestions that help them stay within their limits or goals. Second, by tracking users' location, we know which areas they frequent and how much they typically spend there. With this information, we can notify users if a location is high- or low-cost and suggest nearby alternatives that align with their budgetary goals.
 
