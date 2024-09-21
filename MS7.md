@@ -1,19 +1,4 @@
-## 1. SpendiQ Complemented Value Proposition
-
-🌟 We want users who use SpendiQ to feel that this mobile application helps them to plan their personal finances in an efficient and, above all, conscious way. 🌟
-
-**How do we achieve this?**<br>
-
-We have two main ways:
-
-The first is by tracking the movements of our users' accounts 🏦📲, reading the SMS text messages that banks and virtual wallets send every time a transaction is made, whether it is an income or expense, so that they automatically make the necessary accounts to keep the balances of the accounts up to date and, with this information, analyze patterns. 📊
-With this information we can know on which dates the user spends more, or in which there is usually a recurrent expense, and in this way, we can give suggestions to the user following the limits or goals that they have established. 🎯💬
-
-Secondly, we will keep track of their location 📍💵 to also know which places our user frequents and in which areas they spend more money.
-By knowing from where the transactions were made, we can notify the user, depending on the places, if it is a high or low-cost place. 📈💡
-Also, if they go through places that align with the limits or objectives that they have established, we can send them suggestions through notifications, letting them know that in that area they can find comfortable prices for clothes, food, etc. 👗🍔🛍️
-
-## 1.1. SpendiQ Value Propositions (Consolidated)
+## **1. SpendiQ Value Propositions (Complemented)**
 
 SpendiQ is a personal finance mobile application that can be used by anyone with active bank accounts or virtual wallets, but our main target audience is college students and early to middle-aged adults, who really struggle to make good spending decisions on a daily basis. Our purpose is, through technology and smart features, to make users aware of their daily expenses so that, given certain objectives, they can meet financial goals such as controlling weekly expenses, projecting savings, or even suggesting places to shop and save money.
 
@@ -21,9 +6,13 @@ What sets SpendiQ apart from the competition is that the applications used today
 
 Additionally, SpendiQ automates tracking by using the text messages banks send to confirm transactions. Whether it's a deposit or transfer, the app can read those SMS notifications to update the user's accounts information automatically, keeping track of both income and expenses. For users who handle physical money, they can also create a “cash” account to track their cash purchases. 
 
-The "Expenses Tracker" is one key smart feature that SpendiQ offers, this consists on analyzing the user's consumption patterns and, based on this, suggesting them money-saving options like more affordable restaurants, bars, or supermarkets that align with the user’s financial goals.
+The "Expenses Tracker" is one key smart feature that SpendiQ offers, which consists on analyzing the user's consumption patterns and, based on this, suggesting them everyday with money-saving options like more affordable restaurants, bars, or supermarkets that align with the user’s financial goals. These recommendations are based on data collected from other users about the amount they use to spend in an specific place to build an approximate budget. 
 
-SpendiQ’s goal is to help users plan their personal finances in an efficient and conscious way. We achieve this by first, tracking the movements of users' accounts through the SMS messages sent by banks and virtual wallets, automatically updating balances, and analyzing spending patterns. This allows us to notify users about recurring expenses or periods when spending tends to increase, offering suggestions that help them stay within their limits or goals. Second, by tracking users' location, we know which areas they frequent and how much they typically spend there. With this information, we can notify users if a location is high- or low-cost and suggest nearby alternatives that align with their budgetary goals.
+Another smart feature that SpendiQ offers is one called "Customized Discounts". This is another smart feature that uses data collected from an user's buying patterns in different stores to share it to businesses and make them realize about potential opportunities to offer personalized special discounts to each person and engage them to visit their stores again or for the first time. By using this data, businesses can improve their number of customers and SpendiQ users can access very good prices that benefit their finances.
+
+In addition, one of the main features that SpendiQ is willing to have available corresponds to a Context Aware System, where the users will get notified about discounts and shops/restaurants recommendations depending on the current location where they are. It is considered Context Aware not only because it takes into account the user's preferences about often visited shops or restaurants to make the suggestions, but also because it is constantly checking the current user's phone GPS location to organize the recommendations based on how far the person is.
+
+
 
 ## 2. Mockups
 
