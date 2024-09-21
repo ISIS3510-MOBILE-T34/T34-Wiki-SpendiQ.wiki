@@ -25,71 +25,70 @@ Each presented mock-up is related to one functionality that the app will impleme
 5. User Authentication screen with the options to sign up or sign in inside SpendiQ (Allowing User Authentication)
 6. The User Authentication will have a double factor confirmation method to get inside the application once the user is registered, the users will receive a WhatsApp message with a code to get inside the application (Use of external services)
 
-### 2.1. Home Page
-![1](https://github.com/user-attachments/assets/dcf52c72-70cb-4e1e-b522-3b493978c39a)
+According to the functionalities stablished, the team divided the design, definition and implementation as follows:
 
-### 2.2. Home Page Scroll
-![2](https://github.com/user-attachments/assets/83dff883-ac8f-463e-b30d-50b07c35defd)
+* Functionality 1 was assigned to **Nicolás Diaz**
+* Functionality 2 was assigned to **Juan Diego Ortega**
+* Functionality 3 was assigned to **Alonso Hernández**
+* Functionality 4 was assigned to **Juan David Salguero**
+* Functionality 5 was assigned to **Daniel Clavijo**
+* Functioanlity 6 was assigned to **Jose Florez**
 
-### 2.3. Account Listing
-![3](https://github.com/user-attachments/assets/2643856c-aec5-45a3-b3eb-b659bee15b81)
+Now, the team will present the mock ups made to design the way how the implementations of these functionalities will look like:
 
-### 2.4. Push Notifications (Home)
-![4](https://github.com/user-attachments/assets/13e06613-2b58-40ed-9fd1-ef641942b964)
+### 2.1. Home Page & 2.2. Home Page Scroll
 
-### 2.5. Push Notifications Displayed (Locked Phone Screen)
-![5](https://github.com/user-attachments/assets/2ff690b6-ef87-4d90-9b84-9d37434a6739)
+| ![Home Page](https://github.com/user-attachments/assets/dcf52c72-70cb-4e1e-b522-3b493978c39a) | ![Home Page Scroll](https://github.com/user-attachments/assets/83dff883-ac8f-463e-b30d-50b07c35defd) |
+| :---: | :---: |
+| 2.1. Home Page | 2.2. Home Page Scroll |
 
-### 2.6. Push Notification Appearing (Unlocked Home Screen)
-![6](https://github.com/user-attachments/assets/7e597bd0-2783-4c18-8e3c-909d30eb75e2)
+### 2.3. Account Listing & 2.4. Push Notifications (Home)
 
-### 2.7. Promotions View List
+| ![Account Listing](https://github.com/user-attachments/assets/2643856c-aec5-45a3-b3eb-b659bee15b81) | ![Push Notifications (Home)](https://github.com/user-attachments/assets/13e06613-2b58-40ed-9fd1-ef641942b964) |
+| :---: | :---: |
+| 2.3. Account Listing | 2.4. Push Notifications (Home) |
 
-![7](https://github.com/user-attachments/assets/79a61e8a-e350-4662-a0bd-bf52374f67ea)
+### 2.5. Push Notifications Displayed (Locked Phone Screen) & 2.6. Push Notification Appearing (Unlocked Home Screen)
 
-### 2.8. Promotions Detail #1
+| ![Push Notifications Displayed (Locked Phone Screen)](https://github.com/user-attachments/assets/2ff690b6-ef87-4d90-9b84-9d37434a6739) | ![Push Notification Appearing (Unlocked Home Screen)](https://github.com/user-attachments/assets/7e597bd0-2783-4c18-8e3c-909d30eb75e2) |
+| :---: | :---: |
+| 2.5. Push Notifications Displayed (Locked Phone Screen) | 2.6. Push Notification Appearing (Unlocked Home Screen) |
 
-![8](https://github.com/user-attachments/assets/ea2513e2-9984-4974-9251-3fbe684c61fa)
+### 2.7. Promotions View List & 2.8. Promotions Detail #1
 
-### 2.9. Promotions Detail #2
+| ![Promotions View List](https://github.com/user-attachments/assets/79a61e8a-e350-4662-a0bd-bf52374f67ea) | ![Promotions Detail #1](https://github.com/user-attachments/assets/ea2513e2-9984-4974-9251-3fbe684c61fa) |
+| :---: | :---: |
+| 2.7. Promotions View List | 2.8. Promotions Detail #1 |
 
-![9](https://github.com/user-attachments/assets/bd9d226b-fa1f-457a-8858-b05955663d1d)
+### 2.9. Promotions Detail #2 & 2.10. Authentication Home
 
-### 2.10. Authentication Home
+| ![Promotions Detail #2](https://github.com/user-attachments/assets/bd9d226b-fa1f-457a-8858-b05955663d1d) | ![Authentication Home](https://github.com/user-attachments/assets/debfcdaa-35e3-493a-9728-dd329f97ec62) |
+| :---: | :---: |
+| 2.9. Promotions Detail #2 | 2.10. Authentication Home |
 
-![10](https://github.com/user-attachments/assets/debfcdaa-35e3-493a-9728-dd329f97ec62)
+### 2.11. Authentication Login & 2.12. Authentication Fingerprint
 
-### 2.11. Authentication Login
+| ![Authentication Login](https://github.com/user-attachments/assets/319f7320-8f56-4548-9255-c96b9f0a616f) | ![Authentication Fingerprint](https://github.com/user-attachments/assets/130355de-364c-44d9-9f2a-51ac1ad5dd9e) |
+| :---: | :---: |
+| 2.11. Authentication Login | 2.12. Authentication Fingerprint |
 
-![11](https://github.com/user-attachments/assets/319f7320-8f56-4548-9255-c96b9f0a616f)
+### 2.13. Authentication Create Account & 2.14. Authentication 2FA
 
-### 2.12. Authentication Fingerprint
+| ![Authentication Create Account](https://github.com/user-attachments/assets/b041499f-45b8-48a2-8b5e-fb406a932497) | ![Authentication 2FA](https://github.com/user-attachments/assets/9da59c58-d520-46bf-8dc9-97022ac01167) |
+| :---: | :---: |
+| 2.13. Authentication Create Account | 2.14. Authentication 2FA |
 
-![12](https://github.com/user-attachments/assets/130355de-364c-44d9-9f2a-51ac1ad5dd9e)
+### 2.15. Authentication 2FA - SMS & 2.16. Authentication 2FA - Whatsapp
 
-### 2.13. Authentication Create Account
+| ![Authentication 2FA - SMS](https://github.com/user-attachments/assets/d1fe579a-6bd0-47e5-8e14-e84f2fc5ddd8) | ![Authentication 2FA - Whatsapp](https://github.com/user-attachments/assets/2d89f6ca-d531-4e3b-a4ed-591721d67be7) |
+| :---: | :---: |
+| 2.15. Authentication 2FA - SMS | 2.16. Authentication 2FA - Whatsapp |
 
-![13](https://github.com/user-attachments/assets/b041499f-45b8-48a2-8b5e-fb406a932497)
+### 2.17. Account Statistics & 2.18. Account Details
 
-### 2.14. Authentication 2FA
-
-![14](https://github.com/user-attachments/assets/9da59c58-d520-46bf-8dc9-97022ac01167)
-
-### 2.15. Authentication 2FA - SMS
-
-![15](https://github.com/user-attachments/assets/d1fe579a-6bd0-47e5-8e14-e84f2fc5ddd8)
-
-### 2.16. Authentication 2FA - Whatsapp
-
-![16](https://github.com/user-attachments/assets/2d89f6ca-d531-4e3b-a4ed-591721d67be7)
-
-### 2.17. Account Statistics
-
-![17](https://github.com/user-attachments/assets/a27da611-76a6-453a-80f0-1f23e3f7071b)
-
-### 2.18. Account Details
-
-![18](https://github.com/user-attachments/assets/2c285f77-3d58-4371-9d6c-75ec7f7fffab)
+| ![Account Statistics](https://github.com/user-attachments/assets/a27da611-76a6-453a-80f0-1f23e3f7071b) | ![Account Details](https://github.com/user-attachments/assets/2c285f77-3d58-4371-9d6c-75ec7f7fffab) |
+| :---: | :---: |
+| 2.17. Account Statistics | 2.18. Account Details |
 
 
 ## 3. UI/UX
