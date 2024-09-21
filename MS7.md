@@ -19,7 +19,13 @@ Each presented mock-up is related to one functionality that the app will impleme
 
 use of at least one sensor in the phone oanswer type 2 questionsoare context awareoare considered smart featuresoallow usersauthenticationouse external services
 
-a. Using the mobile device GPS to achieve the GeoSmart Alerts CAS feature
+1. Notifications about discounts and featured restaurants/shops based on the user's location by their phone GPS (use of a sensor in the phone)
+2. Showing information valuable to the user about his recent expenses behavior and recommendations (Type 2 BQs)
+3. Giving recommendations of stores and restaurants to visit based on the user's favorite places, type of products, buying patterns and live location (GeoSmart Alerts CAS feature)
+4. Analyzing an user's financial goals like saving goals to suggest restaurants and shops based on the data collected about the prices in those places
+(Smart Feature)
+5. User Authentication screen with the options to sign up or sign in inside SpendiQ (Allowing User Authentication)
+6. The User Authentication will have a double factor confirmation method to get inside the application once the user is registered, the users will receive a WhatsApp message with a code to get inside the application (Use of external services)
 
 ### 2.1. Home Page
 ![1](https://github.com/user-attachments/assets/dcf52c72-70cb-4e1e-b522-3b493978c39a)
