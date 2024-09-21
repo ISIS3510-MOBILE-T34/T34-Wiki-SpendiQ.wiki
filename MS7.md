@@ -18,13 +18,15 @@ Location tracking is another key feature SpendiQ offers, allowing us to detect c
 
 SpendiQ’s goal is to help users plan their personal finances in an efficient and conscious way. We achieve this by first, tracking the movements of users' accounts through the SMS messages sent by banks and virtual wallets, automatically updating balances, and analyzing spending patterns. This allows us to notify users about recurring expenses or periods when spending tends to increase, offering suggestions that help them stay within their limits or goals. Second, by tracking users' location, we know which areas they frequent and how much they typically spend there. With this information, we can notify users if a location is high- or low-cost and suggest nearby alternatives that align with their budgetary goals.
 
-## 2. UI/UX
+## 2. Mockups
+
+## 3. UI/UX
 
 For the UI prototype we tried to combine Neumorphism and a flat design as we thought that the neumorphic style was just perfect for a financial app to give the user a tech-modern sensation and the flat style to not overwhelm the user’s eyes in an attempt to create a simple and clean UI.
 
 ![image](https://github.com/user-attachments/assets/71224a33-6a44-4cb0-9852-c1df71623437)
 
-### 2.1. Color palette
+### 3.1. Color palette
 
 1. Primary Color: #4A7AFF (Bright Blue)
 Justification: Blue is often associated with trust, stability, and professionalism, making it an excellent choice for a finance app. This bright shade is eye-catching and modern, conveying a sense of innovation and reliability.
@@ -37,7 +39,7 @@ Justification: This deep, muted color ensures good readability against the light
 
 This palette combines professional blues with fresh greens and warm accents, creating a balanced and trustworthy appearance suitable for a finance app. The colors work well together in both light and dark modes, offering flexibility in design. The combination aims to convey reliability and innovation while providing a pleasant user experience.
 
-### 2.2. Fonts
+### 3.2. Fonts
 For SpendiQ, we have selected **Helvetica** as the primary font for the app. Helvetica is a **sans-serif** font, which is ideal for digital interfaces due to its clean, modern, and highly readable design. Here's why Helvetica works perfectly for our app:
 
 - **Legibility**: Helvetica offers great readability at small and large sizes, which is crucial for a mobile-first application like SpendiQ.
@@ -52,13 +54,13 @@ Get Helvetica at: [MyFonts: Helvetica](https://www.myfonts.com/collections/helve
 
 Image taken from [Wikipedia: Helvetica](https://en.wikipedia.org/wiki/Helvetica)
 
-### 2.3. Icons, Images and ilustrations
+### 3.3. Icons, Images and ilustrations
 
 ![WhatsApp Image 2024-09-14 at 1 31 12 AM](https://github.com/user-attachments/assets/7737e252-56f5-40d9-97ee-b52bf587355f)
 
 We chose to go with a combination of neumorphism and flat design elements. The purpose of this is to create an intuitive but at the same time eye-catching UI, so the users are kept engaged with the app. As neumorphism provides a soft, tactile feel, making elements look almost touchable, while flat design keeps the interface clean and straightforward. It also makes us unique compared to other finance-management apps, which are usually more flat focused. 
 
-### 2.4. UI Prototypes
+### 3.4. UI Prototypes
 
 For the first App prototype, the team tried to divide the main section into three sections, the user accounts resume, the main section for the user to have a view of relevant information regarding its financial habits, goals and transactions recordings. 
 
@@ -71,7 +73,7 @@ We also define 4 main sections for the bottom bar which are, home, promos, accou
 
 As for the UX we are yet defining all the flows but we’re trying to make every screen reachable within 3 clicks maximum. We also understand the importance of having icons big enough, paddings, margins and colors that generate a better experience for the users and being aware that each platform have safety areas like the notch or Dynamic Island from IOS and the bottom bars or buttons in android.
 
-### 2.5. Navigational patterns
+### 3.5. Navigational patterns
 
 In this section, we would like to show a common route that a user could take when navigating our App.
 For showing this navigation pattern, we will take one of the proposed UI designs by the team, modify it lightly and provide a flow of actions that can be performed and the expected results in terms of the content that the app displays.
