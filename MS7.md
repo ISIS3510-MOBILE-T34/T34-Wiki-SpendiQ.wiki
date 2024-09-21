@@ -81,8 +81,6 @@ Now, the team will present the mock ups made to design the way how the implement
 ### 2.15. Authentication 2FA - SMS & 2.16. Authentication 2FA - Whatsapp
 
 | ![Authentication 2FA - SMS](https://github.com/user-attachments/assets/d1fe579a-6bd0-47e5-8e14-e84f2fc5ddd8) |
-| :---: | :---: |
-| 2.15. Authentication 2FA - SMS |
 
 ### 2.17. Account Statistics & 2.18. Account Details
 
