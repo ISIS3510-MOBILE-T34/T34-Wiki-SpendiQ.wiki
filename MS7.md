@@ -38,6 +38,55 @@ SpendiQ’s goal is to help users plan their personal finances in an efficient a
 ### 2.6. Push Notification Appearing (Unlocked Home Screen)
 ![6](https://github.com/user-attachments/assets/7e597bd0-2783-4c18-8e3c-909d30eb75e2)
 
+### 2.7. Promotions View List
+
+![7](https://github.com/user-attachments/assets/79a61e8a-e350-4662-a0bd-bf52374f67ea)
+
+### 2.8. Promotions Detail #1
+
+![8](https://github.com/user-attachments/assets/ea2513e2-9984-4974-9251-3fbe684c61fa)
+
+### 2.9. Promotions Detail #2
+
+![9](https://github.com/user-attachments/assets/bd9d226b-fa1f-457a-8858-b05955663d1d)
+
+### 2.10. Authentication Home
+
+![10](https://github.com/user-attachments/assets/debfcdaa-35e3-493a-9728-dd329f97ec62)
+
+### 2.11. Authentication Login
+
+![11](https://github.com/user-attachments/assets/319f7320-8f56-4548-9255-c96b9f0a616f)
+
+### 2.12. Authentication Fingerprint
+
+![12](https://github.com/user-attachments/assets/130355de-364c-44d9-9f2a-51ac1ad5dd9e)
+
+### 2.13. Authentication Create Account
+
+![13](https://github.com/user-attachments/assets/b041499f-45b8-48a2-8b5e-fb406a932497)
+
+### 2.14. Authentication 2FA
+
+![14](https://github.com/user-attachments/assets/9da59c58-d520-46bf-8dc9-97022ac01167)
+
+### 2.15. Authentication 2FA - SMS
+
+![15](https://github.com/user-attachments/assets/d1fe579a-6bd0-47e5-8e14-e84f2fc5ddd8)
+
+### 2.16. Authentication 2FA - Whatsapp
+
+![16](https://github.com/user-attachments/assets/2d89f6ca-d531-4e3b-a4ed-591721d67be7)
+
+### 2.17. Account Statistics
+
+![17](https://github.com/user-attachments/assets/a27da611-76a6-453a-80f0-1f23e3f7071b)
+
+### 2.18. Account Details
+
+![18](https://github.com/user-attachments/assets/2c285f77-3d58-4371-9d6c-75ec7f7fffab)
+
+
 ## 3. UI/UX
 
 For the UI prototype we tried to combine Neumorphism and a flat design as we thought that the neumorphic style was just perfect for a financial app to give the user a tech-modern sensation and the flat style to not overwhelm the user’s eyes in an attempt to create a simple and clean UI.
