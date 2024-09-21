@@ -80,15 +80,15 @@ Now, the team will present the mock ups made to design the way how the implement
 
 ### 2.15. Authentication 2FA - SMS & 2.16. Authentication 2FA - Whatsapp
 
-| ![Authentication 2FA - SMS](https://github.com/user-attachments/assets/d1fe579a-6bd0-47e5-8e14-e84f2fc5ddd8) | ![Authentication 2FA - Whatsapp](https://github.com/user-attachments/assets/2d89f6ca-d531-4e3b-a4ed-591721d67be7) |
+| ![Authentication 2FA - SMS](https://github.com/user-attachments/assets/d1fe579a-6bd0-47e5-8e14-e84f2fc5ddd8) |
 | :---: | :---: |
-| 2.15. Authentication 2FA - SMS | 2.16. Authentication 2FA - Whatsapp |
+| 2.15. Authentication 2FA - SMS |
 
 ### 2.17. Account Statistics & 2.18. Account Details
 
 | ![Account Statistics](https://github.com/user-attachments/assets/a27da611-76a6-453a-80f0-1f23e3f7071b) | ![Account Details](https://github.com/user-attachments/assets/2c285f77-3d58-4371-9d6c-75ec7f7fffab) |
 | :---: | :---: |
-| 2.17. Account Statistics | 2.18. Account Details |
+| 2.16. Account Statistics | 2.17. Account Details |
 
 
 ## 3. UI/UX
