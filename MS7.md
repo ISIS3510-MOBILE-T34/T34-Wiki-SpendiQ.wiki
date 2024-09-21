@@ -15,6 +15,10 @@ In addition, one of the main features that SpendiQ is willing to have available 
 
 ## 2. Mockups
 
+Each presented mock-up is related to one functionality that the app will implement in its final version. The different functionalities where distributed between the team members and each one made their own figma designs to show the way they will be achieved. The six functionalities that were designed and will be implemented are the following:
+
+use of at least one sensor in the phone oanswer type 2 questionsoare context awareoare considered smart featuresoallow usersauthenticationouse external services
+
 ### 2.1. Home Page
 ![1](https://github.com/user-attachments/assets/dcf52c72-70cb-4e1e-b522-3b493978c39a)
 
