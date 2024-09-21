@@ -2,7 +2,8 @@
 
 🌟 We want users who use SpendiQ to feel that this mobile application helps them to plan their personal finances in an efficient and, above all, conscious way. 🌟
 
-How do we achieve this? 🤔
+How do we achieve this? 🤔 <br>
+
 We have two main ways:
 
 The first is by tracking the movements of our users' accounts 🏦📲, reading the SMS text messages that banks and virtual wallets send every time a transaction is made, whether it is an income or expense, so that they automatically make the necessary accounts to keep the balances of the accounts up to date and, with this information, analyze patterns. 📊
