@@ -91,37 +91,27 @@ Now, the team will present the mock ups made to design the way how the implement
 
 ## **3. UI/UX Updated Decisions**
 
-For the UI prototype we tried to combine Neumorphism and a flat design as we thought that the neumorphic style was just perfect for a financial app to give the user a tech-modern sensation and the flat style to not overwhelm the user’s eyes in an attempt to create a simple and clean UI.
-
-![image](https://github.com/user-attachments/assets/71224a33-6a44-4cb0-9852-c1df71623437)
+For the UI prototype we tried went for a flat design as we thought it would be cleaner and easier for the development team to implement under our academic context. Also, a flat design is currently a standard in the industry so users will probable feel comfortable using the app.
 
 ### 3.1. Color palette
 
-1. Primary Color: #4A7AFF (Bright Blue)
+1. Primary Color: #5875DD (Bright Blue)
 Justification: Blue is often associated with trust, stability, and professionalism, making it an excellent choice for a finance app. This bright shade is eye-catching and modern, conveying a sense of innovation and reliability.
-2. Secondary Color: #00C896 (Teal Green)
+2. Secondary Color: #B3CB54 (Teal Green)
 Justification: Green traditionally symbolizes money and growth. This teal shade adds a fresh, contemporary feel while maintaining the financial association. It can be used for positive indicators like savings or income.
-3. Background Color: #F5F7FA (Light Gray-Blue)
-Justification: This light, neutral color provides a clean backdrop for the app's content. It's easy on the eyes for prolonged use and helps other colors stand out without causing visual fatigue.
-4. Text Color: #2D3748 (Dark Blue-Gray)
-Justification: This deep, muted color ensures good readability against the light background. It's softer than pure black, reducing eye strain while maintaining sufficient contrast for accessibility.
+3. Terciary color: #C33BA5 (Magenta)
+This color is a bridge between pink and purple and we wanted to add it in some part of our app as we thought we're not giving a service as serious as a bank as we're not managing real money, so this color helps to give a more realaxing vibe to the app while mantaining the green and blue purposes. 
+4. Background Color: #FFFFFF (White)
+Justification: White is a secure color for almost every one, a white background helps with the apps contrast and it gives a sensation of clean UI
+5. Text Color: #FFFFFF && #000000 
+Justification: Depending on the color of the component and where the text is located the text must adapt to black or white to allow a better readability and contrast with the other componentes.
 
-This palette combines professional blues with fresh greens and warm accents, creating a balanced and trustworthy appearance suitable for a finance app. The colors work well together in both light and dark modes, offering flexibility in design. The combination aims to convey reliability and innovation while providing a pleasant user experience.
+This palette combines professional blues with fresh greens, magenta and warm accents, creating a balanced, trustworthy and friendly appearance suitable for a finance app. The colors work well together in both light and dark modes, offering flexibility in design. The combination aims to convey reliability and innovation while providing a pleasant user experience.
 
 ### 3.2. Fonts
-For SpendiQ, we have selected **Helvetica** as the primary font for the app. Helvetica is a **sans-serif** font, which is ideal for digital interfaces due to its clean, modern, and highly readable design. Here's why Helvetica works perfectly for our app:
+For SpendiQ, we choose to use the system font as the primary font for the app. The mockups were created using SF pro which is Apple's font but in the impplementation each platform will use its corresponding system font Roboto for android and SF pro for iOS:
 
-- **Legibility**: Helvetica offers great readability at small and large sizes, which is crucial for a mobile-first application like SpendiQ.
-- **Neutrality**: Its simple, timeless look allows it to fit seamlessly into the app’s minimalist design without overwhelming the user.
-- **Consistency**: Helvetica maintains consistency across different platforms and screen resolutions, ensuring a coherent experience for users.
-
-By using a **sans-serif font** like Helvetica, we emphasize clarity and a modern, approachable style in our UI, contributing to a user-friendly experience.
-
-Get Helvetica at: [MyFonts: Helvetica](https://www.myfonts.com/collections/helvetica-font-linotype?tab=familyPackages&queryId=&eventName=Product%20Clicked&index=universal_search_data&objectIDs=5834499000&positions=3)
-
-![HelveticaSpecimenCH](https://github.com/user-attachments/assets/a6d31bdc-8591-4601-bef5-66e2a2143b05)
-
-Image taken from [Wikipedia: Helvetica](https://en.wikipedia.org/wiki/Helvetica)
+This way, we're aiming to fight some accesibility issues like incompatibilities with some fonts in some devices, specially the huge variety of android devices. Also, we know for experience that these fonts are already tested for accesibility, readability and were choosen by the platforms because they behave well in almost every scenario. 
 
 ### 3.3. Icons, Images and ilustrations
 
