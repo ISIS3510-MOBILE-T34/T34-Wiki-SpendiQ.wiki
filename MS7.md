@@ -13,7 +13,7 @@ Another smart feature that SpendiQ offers is one called **"_Tailored Deals_"**. 
 In addition, one of the main features that SpendiQ is willing to have available corresponds to a Context Aware System called **"_GeoSmart Alerts_"**, where the users will get notified about discounts and shops/restaurants recommendations depending on the current location where they are. It is considered Context Aware not only because it takes into account the user's preferences about often visited shops or restaurants to make the suggestions, but also because it is constantly checking the current user's phone GPS location to organize the recommendations based on how far the person is.
 
 
-## 2. Mockups
+## **2. Functionalities and Mockup Designs**
 
 Each presented mock-up is related to one functionality that the app will implement in its final version. The different functionalities where distributed between the team members and each one made their own figma designs to show the way they will be achieved. The six functionalities that were designed and will be implemented are the following:
 
@@ -89,7 +89,7 @@ Now, the team will present the mock ups made to design the way how the implement
 | 2.16. Account Statistics | 2.17. Account Details |
 
 
-## 3. UI/UX
+## **3. UI/UX Updated Decisions**
 
 For the UI prototype we tried to combine Neumorphism and a flat design as we thought that the neumorphic style was just perfect for a financial app to give the user a tech-modern sensation and the flat style to not overwhelm the user’s eyes in an attempt to create a simple and clean UI.
 
