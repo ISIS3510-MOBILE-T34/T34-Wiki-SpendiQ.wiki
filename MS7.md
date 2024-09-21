@@ -19,6 +19,8 @@ Each presented mock-up is related to one functionality that the app will impleme
 
 use of at least one sensor in the phone oanswer type 2 questionsoare context awareoare considered smart featuresoallow usersauthenticationouse external services
 
+a. Using the mobile device GPS to achieve the GeoSmart Alerts CAS feature
+
 ### 2.1. Home Page
 ![1](https://github.com/user-attachments/assets/dcf52c72-70cb-4e1e-b522-3b493978c39a)
 
