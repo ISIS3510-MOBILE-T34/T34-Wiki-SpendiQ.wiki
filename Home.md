@@ -39,7 +39,6 @@
 ### **MicroSprints**
 - ### [[MS6]]
 - ### [[MS7]]
-- ### [[MS8]]
 ### **App Reports**
 - ### [[App Report 2 (Swift)]]
 - ### [[App Report 2 (Kotlin)]]
