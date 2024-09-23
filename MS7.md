@@ -88,6 +88,12 @@ Now, the team will present the mock ups made to design the way how the implement
 | :---: | :---: |
 | 2.16. Account Statistics | 2.17. Account Details |
 
+### 2.19. Main Profile page, 2.20. Limits and Goals & 2.21. Statistics 
+| ![Main page](https://github.com/user-attachments/assets/a9030c72-54fe-4d28-a4ad-68a060305a19) | ![Limits and Goals](https://github.com/user-attachments/assets/81c28e0a-582d-4ade-afc5-dbc47d0dc370) | ![Statistics](https://github.com/user-attachments/assets/d8868165-e6a7-4036-a44c-9876905c2779) |
+| --- | --- | --- | 
+| 2.19. Profile page | 2.20. Limits and Goals | 2.21. Statistics |
+
+
 
 ## **3. UI/UX Updated Decisions**
 
