@@ -78,4 +78,4 @@ This question combines Type 2 (direct user experience improvement) with Type 1 (
 ## 4. List of *implemented features*
 
 ## 5. Ethics Component
-Video link --> https://youtu.be/nW5l_b4rTsM
+To watch the video [chick here](https://youtu.be/nW5l_b4rTsM)
