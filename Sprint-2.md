@@ -6,10 +6,6 @@ Following, we present a sub-section for each change that was done since the deli
 
 We decided to focus on only 4 quality attributes, in order to have a realistic approach in terms of priority in the implementation and deployment. As we need to provide an architecture tactic to address each quality attribute, it's better to have up to 4 prioritized attributes. The rest of them are not actively considered and will be left as a trade-off of our prioritization process.
 
-These are the new quality scenarios that were made according to those decision changes.
-
-## 9. Quality Scenarios
-
 Below are the refined quality scenarios for the **SpendiQ** application. Each scenario focuses on a maximum of four quality attributes: **Performance**, **Resilience**, **Security**, and **Usability**. After all scenarios, the priority of these attributes is listed, accompanied by a justification tailored to the context of the app.
 
 ---
