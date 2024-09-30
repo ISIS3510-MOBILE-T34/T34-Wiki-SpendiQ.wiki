@@ -307,23 +307,23 @@ This prioritization aligns with the core functionalities of **SpendiQ**, where e
 ### **Architecture Tactics Implementation in Components**
 
 - **Asynchronous Processing:**
-  - **Components:** `DataProcessor`, `FirebaseService`, `SMSParserService`
-  - **Description:** These components handle tasks asynchronously to maintain performance and resilience.
+  - **Components:** `Firebase DataProcessor`, `Firebase Connection Facade`, `External Services Facade`, `Local Database Connection Facade`
+  - **Description:** These components handle tasks and data communication asynchronously to maintain a positive performance and resilience in the overall system.
 
 - **Caching:**
-  - **Components:** `FirebaseService`
+  - **Components:** `Local Database Connection Facade`, `Device's Local Storage`
   - **Description:** Implements local caching of frequently accessed data to enhance performance and provide data availability during service latency.
 
 - **Retry Mechanisms:**
-  - **Components:** `DataProcessor`, `FirebaseService`
+  - **Components:** `Firebase DataProcessor`, `Firebase Connection Facade`, `External Services Facade`, `Local Database Connection Facade`
   - **Description:** Incorporates retry logic to handle transient failures in data synchronization and network requests.
 
 - **Data Encryption:**
-  - **Components:** `FirebaseService`, `AuthenticationFacade`
-  - **Description:** Ensures all data transmissions and storage are encrypted to maintain security.
+  - **Components:** `Firebase DataProcessor`, `Firebase Connection Facade`, `External Services Facade`, `Local Database Connection Facade`, `AuthenticationService`
+  - **Description:** Ensures all data transmissions and storage are encrypted to maintain data integrity, confidenciality and the overall security of the system.
 
 - **Responsive UI:**
-  - **Components:** `Views` (e.g., `SpecialOffersView`, `OfferDetailView`), `ViewModels`
+  - **Components:** `App Views` (e.g., `SpecialOffersView`, `OfferDetailView`)
   - **Description:** UI components update reactively and provide immediate feedback to ensure a smooth user experience.
 
 
