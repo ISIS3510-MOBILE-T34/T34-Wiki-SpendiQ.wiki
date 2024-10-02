@@ -1,5 +1,7 @@
 ## [[1. Changes Made Since the Sprint 1]]
 
+## 2. [[List of Business Questions]]
+
 ## 2. [[Analytics Pipeline]]
 
 ## 3. [[Architectural Design]]
