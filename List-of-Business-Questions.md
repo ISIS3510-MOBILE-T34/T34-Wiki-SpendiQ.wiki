@@ -11,7 +11,9 @@
 &emsp;**Justification:** Knowing in detail the platforms and operating system versions where the app has experienced the most bugs is critical for the development team. This allows prioritizing the solution of specific bugs and optimizing the stability of the application. A quick and efficient response to these issues ensures that users do not experience interruptions, improving their satisfaction and reducing the likelihood of them abandoning the app due to technical issues. This metric can also inform the need for additional testing in certain environments before future upgrades.
 
 
-### 1.2. Type 2
+## 1.2. Type 2
+
+***
 
 **1. At which time of the day do users most frequently log into their daily cash expenses?** <br>
 
@@ -30,7 +32,9 @@
 &emsp;**Justification:** This question explores the app's context-aware functionality, which can significantly enhance user experience by providing timely and relevant notifications. By alerting users in real-time when they are in potentially costly areas, the app adds a layer of proactive financial management, which can be a unique selling point and a critical factor in user satisfaction and retention.
 
 
-### 1.3. Type 3
+## 1.3. Type 3
+
+***
 
 **1. How does the frequency of manual expense entry versus automated transaction importing correlate with user retention and overall satisfaction with the app?** <br>
 
@@ -49,7 +53,9 @@
 &emsp;**Justification:** This question seeks concrete data on the effectiveness of location-based notifications. Knowing how many recommendations have been followed allows the development team to assess the real impact of this functionality on users' financial decision making. This analysis is key to determine if the feature is meeting its objective, or if it needs to be improved to maximize user interaction and added value.
 
 
-### 1.4. Type 4
+## 1.4. Type 4
+
+***
 
 **1. What percentage of our app users show spending patterns indicative of being able to pay for premium features?** <br>
 
@@ -59,7 +65,9 @@
 
 **Justification:** This question allows the app to identify its most active users within a particular geographic zone. By analyzing purchase data, the app can pinpoint these high-value customers and use this information to collaborate with restaurants in that area. The restaurants can then offer exclusive promotions or special gifts to these top users through the app, rewarding loyalty and encouraging continued spending. This strategy can also benefit our revenue model by receiving some commission or payment from the restaurants that can get the users to use those special offers and purchase more from them.
 
-### 1.5. Type 5
+## 1.5. Type 5
+
+***
 
 **1. How does the frequency of setting and achieving savings goals correlate with user retention rates and overall financial health indicators?** <br>
 
