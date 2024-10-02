@@ -11,7 +11,11 @@ The designed tiers are the following:
 1. Presentation Layer: Which holds the logic for the app's Views and ViewModels
 2. Business Layer: Which holds the business logic inside Services and Models instances that request data to a Facade and receive data from the backend.
 3. External Services Layer: Which contains the components that do not belong to the SpendiQ app but will be used for functionalities. They include: The Firebase API, the WhatsApp API and the Google Maps / Apple Maps API.
+4. Mobile Device Layer: Which has components that live inside the user device's software like the Biometric Services and the Local Storage, which are crucial for SpendiQ's functionalities.
 
+These Tiers can be seen in the Components Diagram.
+
+---
 
 ## 2. **Implementation of a Pipes and Filters architectural style.**
 
