@@ -1,6 +1,6 @@
 ## 3.1 [[3.1 Architectural Diagrams]]
 
-## 3.2 [[3.1 Architectural Style]]
+## 3.2 [[Architectural Style]]
 
 ## 3.3 [[3.2 Architectural Patterns]]
 
