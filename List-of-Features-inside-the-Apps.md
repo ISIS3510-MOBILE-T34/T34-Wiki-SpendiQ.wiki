@@ -1,0 +1,75 @@
+## 1. Utilize at least one sensor on the phone: Biometrics Sensor
+
+We will use the biometric sensors of both operating systems. For Android, we will implement fingerprint recognition, while for iOS, we will use Face ID. These will be applied to the login process, making access to SpendIQ (our app) faster and more convenient. This feature aims to enhance the user experience by simplifying the login process. By using the built-in biometric sensors, SpendIQ allows users to bypass the need for manual password entry, making the process faster and more efficient. The goal is to offer a secure yet convenient way for users to access their financial data.
+
+### Functionality Scenarios
+
+**Goal**: Implement smooth biometric login for both Android and iOS.
+
+**Process**: Given that a user with an existing account in SpendIQ has enabled biometric authentication, When the user attempts to log in using their fingerprint on Android or Face ID on iOS, Then the system should immediately verify the biometric data and grant access if the authentication is successful.And if the biometric authentication fails, the system should provide the user with an option to enter their PIN or password after a few unsuccessful attempts, ensuring they can still access the app.
+
+**Additional Functionalities**: Users should have the option to enable or disable biometric login within the app settings. Any changes to this setting should prompt the user to re-authenticate for security purposes.
+
+### Feature inside the app
+
+![User Login](https://github.com/user-attachments/assets/dc48a478-8b90-485d-8d78-bca491cf259c)
+![Biometrics](https://github.com/user-attachments/assets/758487a4-fdcc-43c8-b78b-669efece3ca9)
+
+## 2.Respond to BQ type 2 questions:
+The BQ2 feature will use Firebase to gather data and answer critical questions related to user behavior and app interactions. This functionality focuses on tracking user login patterns, monitoring when financial advice was last provided, ensuring the app promptly reports when spending limits are surpassed, and notifying users when they are in expensive locations. These insights allow SpendIQ to improve its user experience by tailoring interactions, providing timely financial guidance, and helping users manage their finances proactively. By leveraging Firebase, the app can deliver personalized, real-time notifications and recommendations.
+### Functionality Scenarios
+//TODO
+### Feature inside the app
+![Main page](https://github.com/user-attachments/assets/c2b439f1-96ed-4c28-b42e-613ded6362f7)
+![Limits   Goals](https://github.com/user-attachments/assets/e22cc514-f760-49be-a72b-c157bb865c30)
+![Statistics](https://github.com/user-attachments/assets/2d1f3442-3b73-4d4b-abc3-deb5bc169794)
+
+
+## 3. Be context-aware: Sales and Deals Notifications
+
+Using another phone sensor, the GPS, the app will send users offers from nearby stores. SpendIQ will detect nearby stores and send users personalized deals based on their location, helping them save money while they shop. The goal is to offer a tailored shopping experience, enhancing user saving experience by delivering relevant offers at the right time and place.
+
+### Functionality Scenarios
+
+// TODO
+
+### Feature inside the app
+![Main page](https://github.com/user-attachments/assets/1d669372-2108-4acd-afda-7952376e3873)
+![Special Sales Menu](https://github.com/user-attachments/assets/3b68ead1-f9c8-4465-8a9a-67b5356d75b0)
+![Special Sales Map 1](https://github.com/user-attachments/assets/210e564c-96fb-4b8a-b914-c3d4b2b9a310)
+![Special Sales Map 2](https://github.com/user-attachments/assets/2f4c126e-4828-4118-a1d8-a529040e91a9)
+
+## 4. Include smart functionalities: Update Transaction Information
+
+When the user receives a notification of a transaction from one of their banks via the phone’s native messaging app, SpendIQ will automatically register this transaction. SpendIQ will intelligently process these notifications, ensuring that users' financial records are always up to date without requiring manual input. The goal is to provide seamless integration with the user’s financial life, making SpendIQ a reliable and efficient tool for managing bank transactions.
+
+### Functionality Scenarios
+
+// TODO
+
+### Feature inside the app
+![Main page](https://github.com/user-attachments/assets/d3020f64-c264-476e-9ced-e047696f53c6)
+![Cuentas](https://github.com/user-attachments/assets/24734b8f-65f2-4d99-b7cf-c94355eaa5b0)
+
+## 5. Enable user authentication: Firebase
+
+To provide users with a personalized experience and track their financial data, they will need to create an account within SpendIQ. Through Firebase Authentication, users will have a secure way to protect their financial data while accessing personalized features. The goal is to ensure that users can trust the app with their sensitive information, knowing it is securely managed.
+
+### Functionality Scenarios
+
+//TODO
+
+### Feature inside the app
+
+![User Login](https://github.com/user-attachments/assets/4e71429f-084f-49b0-80be-775563702403)
+![User Registration](https://github.com/user-attachments/assets/398d637a-7c84-4e1e-b68f-2a623cf6fb78)
+
+## 6. Use external services:
+
+This feature is tied to the authentication process. We will implement a two-step authentication system where users will receive a verification code via SMS or WhatsApp to access the app. This ensures the security of their financial data, and this will also be implemented using Firebase Authentication services. Te goal is to safeguard sensitive information by preventing unauthorized access, making SpendIQ a trustworthy platform for managing finances.
+
+### Functionality Scenarios
+//TODO
+### Feature inside the app
+![Authentication-LogIn](https://github.com/user-attachments/assets/87af1d88-fa43-4fbb-bb65-466534aca8d0)
+
