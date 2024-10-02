@@ -1,4 +1,4 @@
-## 0. Changes Made Since the Sprint 1
+## [[0. Changes Made Since the Sprint 1]]
 
 Following, we present a sub-section for each change that was done since the delivery of Sprint 1.
 
