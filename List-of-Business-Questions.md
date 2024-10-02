@@ -1,4 +1,6 @@
-### 1.1. Type 1
+## 1.1. Type 1
+
+***
 
 **1. In which platform and OS version has the app experienced the most crashes in the last 30 days?** <br>
 
