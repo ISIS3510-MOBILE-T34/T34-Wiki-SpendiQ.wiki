@@ -1,4 +1,4 @@
-## [[1. Changes Made Since the Sprint 1]]
+## [[0. Changes Made Since the Sprint 1]]
 
 
 ## 2. Analytics Pipeline
