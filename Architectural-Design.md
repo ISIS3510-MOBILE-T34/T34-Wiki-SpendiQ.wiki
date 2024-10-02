@@ -2,9 +2,9 @@
 
 ## 3.2 [[Architectural Style]]
 
-## 3.3 [[3.2 Architectural Patterns]]
+## 3.3 [[Architectural Patterns]]
 
-## 3.4 [[3.3 Design Patters]]
+## 3.4 [[Design Patters]]
 
 ## 3.5 [[3.4 Quality Scenario and Attributes]]
 
