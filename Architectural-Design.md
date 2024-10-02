@@ -1,3 +1,5 @@
+## 
+
 ## 3.4. Architecture Tactics
 
 To ensure that the **SpendiQ** application meets its quality scenarios, the following architecture tactics are proposed. These tactics address the prioritized quality attributes of **Performance**, **Resilience**, **Security**, and **Usability**. The list is kept minimal to streamline the deployment and component diagrams while ensuring comprehensive coverage.
