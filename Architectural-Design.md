@@ -6,6 +6,6 @@
 
 ## 3.4 [[Design Patters]]
 
-## 3.5 [[3.4 Quality Scenario and Attributes]]
+## 3.5 [[Quality Scenario and Attributes]]
 
-## 3.6 [[3.5 Architecture Tactics]]
+## 3.6 [[Architecture Tactics]]
