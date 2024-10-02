@@ -7,7 +7,7 @@
 
 ## 3.3 [[Architectural Patterns]]
 
-## 3.4 [[Design Patters]]
+## 3.4 [[Design Patterns]]
 
 ## 3.5 [[Quality Scenario and Attributes]]
 
