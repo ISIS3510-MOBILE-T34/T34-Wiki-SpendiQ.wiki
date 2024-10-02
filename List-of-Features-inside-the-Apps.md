@@ -2,6 +2,10 @@
 
 We will use the biometric sensors of both operating systems. For Android, we will implement fingerprint recognition, while for iOS, we will use Face ID. These will be applied to the login process, making access to SpendIQ (our app) faster and more convenient. This feature aims to enhance the user experience by simplifying the login process. By using the built-in biometric sensors, SpendIQ allows users to bypass the need for manual password entry, making the process faster and more efficient. The goal is to offer a secure yet convenient way for users to access their financial data.
 
+### User Story
+
+As a registered user of SpendIQ, I want to log in using my fingerprint on Android or Face ID on iOS, so that I can access my account quickly and securely without having to manually enter my password every time.
+
 ### Functionality Scenarios
 
 **Goal**: Implement smooth biometric login for both Android and iOS.
@@ -17,6 +21,8 @@ We will use the biometric sensors of both operating systems. For Android, we wil
 
 ## 2.Respond to BQ type 2 questions:
 The BQ2 feature will use Firebase to gather data and answer critical questions related to user behavior and app interactions. This functionality focuses on tracking user login patterns, monitoring when financial advice was last provided, ensuring the app promptly reports when spending limits are surpassed, and notifying users when they are in expensive locations. These insights allow SpendIQ to improve its user experience by tailoring interactions, providing timely financial guidance, and helping users manage their finances proactively. By leveraging Firebase, the app can deliver personalized, real-time notifications and recommendations.
+### User Story
+//TODO
 ### Functionality Scenarios
 //TODO
 ### Feature inside the app
@@ -29,6 +35,8 @@ The BQ2 feature will use Firebase to gather data and answer critical questions r
 
 Using another phone sensor, the GPS, the app will send users offers from nearby stores. SpendIQ will detect nearby stores and send users personalized deals based on their location, helping them save money while they shop. The goal is to offer a tailored shopping experience, enhancing user saving experience by delivering relevant offers at the right time and place.
 
+### User Story
+//TODO
 ### Functionality Scenarios
 
 // TODO
@@ -43,6 +51,8 @@ Using another phone sensor, the GPS, the app will send users offers from nearby 
 
 When the user receives a notification of a transaction from one of their banks via the phone’s native messaging app, SpendIQ will automatically register this transaction. SpendIQ will intelligently process these notifications, ensuring that users' financial records are always up to date without requiring manual input. The goal is to provide seamless integration with the user’s financial life, making SpendIQ a reliable and efficient tool for managing bank transactions.
 
+### User Story
+//TODO
 ### Functionality Scenarios
 
 // TODO
@@ -55,6 +65,8 @@ When the user receives a notification of a transaction from one of their banks v
 
 To provide users with a personalized experience and track their financial data, they will need to create an account within SpendIQ. Through Firebase Authentication, users will have a secure way to protect their financial data while accessing personalized features. The goal is to ensure that users can trust the app with their sensitive information, knowing it is securely managed.
 
+### User Story
+//TODO
 ### Functionality Scenarios
 
 //TODO
@@ -68,6 +80,8 @@ To provide users with a personalized experience and track their financial data, 
 
 This feature is tied to the authentication process. We will implement a two-step authentication system where users will receive a verification code via SMS or WhatsApp to access the app. This ensures the security of their financial data, and this will also be implemented using Firebase Authentication services. Te goal is to safeguard sensitive information by preventing unauthorized access, making SpendIQ a trustworthy platform for managing finances.
 
+### User Story
+//TODO
 ### Functionality Scenarios
 //TODO
 ### Feature inside the app
