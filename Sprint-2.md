@@ -10,4 +10,4 @@
 
 ## 6. [[Sprint Organization and Team Workflow]]
 
-## 7. [[Ethics Considerations during the Sprint 2]]
+## 7. [[Ethical Considerations during the Sprint 2]]
