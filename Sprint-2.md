@@ -1,9 +1,8 @@
 ## [[1. Changes Made Since the Sprint 1]]
 
+## 2. [[Analytics Pipeline]]
 
-## 2. Analytics Pipeline
-
-## 3. Architectural Design
+## 3. [[Architectural Design]]
 
 ## 3.4. Architecture Tactics
 
