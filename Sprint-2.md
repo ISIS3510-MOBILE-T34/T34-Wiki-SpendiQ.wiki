@@ -1,4 +1,4 @@
-## [[1. Changes Made Since the Sprint 1]]
+## 1. [[Changes Made Since the Sprint 1]]
 
 ## 2. [[List of Business Questions]]
 
