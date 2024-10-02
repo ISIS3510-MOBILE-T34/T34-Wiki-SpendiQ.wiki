@@ -2,7 +2,7 @@ Taking into consideration that the Architectural Styles define the fundamental o
 
 ## 1. **Implementation of a Multi-tier architectural style.**
 
-Rationale: According to the way we imagined and designed our mobile application, as we will be using external services from Firebase, Google / Apple Maps, services related to the device's hardware capabilities like GPS and Authentication, as well as business services to manage data and users' requests, we think it's necessary to have a set of layers that can communicate between them but only with the ones right next to them.
+**Rationale:** According to the way we imagined and designed our mobile application, as we will be using external services from Firebase, Google / Apple Maps, services related to the device's hardware capabilities like GPS and Authentication, as well as business services to manage data and users' requests, we think it's necessary to have a set of layers that can communicate between them but only with the ones right next to them.
 
 By separating the architectural components between layers, it is easier to divide responsibilities inside the application and understand the need of special components like Facades, which may bring a great improvement in performance.
 
@@ -13,7 +13,7 @@ The designed tiers are the following:
 3. External Services Layer: Which contains the components that do not belong to the SpendiQ app but will be used for functionalities. They include: The Firebase API, the WhatsApp API and the Google Maps / Apple Maps API.
 4. Mobile Device Layer: Which has components that live inside the user device's software like the Biometric Services and the Local Storage, which are crucial for SpendiQ's functionalities.
 
-These Tiers can be seen in the Components Diagram.
+These Tiers can be seen in the [Components Diagram](https://github.com/ISIS3510-MOBILE-T34/T34-Wiki-SpendiQ/blob/main/deliverables/Sprint%202/architectural-diagrams/Components-Diagram.png).
 
 ---
 
