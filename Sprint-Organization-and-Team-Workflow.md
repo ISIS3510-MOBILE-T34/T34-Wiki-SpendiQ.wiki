@@ -11,6 +11,7 @@ We also used the tools in the list below to accomplish our Sprint objectives.
 We have several meeting thorought the Sprint in order to talk and make choices regarding the process
 
 ![image](https://github.com/user-attachments/assets/c04534e8-a979-4fd5-baa3-7f0c9ea72119)
-![image](https://github.com/user-attachments/assets/7164e9eb-9348-4219-871e-7f8283a185d3)
+![image](
+![PHOTO-2024-09-27-15-44-28](https://github.com/user-attachments/assets/6a148a47-eec3-4206-994a-074096f2c603)
 
 
