@@ -42,6 +42,7 @@ Using another phone sensor, the GPS, the app will send users offers from nearby 
 **when** I am near a shopping area in my city, 
 **I would like to** receive personalized offers from nearby stores, which need to be organized according to my proximity to them and related to the things I am used to buy,  
 **so that** I can take advantage of discounts and save money effortlessly while shopping anywhere.
+
 ---
 
 ### Functional Scenarios
