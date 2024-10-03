@@ -22,7 +22,7 @@ Inside the architecture diagrams, it can be seen in the following cases:
 
 The design of these facades can be seen in the [Components Diagram](https://github.com/ISIS3510-MOBILE-T34/T34-Wiki-SpendiQ/blob/main/deliverables/Sprint%202/architectural-diagrams/Components-Diagram.png).
 
-## 2. Behavioral Design Pattern
+## 3. Behavioral Design Pattern
 
 The Observer pattern facilitates reactive updates between ViewModels and Views. When data changes in a ViewModel, subscribed Views automatically receive updates, ensuring the UI remains consistent with the underlying data without manual intervention.
 
