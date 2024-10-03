@@ -145,7 +145,7 @@ System reaction:
 
 ## 6. Use External Services: Two-step Authentication
 
-This feature is tied to the authentication process. We will implement a two-step authentication system where users will receive a verification code via SMS or WhatsApp to access the app. This ensures the security of their financial data, and it will be implemented using Firebase Authentication services. The goal is to safeguard sensitive information by preventing unauthorized access, making **SpendIQ** a trustworthy platform for managing finances.
+This feature is tied to the authentication process. We will implement a two-step authentication system where users will receive a verification code via external service to access the app. This ensures the security of their financial data, and it will be implemented using Firebase Authentication services. The goal is to safeguard sensitive information by preventing unauthorized access, making **SpendIQ** a trustworthy platform for managing finances.
 
 ### User Story
 
@@ -156,20 +156,10 @@ As a user of SpendIQ, I want to enable two-step authentication so that I can rec
 **Goal**: Implement two-step authentication for increased security during the login process.
 
 1. **Scenario 1**: 
-   - **Context**: A user is logging into SpendIQ and has enabled two-step authentication.
-   - **System Behavior**: When the user enters their email and password, the system should send a verification code via SMS or WhatsApp. Once the user enters the correct code, the system grants access to the app. If the code is incorrect, the system prompts the user to re-enter the code.
+   - Given that I have enabled two-step authentication in SpendIQ, when I enter my email and password during login, the system should send a verification code to my selected method (SMS or WhatsApp). When I input the correct verification code, the system should grant me access to my account. If I input an incorrect code, the system should prompt me to re-enter the verification code.
 
 2. **Scenario 2**: 
-   - **Context**: A user has not enabled two-step authentication.
-   - **System Behavior**: When the user logs into SpendIQ using only their email and password, the system will allow access without requiring a verification code.
-
-3. **Scenario 3**: 
-   - **Context**: A user chooses to enable or disable two-step authentication from the app settings.
-   - **System Behavior**: The system should prompt the user to verify their identity (e.g., by entering a password or using biometrics) to confirm the change. Once verified, two-step authentication will either be enabled or disabled.
-
-4. **Scenario 4**: 
-   - **Context**: A user does not receive the verification code.
-   - **System Behavior**: The system will allow the user to request a resend of the verification code via SMS or WhatsApp.
+   - Given that I have not enabled two-step authentication in SpendIQ, when I log in using my email and password, the system should allow me immediate access to my account without requesting a verification code.
 
 ## Quality Scenarios
 
@@ -190,33 +180,6 @@ As a user of SpendIQ, I want to enable two-step authentication so that I can rec
 | App status and context          | The user has received an SMS with the verification code and enters it in the app.                                                                                              |
 | Changes in the context          | The user enters an incorrect verification code.                                                                                                                                |
 | System reaction                 | The system should immediately inform the user of the incorrect code and prompt them to re-enter or resend the code after a set number of failed attempts, without compromising usability. |
-
-#### Scenario #3: User Changes Phone Number Before Login
-
-| **Aspect**                      | **Description**                                                                                                                                                                |
-|---------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Quality attributes involved     | Resilience, Security                                                                                                                                                           |
-| App status and context          | The user has changed their phone number but is attempting to log in using two-step authentication that is still linked to their old number.                                   |
-| Changes in the context          | The user tries to log in, but the SMS is sent to their old number, which they no longer have access to.                                                                        |
-| System reaction                 | The system should allow the user to update their phone number via an alternative verification process (such as email verification), ensuring secure account access.           |
-
-#### Scenario #4: Account Lockout After Multiple Failed Authentication Attempts
-
-| **Aspect**                      | **Description**                                                                                                                                                                |
-|---------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Quality attributes involved     | Security, Usability, Resilience                                                                                                                                                |
-| App status and context          | The user has failed multiple times to enter the correct verification code during two-step authentication.                                                                      |
-| Changes in the context          | After repeated failed attempts, the user is locked out of the account for security reasons.                                                                                    |
-| System reaction                 | The system should lock the account after a set number of failed attempts and prompt the user to use alternative recovery methods (e.g., email verification or support contact) while ensuring the account remains secure. |
-
-#### Scenario #5: Processing Multiple SMS Messages from Banks and Financial Services
-
-| **Aspect**                      | **Description**                                                                                                                                                                |
-|---------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Quality attributes involved     | Performance, accuracy, resilience, scalability                                                                                                                                 |
-| App status and context          | The app is running in the background, and the user receives multiple SMS messages from different banks and financial services, all containing transaction details.            |
-| Changes in the context          | The user receives several messages within a short period of time. The app needs to detect these messages, extract relevant transaction information (keywords, amounts, etc.), and update the transaction history of the appropriate accounts. |
-| System reaction                 | The app should process each message within 2 seconds, accurately identifies transaction-related keywords, and updates the appropriate account. The system maintains an error rate of less than 1% in detecting keywords, while ensuring the app's overall performance remains unaffected by the influx of messages. If an error occurs, it queues the message for reprocessing without interrupting the user experience. |
 
 #### Feature inside the app
 
