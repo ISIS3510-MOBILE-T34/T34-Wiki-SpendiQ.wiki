@@ -23,7 +23,7 @@ As a registered user of SpendIQ, I want to log in using my fingerprint on Androi
 The BQ2 feature will use Firebase to gather data and answer critical questions related to user behavior and app interactions. This functionality focuses on tracking user login patterns, monitoring when financial advice was last provided, ensuring the app promptly reports when spending limits are surpassed, and notifying users when they are in expensive locations. These insights allow SpendIQ to improve its user experience by tailoring interactions, providing timely financial guidance, and helping users manage their finances proactively. By leveraging Firebase, the app can deliver personalized, real-time notifications and recommendations.
 
 ### User Story
-//TODO
+**As an** university student using SpendIQ, **when** I want to look for my personla info and transaction sumary, **I would like** the app to provide me some valuable information and insigths related to my incomes and expenses when I enter to a statistics page into the app, **so that** I can be mindful of my spending and adjust my behavior accordingly.
 ### Functionality Scenarios
 //TODO
 ### Feature inside the app
