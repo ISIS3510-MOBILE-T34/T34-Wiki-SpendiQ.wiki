@@ -40,7 +40,7 @@
 - ### [[MS6]]
 - ### [[MS7]]
 ### **App Reports**
-- ### [[App Report 2 Kotlin Subteam]]
-- ### [[App Report 2 Swift Subteam]]
+- ### [[App Report 2 (Kotlin Team)]]
+- ### [[App Report 2 (Swift Team)]]
 ### **Final Deliverable**
 - ### [[Sprint 2]]
