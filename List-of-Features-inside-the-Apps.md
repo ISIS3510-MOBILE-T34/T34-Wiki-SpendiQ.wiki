@@ -52,10 +52,10 @@ Using another phone sensor, the GPS, the app will send users offers from nearby 
 When the user receives a notification of a transaction from one of their banks via the phone’s native messaging app, SpendIQ will automatically register this transaction. SpendIQ will intelligently process these notifications, ensuring that users' financial records are always up to date without requiring manual input. The goal is to provide seamless integration with the user’s financial life, making SpendIQ a reliable and efficient tool for managing bank transactions.
 
 ### User Story
-//TODO
+As a user of SpendiQ, I want the app to read my SMS messages and automatically detect keywords related to financial transactions,so that transactions are recorded automatically in my account without needing to do it manually.
 ### Functionality Scenarios
 
-// TODO
+Given that I have granted the app permission to access my SMS messages and have received an SMS from my bank notifying me of a movement, when the system detects the SMS and identifies a keyword related to a transaction and the transaction amount, the app should automatically classify the transaction, update the account within the app, and notify me that the transaction has been successfully recorded.
 
 ### Feature inside the app
 ![Main page](https://github.com/user-attachments/assets/d3020f64-c264-476e-9ced-e047696f53c6)
