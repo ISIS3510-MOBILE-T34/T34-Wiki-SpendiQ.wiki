@@ -27,8 +27,17 @@ The communication protocols are encripted, and correspond to the HTTPS version 2
 
 ![Components Diagram](https://github.com/ISIS3510-MOBILE-T34/T34-Wiki-SpendiQ/blob/main/deliverables/Sprint%202/architectural-diagrams/Components-Diagram.png)
 
-Rationale:
+### Rationale
 
+The components diagram represents the high-level components that make up the application design, along with their communication. The multi-layered (tiers in this case) Architectural style is evident with the division made into different layers like Presentation and Business, which separate responsibilities and communicate with themselves to request and receive data. Three packages were desgined, one for the Models, other for the ViewModels and other for the Views of the application, these are the distinctive organization of the MVVM architectural pattern, which was chosen for the project.
+
+The Presentation layer is composed of the Views and ViewModels, which carry the responsibility of preparing and rendering data for the user to see it in the devices' screens and allow their interaction with the application.
+
+The Business layer contains Models and Services, which have logic related to the data storing and retrieving. They perform methods to have the needed information available for the ViewModels.
+
+These two layers contain Facades, which have the responsibility of being in front of the connection to another layer and receive all methods requests to send later an answer.
+
+Finally, the External Services Layer and the Mobile Device Layer were designed to do a logical separation between these two different kinds of services, which belong to different environments, and build a separate facade to talk with them from inside the app.
 
 ---
 
