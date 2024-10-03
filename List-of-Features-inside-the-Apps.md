@@ -126,18 +126,6 @@ As Jeison, an 18-year-old university student, I want to create a SpendiQ account
 ### Functional Scenario
 Scenario: New Student User Registration and Login given that Jeison, an 18-year-old student in Colombia, has downloaded the SpendiQ app on his latest model iPhone When he opens the app for the first time, then he is presented with options to "Sign Up" or "Log In”, when he taps on "Sign Up”, then he is prompted to enter his university email and create a password. When he completes the registration form and submits it, then the app verifies his email and creates his account with customized budget categories for students and he is automatically logged in, shown a brief introduction to the saving and expense tracking features. When he closes the app and reopens it later, then he is prompted to log in with his email and password. When he enters his credentials correctly, then he successfully logs in and is taken to his personalized dashboard showing a summary of his academic and social expenses.
 
-### Quality Scenario
-Scenario name: Secure and Quick Authentication on University Campus Quality attributes involved: Security, Performance, Usability
-App status and context: The SpendiQ app is installed on Jeison's latest model iPhone. He is on the university campus.
-Changes in the context: Jeison attempts to log into his SpendiQ account while walking between classes.
-System reaction:
-
-1. The app uses biometric authentication (Face ID) as a quick and secure alternative, ideal for Jeison's busy student lifestyle.
-2. If the connection is lost during login, the app allows Jeison to access basic offline functions, such as viewing his latest expense summary and manually adding new expenses.
-3. The app maintains strict security protocols, ensuring Jeison's financial data is encrypted and protected, even on the campus public Wi-Fi network.
-4. Once authentication is complete, the app syncs any offline data in the background, prioritizing updates to Jeison's most relevant expense categories (e.g., recent book purchases or social activities).
-5. The app offers quick saving tips based on Jeison's recent spending patterns, helping him maintain balance between his academic and social expenses.
-
 ### Feature inside the app
 
 ![User Login](https://github.com/user-attachments/assets/4e71429f-084f-49b0-80be-775563702403)
@@ -160,26 +148,6 @@ As a user of SpendIQ, I want to enable two-step authentication so that I can rec
 
 2. **Scenario 2**: 
    - Given that I have not enabled two-step authentication in SpendIQ, when I log in using my email and password, the system should allow me immediate access to my account without requesting a verification code.
-
-## Quality Scenarios
-
-### Scenario #1: Two-step Authentication SMS Delivery Delay
-
-| **Aspect**                      | **Description**                                                                                                                                                                |
-|---------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Quality attributes involved     | Performance, Resilience, Security                                                                                                                                               |
-| App status and context          | The user is logging into the app and waiting for the SMS verification code.                                                                                                     |
-| Changes in the context          | The SMS with the verification code takes longer than expected to arrive due to network issues.                                                                                  |
-| System reaction                 | The system should detect the delay and provide an option to resend the verification code or choose an alternative method (e.g., WhatsApp) without affecting the user's security or access. |
-
-#### Scenario #2: Incorrect Verification Code Entered
-
-| **Aspect**                      | **Description**                                                                                                                                                                |
-|---------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Quality attributes involved     | Security, Usability                                                                                                                                                            |
-| App status and context          | The user has received an SMS with the verification code and enters it in the app.                                                                                              |
-| Changes in the context          | The user enters an incorrect verification code.                                                                                                                                |
-| System reaction                 | The system should immediately inform the user of the incorrect code and prompt them to re-enter or resend the code after a set number of failed attempts, without compromising usability. |
 
 #### Feature inside the app
 
