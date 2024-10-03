@@ -17,18 +17,3 @@ This pattern can be seen inside the components and class diagram, they are indic
 
 ![image](https://github.com/user-attachments/assets/26536186-4750-4ec0-b02d-2351f23232da)
 
-4. The **Facade** architectural pattern was included inside the project's architecture to provide a set of simplified interfaces to manage our complex layers like the presentation and business layers, which contain many components. 
-
-Inside the architecture diagrams, it can be seen in the following cases:
-
-- The `BusinessServicesFacade` abstracts the interactions between the multiple viewmodels and the services or models in the business layer.
-- The `FirebaseServicesFacade` abstracts the interactions between the multiple models, singleton and services components and the methods that manage data communication with the Firestore instance in the analytics engine.
-- The `ExternalServicesFacade` abstracts the interactions between the multiple models, services and the external services like the WhatsApp API.
-- The `LocalDatabaselServicesFacade` allows the communication between the models, services and the methods that communicate data with the local device's database.
-
-5. The Observer pattern facilitates reactive updates between ViewModels and Views. When data changes in a ViewModel, subscribed Views automatically receive updates, ensuring the UI remains consistent with the underlying data without manual intervention.
-
-This pattern can be seen in the components diagram, where each model is connected to the viewmodels' layer to send notification of state or data changes but not directly connected to a specific model.
-
-![image](https://github.com/user-attachments/assets/1574d504-fb51-4fef-86ea-32134c408e07)
-
