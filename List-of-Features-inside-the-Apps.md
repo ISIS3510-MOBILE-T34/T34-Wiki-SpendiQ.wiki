@@ -200,6 +200,15 @@ As a user of SpendIQ, I want to enable two-step authentication so that I can rec
 | **Changes in the context**                      | After repeated failed attempts, the user is locked out of the account for security reasons.                                                                                      |
 | **System reaction**                             | The system should lock the account after a set number of failed attempts and prompt the user to use alternative recovery methods (e.g., email verification or support contact) while ensuring the account remains secure. |
 
+### Scenario #5: Processing Multiple SMS Messages from Banks and Financial Services
+
+| **Aspect**| **Description**                                                          |
+|-------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Quality attributes involved**| Performance, accuracy, resilience, scalability                                                                                                                                  |
+| **App status and context**| The app is running in the background, and the user receives multiple SMS messages from different banks and financial services, all containing transaction details.                |
+| **Changes in the context**                      | The user receives several messages within a short period of time. The app needs to detect these messages, extract relevant transaction information (keywords, amounts, etc.), and update the transaction history of the appropriate accounts. |
+| **System reaction**                             | The app should process each message within 2 seconds, accurately identifies transaction-related keywords, and updates the appropriate account. The system maintains an error rate of less than 1% in detecting keywords, while ensuring the app's overall performance remains unaffected by the influx of messages. If an error occurs, it queues the message for reprocessing without interrupting the user experience.               |
+
 ### Feature inside the app
 
 ![Two-step Authentication Feature](https://github.com/user-attachments/assets/cf704db1-1c40-40dd-adfe-d524fade32ae)
