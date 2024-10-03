@@ -66,10 +66,23 @@ When the user receives a notification of a transaction from one of their banks v
 To provide users with a personalized experience and track their financial data, they will need to create an account within SpendIQ. Through Firebase Authentication, users will have a secure way to protect their financial data while accessing personalized features. The goal is to ensure that users can trust the app with their sensitive information, knowing it is securely managed.
 
 ### User Story
-//TODO
+As Jeison, an 18-year-old university student, I want to create a SpendiQ account and access it securely and quickly, So that I can control my academic and social expenses, save for my post-graduation plans, all while keeping my financial information protected.
 ### Functionality Scenarios
 
-//TODO
+### Functional Scenario
+Scenario: New Student User Registration and Login given that Jeison, an 18-year-old student in Colombia, has downloaded the SpendiQ app on his latest model iPhone When he opens the app for the first time, then he is presented with options to "Sign Up" or "Log In”, when he taps on "Sign Up”, then he is prompted to enter his university email and create a password. When he completes the registration form and submits it, then the app verifies his email and creates his account with customized budget categories for students and he is automatically logged in, shown a brief introduction to the saving and expense tracking features. When he closes the app and reopens it later, then he is prompted to log in with his email and password. When he enters his credentials correctly, then he successfully logs in and is taken to his personalized dashboard showing a summary of his academic and social expenses.
+
+### Quality Scenario
+Scenario name: Secure and Quick Authentication on University Campus Quality attributes involved: Security, Performance, Usability
+App status and context: The SpendiQ app is installed on Jeison's latest model iPhone. He is on the university campus.
+Changes in the context: Jeison attempts to log into his SpendiQ account while walking between classes.
+System reaction:
+
+1. The app uses biometric authentication (Face ID) as a quick and secure alternative, ideal for Jeison's busy student lifestyle.
+2. If the connection is lost during login, the app allows Jeison to access basic offline functions, such as viewing his latest expense summary and manually adding new expenses.
+3. The app maintains strict security protocols, ensuring Jeison's financial data is encrypted and protected, even on the campus public Wi-Fi network.
+4. Once authentication is complete, the app syncs any offline data in the background, prioritizing updates to Jeison's most relevant expense categories (e.g., recent book purchases or social activities).
+5. The app offers quick saving tips based on Jeison's recent spending patterns, helping him maintain balance between his academic and social expenses.
 
 ### Feature inside the app
 
