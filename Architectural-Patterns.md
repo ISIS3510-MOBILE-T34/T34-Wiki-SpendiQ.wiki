@@ -2,9 +2,6 @@ Taking into account that Architectural Patterns offer more specific solutions to
 
 1. **Model-View-ViewModel (MVVM)**
 2. **Dependency Injection**
-3. **Singleton**
-4. **Facade**
-6. **Observer**
 
 ## Explanation and Rationale
 
@@ -19,10 +16,6 @@ This pattern can be seen in the [Components Diagram](https://github.com/ISIS3510
 This pattern can be seen inside the components and class diagram, they are indicated as lines between two components or classes, which mean that one of them depends on the other to use their logic to fulfill a goal. For example, the dependency between the Singleton that controls the connection to the Firestore backend and the Firebase Services Facade:
 
 ![image](https://github.com/user-attachments/assets/26536186-4750-4ec0-b02d-2351f23232da)
-
-3. The designed **Singleton** pattern ensures that only one instance of the critical component `FirebaseConnection` exists throughout the application. This guarantees consistent access to shared resources, which can optimize the resources usage in the mobile application. This is very important taking into account the hardware limitations of mobile phones.
-
-The previous attached image shows the singleton component inside the components diagram.
 
 4. The **Facade** architectural pattern was included inside the project's architecture to provide a set of simplified interfaces to manage our complex layers like the presentation and business layers, which contain many components. 
 
