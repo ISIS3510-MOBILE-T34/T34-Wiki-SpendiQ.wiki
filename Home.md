@@ -39,5 +39,8 @@
 ### **MicroSprints**
 - ### [[MS6]]
 - ### [[MS7]]
+### **App Reports**
+- ### [[App Report 2 Kotlin Subteam]]
+- ### [[App Report 2 Swift Subteam]]
 ### **Final Deliverable**
 - ### [[Sprint 2]]
