@@ -49,6 +49,8 @@ Finally, the External Services Layer and the Mobile Device Layer were designed t
 
 The class diagram presented contains visual information about the way how the components of the application frontend and backend relate with each other. The language used to draw the diagrams was the UML, and each class box corresponds to a file that will be created with swift or Kotlin inside the iOS and Android separate projects.
 
+The main type of relation between the classes is the dependency, and that indicates that the class needs to use a method or state from the other. No inheritance, composition or aggregation relations were needed in this case due to the design decisions in the architecture.
+
 To know more about the team's rationale related to the Backend architecture, please go to the following route:
 
 - [Backend Rationale](https://github.com/ISIS3510-MOBILE-T34/AnalyticsEngine-Backend/blob/main/README.md)
