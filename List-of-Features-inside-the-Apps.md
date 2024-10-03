@@ -81,9 +81,20 @@ To provide users with a personalized experience and track their financial data, 
 This feature is tied to the authentication process. We will implement a two-step authentication system where users will receive a verification code via SMS or WhatsApp to access the app. This ensures the security of their financial data, and this will also be implemented using Firebase Authentication services. Te goal is to safeguard sensitive information by preventing unauthorized access, making SpendIQ a trustworthy platform for managing finances.
 
 ### User Story
-//TODO
-### Functionality Scenarios
-//TODO
-### Feature inside the app
-![Authentication-LogIn](https://github.com/user-attachments/assets/87af1d88-fa43-4fbb-bb65-466534aca8d0)
+As a user of SpendIQ, I want to enable two-step authentication so that I can receive a verification code via SMS or WhatsApp to ensure secure access to my financial data.
 
+### Functionality Scenarios
+**Goal**: Implement two-step authentication for increased security during the login process.
+
+**Process**:
+
+- **Scenario 1**: Given that a user is logging into SpendIQ and has enabled two-step authentication, when the user enters their email and password, the system should send a verification code via SMS or WhatsApp. Once the user enters the correct code, the system grants access to the app. If the code is incorrect, the system prompts the user to re-enter the code.
+
+- **Scenario 2**: Given that a user has not enabled two-step authentication, when the user logs into SpendIQ using only their email and password, the system will allow access without requiring a verification code.
+
+- **Scenario 3**: If the user chooses to enable or disable two-step authentication from the app settings, the system should prompt the user to verify their identity (e.g., by entering a password or verifying via biometrics) to confirm the change. Once verified, two-step authentication will either be enabled or disabled.
+
+- **Scenario 4**: If the user does not receive the verification code, the system will allow them to request a resend via SMS or WhatsApp.
+
+### Feature inside the app
+![image](https://github.com/user-attachments/assets/cf704db1-1c40-40dd-adfe-d524fade32ae)
