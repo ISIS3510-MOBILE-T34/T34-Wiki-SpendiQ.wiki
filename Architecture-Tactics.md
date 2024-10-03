@@ -73,7 +73,7 @@ This prioritization aligns with the core functionalities of **SpendiQ**, where e
   - **Description:** Incorporates retry logic to handle transient failures in data synchronization and network requests.
 
 - **Data Encryption:**
-  - **Components:** `Firebase DataProcessor`, `Firebase Connection Facade`, `External Services Facade`, `Local Database Connection Facade`, `AuthenticationService`
+  - **Components:** `Firebase DataProcessor`, `Firebase Connection Facade`, `External Services Facade`, `Local Database Connection Facade`, `AuthenticationService`. Also, the different nodes that communicate with the HTTPS/2 protocol in the [Deployment and Context Diagram](https://github.com/ISIS3510-MOBILE-T34/T34-Wiki-SpendiQ/blob/main/deliverables/Sprint%202/architectural-diagrams/Deployment-Diagram.png)
   - **Description:** Ensures all data transmissions and storage are encrypted to maintain data integrity, confidenciality and the overall security of the system.
 
 - **Responsive UI:**
