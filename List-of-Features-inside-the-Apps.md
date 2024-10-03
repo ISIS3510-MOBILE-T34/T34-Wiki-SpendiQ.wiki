@@ -49,12 +49,12 @@ Using another phone sensor, the GPS, the app will send users offers from nearby 
 
 ### **Functional Scenario 1: Receiving Personalized Offers Upon Entering a Shopping Area**
 
-- **As a** SpendiQ user,
+- **As a** SpendiQ user that wants to access affordable products to avoid wasting an unnecesary amount of money,
 - **I want to** receive tailored deals when I enter a shopping district,
 - **so that** I can immediately access relevant discounts without having to search for offers manually.
 
 **Steps:**
-1. The user opens the SpendiQ app while approaching a shopping mall.
+1. The user opens the SpendiQ app while approaching a shopping mall or shopping area.
 2. The app automatically detects the user's location using the device's GPS.
 3. Based on the user's location and shopping preferences, the app fetches personalized offers from nearby stores.
 4. The app displays these offers as push notifications and within the app interface.
@@ -68,13 +68,13 @@ Using another phone sensor, the GPS, the app will send users offers from nearby 
 
 ### **Functional Scenario 2: Viewing and Redeeming Offers at Specific Stores**
 
-- **As a** SpendiQ user,
+- **As a** SpendiQ user user that wants to access affordable products to avoid wasting an unnecesary amount of money,
 - **I want to** view and redeem personalized offers when I visit a specific store,
 - **so that** I can easily utilize discounts that match my shopping habits and preferences.
 
 **Steps:**
 1. The user walks into a participating store with the SpendiQ app open.
-2. The app recognizes the user's presence at the store through GPS and Bluetooth beacons.
+2. The app recognizes the user's presence at the store through GPS.
 3. A personalized offer related to the store is displayed as an in-app alert and a push notification.
 4. The user taps on the notification or the in-app alert to view the offer details.
 5. The user can choose to redeem the offer by presenting a QR code or using a digital coupon within the app at the store's checkout.
