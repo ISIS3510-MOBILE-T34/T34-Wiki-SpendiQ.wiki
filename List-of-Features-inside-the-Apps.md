@@ -99,11 +99,13 @@ When the user receives a notification of a transaction from one of their banks v
 As a user of SpendiQ that wants to improve their expenses behavior, I want the app to read my SMS messages and automatically detect keywords related to financial transactions,so that transactions are recorded automatically in my account without needing to do it manually.
 ### Functionality Scenarios
 
-Given that I have granted the app permission to access my SMS messages and have received an SMS from my bank notifying me of a movement, when the system detects the SMS and identifies a keyword related to a transaction and the transaction amount, the app should automatically classify the transaction, update the account within the app, and notify me that the transaction has been successfully recorded.
+* Given that I have granted the app permission to access my SMS messages and have received an SMS from my bank notifying me of a movement, when the system detects the SMS and identifies a keyword related to a transaction and the transaction amount, the app should automatically classify the transaction, update the account within the app, and notify me that the transaction has been successfully recorded.
+
+* Given that I have granted the app permission to access my SMS messages, received an SMS from my bank notifying me of a movement and the the app recorded the transaction, When I open the app I should be able to see a list of the recorded transactions and the app should give me the option to edit this transaction and update the information on my accounts. 
 
 ### Feature inside the app
-![Main page](https://github.com/user-attachments/assets/d3020f64-c264-476e-9ced-e047696f53c6)
-![Cuentas](https://github.com/user-attachments/assets/24734b8f-65f2-4d99-b7cf-c94355eaa5b0)
+![image](https://github.com/user-attachments/assets/e7581531-420c-4012-a910-6704cf8a982a)
+![image](https://github.com/user-attachments/assets/b651b408-6b60-4f59-a456-2b30ea931df2)
 
 ## 5. Enable user authentication: Firebase
 
