@@ -33,4 +33,9 @@ Inside the architecture diagrams, it can be seen in the following cases:
 - The `ExternalServicesFacade` abstracts the interactions between the multiple models, services and the external services like the WhatsApp API.
 - The `LocalDatabaselServicesFacade` allows the communication between the models, services and the methods that communicate data with the local device's database.
 
+5. The Observer pattern facilitates reactive updates between ViewModels and Views. When data changes in a ViewModel, subscribed Views automatically receive updates, ensuring the UI remains consistent with the underlying data without manual intervention.
+
+This pattern can be seen in the components diagram, where each model is connected to the viewmodels' layer to send notification of state or data changes but not directly connected to a specific model.
+
+![image](https://github.com/user-attachments/assets/1574d504-fb51-4fef-86ea-32134c408e07)
 
