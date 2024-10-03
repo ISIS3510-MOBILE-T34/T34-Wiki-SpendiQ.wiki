@@ -1,6 +1,5 @@
 
-![image](https://github.com/user-attachments/assets/bfc063d8-1246-4cd4-9462-b9c0442d04b6)
-
+<img src="https://github.com/user-attachments/assets/bfc063d8-1246-4cd4-9462-b9c0442d04b6" width="400" height="400" alt="Logo_and_slogan_final">
 
 ## 1. [[Changes Made Since the Sprint 1]]
 
