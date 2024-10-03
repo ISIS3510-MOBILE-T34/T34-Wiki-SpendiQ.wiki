@@ -119,7 +119,7 @@ To provide users with a personalized experience and track their financial data, 
 ### User Story
 As Jeison, an 18-year-old university student, I want to create a SpendiQ account and access it securely and quickly, So that I can control my academic and social expenses, save for my post-graduation plans, all while keeping my financial information protected.
 
-### Functional Scenario
+### Functional Scenarios
 Functional Scenario(1): New Student User Registration and Login given that Jeison, an 18-year-old student in Colombia, has downloaded the SpendiQ app on his latest model iPhone When he opens the app for the first time, then he is presented with options to "Sign Up" or "Log In”, when he taps on "Sign Up”, then he is prompted to enter his university email and create a password. When he completes the registration form and submits it, then the app verifies his email and creates his account with customized budget categories for students and he is automatically logged in, shown a brief introduction to the saving and expense tracking features. When he closes the app and reopens it later, then he is prompted to log in with his email and password. When he enters his credentials correctly, then he successfully logs in and is taken to his personalized dashboard showing a summary of his academic and social expenses.
 
 Functional Scenario(2): Student Password Recovery Process
