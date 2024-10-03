@@ -10,7 +10,7 @@ As a registered user of SpendIQ, I want to log in using my fingerprint on Androi
 
 **Goal**: Implement smooth biometric login for both Android and iOS.
 
-**Process**: Given that a user with an existing account in SpendIQ has enabled biometric authentication, When the user attempts to log in using their fingerprint on Android or Face ID on iOS, Then the system should immediately verify the biometric data and grant access if the authentication is successful.And if the biometric authentication fails, the system should provide the user with an option to enter their PIN or password after a few unsuccessful attempts, ensuring they can still access the app.
+**Process**: Given that a user with an existing account in SpendIQ has enabled biometric authentication when the user attempts to log in using their fingerprint on Android or Face ID on iOS, the system should immediately verify the biometric data and grant access if the authentication is successful. If the biometric authentication fails, the system should provide the user with an option to enter their PIN or password after a few unsuccessful attempts, ensuring they can still access the app.
 
 **Additional Functionalities**: Users should have the option to enable or disable biometric login within the app settings. Any changes to this setting should prompt the user to re-authenticate for security purposes.
 
