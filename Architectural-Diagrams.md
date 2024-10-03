@@ -45,6 +45,12 @@ Finally, the External Services Layer and the Mobile Device Layer were designed t
 
 ![Class Diagram](https://github.com/ISIS3510-MOBILE-T34/T34-Wiki-SpendiQ/blob/main/deliverables/Sprint%202/architectural-diagrams/Class-Diagram.png)
 
-Rationale: 
+### Rationale
+
+The class diagram presented contains visual information about the way how the components of the application frontend and backend relate with each other. The language used to draw the diagrams was the UML, and each class box corresponds to a file that will be created with swift or Kotlin inside the iOS and Android separate projects.
+
+To know more about the team's rationale related to the Backend architecture, please go to the following route:
+
+- [Backend Rationale](https://github.com/ISIS3510-MOBILE-T34/AnalyticsEngine-Backend/blob/main/README.md)
 
 ---
