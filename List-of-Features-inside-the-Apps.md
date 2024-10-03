@@ -104,8 +104,13 @@ As a user of SpendiQ that wants to improve their expenses behavior, I want the a
 * Given that I have granted the app permission to access my SMS messages, received an SMS from my bank notifying me of a movement and the the app recorded the transaction, When I open the app I should be able to see a list of the recorded transactions and the app should give me the option to edit this transaction and update the information on my accounts. 
 
 ### Feature inside the app
-![image](https://github.com/user-attachments/assets/e7581531-420c-4012-a910-6704cf8a982a)
-![image](https://github.com/user-attachments/assets/b651b408-6b60-4f59-a456-2b30ea931df2)
+<table>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/e7581531-420c-4012-a910-6704cf8a982a" width="200"></td>
+    <td><img src="https://github.com/user-attachments/assets/b651b408-6b60-4f59-a456-2b30ea931df2" width="200"></td>
+  </tr>
+</table>
+
 
 ## 5. Enable user authentication: Firebase
 
