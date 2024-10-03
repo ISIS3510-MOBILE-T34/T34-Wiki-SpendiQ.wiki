@@ -1,3 +1,7 @@
+
+![image](https://github.com/user-attachments/assets/bfc063d8-1246-4cd4-9462-b9c0442d04b6)
+
+
 ## 1. [[Changes Made Since the Sprint 1]]
 
 ## 2. [[List of Business Questions]]
