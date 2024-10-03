@@ -114,8 +114,4 @@ During Sprint 2, we achieved several critical milestones:
 
 ---
 
-## Conclusion
-
-The combination of effective tools, clear task management, and collaborative team effort allowed us to meet our Sprint 2 objectives. By leveraging **GitHub Issues** for technical work and **Microsoft Planner** for broader project management, we ensured that both the development and organizational aspects of the project were handled efficiently. Our commitment to Agile methodology kept us focused and adaptable, allowing us to deliver high-quality results within the sprint timeline.
-
 We look forward to applying the lessons learned in Sprint 2 as we continue to improve our workflow and collaboration in future sprints.
