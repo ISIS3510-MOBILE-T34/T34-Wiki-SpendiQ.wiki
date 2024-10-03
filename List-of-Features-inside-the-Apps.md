@@ -120,8 +120,27 @@ To provide users with a personalized experience and track their financial data, 
 As Jeison, an 18-year-old university student, I want to create a SpendiQ account and access it securely and quickly, So that I can control my academic and social expenses, save for my post-graduation plans, all while keeping my financial information protected.
 
 ### Functional Scenario
-Scenario: New Student User Registration and Login given that Jeison, an 18-year-old student in Colombia, has downloaded the SpendiQ app on his latest model iPhone When he opens the app for the first time, then he is presented with options to "Sign Up" or "Log In”, when he taps on "Sign Up”, then he is prompted to enter his university email and create a password. When he completes the registration form and submits it, then the app verifies his email and creates his account with customized budget categories for students and he is automatically logged in, shown a brief introduction to the saving and expense tracking features. When he closes the app and reopens it later, then he is prompted to log in with his email and password. When he enters his credentials correctly, then he successfully logs in and is taken to his personalized dashboard showing a summary of his academic and social expenses.
+Functional Scenario(1): New Student User Registration and Login given that Jeison, an 18-year-old student in Colombia, has downloaded the SpendiQ app on his latest model iPhone When he opens the app for the first time, then he is presented with options to "Sign Up" or "Log In”, when he taps on "Sign Up”, then he is prompted to enter his university email and create a password. When he completes the registration form and submits it, then the app verifies his email and creates his account with customized budget categories for students and he is automatically logged in, shown a brief introduction to the saving and expense tracking features. When he closes the app and reopens it later, then he is prompted to log in with his email and password. When he enters his credentials correctly, then he successfully logs in and is taken to his personalized dashboard showing a summary of his academic and social expenses.
 
+Functional Scenario(2): Student Password Recovery Process
+Given that Jeison, an 18-year-old student in Colombia, has been using the SpendiQ app for tracking his university expenses
+When he attempts to log in but realizes he has forgotten his password
+Then he taps on the "Forgot your ID or password?" link on the login screen
+When Jeison enters his registered email address and requests a password reset
+Then the app sends a verification code to his email
+When Jeison receives the verification code in his email
+And he enters the code in the app's password reset screen
+Then the app verifies the code and prompts him to create a new password
+When Jeison enters a new password that meets the app's security requirements
+And he confirms the new password
+Then the app updates his account with the new password
+When Jeison attempts to log in with his new password
+Then he successfully accesses his account
+And he is taken to his personalized dashboard
+When Jeison checks his expense tracking features
+Then he finds all his previously recorded financial data intact
+And he sees a notification reminding him to update his monthly budget
+This scenario covers the password recovery process, highlighting the steps a user would go through to regain access to their account, ensuring data continuity, and promoting continued engagement with the app's features.
 ### Quality Scenario
 Scenario name: Secure and Quick Authentication on University Campus Quality attributes involved: Security, Performance, Usability
 App status and context: The SpendiQ app is installed on Jeison's latest model iPhone. He is on the university campus.
