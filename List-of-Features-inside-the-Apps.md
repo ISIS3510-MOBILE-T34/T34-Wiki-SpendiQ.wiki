@@ -144,10 +144,10 @@ As a user of SpendIQ, I want to enable two-step authentication so that I can rec
 **Goal**: Implement two-step authentication for increased security during the login process.
 
 1. **Scenario 1**: 
-   - Given that I have enabled two-step authentication in SpendIQ, when I enter my email and password during login, the system should send a verification code to my selected method (SMS or WhatsApp). When I input the correct verification code, the system should grant me access to my account. If I input an incorrect code, the system should prompt me to re-enter the verification code.
+   - Given that I have enabled two-step authentication in SpendIQ, when I enter my email and password during login, the system should send a verification code to my selected method with my external service (email or WhatsApp). When I input the correct verification code, the system should grant me access to my account. If I input an incorrect code, the system should prompt me to re-enter the verification code.
 
 2. **Scenario 2**: 
-   - Given that I have not enabled two-step authentication in SpendIQ, when I log in using my email and password, the system should allow me immediate access to my account without requesting a verification code.
+   - Given that I have not enabled two-step authentication in SpendIQ, when I log in using my external service (email or WhatsApp) and password, the system should allow me immediate access to my account without requesting a verification code.
 
 #### Feature inside the app
 
