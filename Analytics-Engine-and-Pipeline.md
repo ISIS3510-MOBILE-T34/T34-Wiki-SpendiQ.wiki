@@ -20,8 +20,6 @@ Data is preprocessed within the app using **Kotlin**. Basic operations include:
 - Extracting the transaction amount.
 - Identifying the company associated with each transaction.
 
-![Data Pre-Processing](path_to_image)
-
 ### 2.3 Data Modeling
 We structure the data for modeling by organizing key features like:
 - Transaction amounts.
