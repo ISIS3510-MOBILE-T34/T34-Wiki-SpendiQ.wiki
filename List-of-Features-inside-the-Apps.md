@@ -25,7 +25,11 @@ The BQ2 feature will use Firebase to gather data and answer critical questions r
 ### User Story
 **As an** university student using SpendIQ, **when** I want to look for my personla info and transaction sumary, **I would like** the app to provide me some valuable information and insigths related to my incomes and expenses when I enter to a statistics page into the app, **so that** I can be mindful of my spending and adjust my behavior accordingly.
 ### Functionality Scenarios
-//TODO
+#### Funcional Scenario 1:
+A university student opens SpendIQ after a weekend of shopping to check their financial situation. Upon entering the statistics page, the app provides a detailed breakdown of the total income and expenses for the month, comparing it to the previous month, along with key insights such as "You've spent 10% more on dining this month." This prompts the student to adjust their budget for the remainder of the month. 
+#### Funcional Scenario 2:
+An intern on a strict budget logs into SpendIQ after paying rent to ensure they are on track with their savings goal. When they access the app, in the statistics page, the app presents a graphical analysis of their spending trends, such as an increase in transportation costs, or a reduction on food spendings. This gives the student confidence in their financial decisions, motivating them to continue optimizing their budget to meet their savings target.
+### Feature inside the app
 ### Feature inside the app
 ![Main page](https://github.com/user-attachments/assets/c2b439f1-96ed-4c28-b42e-613ded6362f7)
 ![Limits   Goals](https://github.com/user-attachments/assets/e22cc514-f760-49be-a72b-c157bb865c30)
