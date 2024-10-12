@@ -41,7 +41,7 @@
 - ### [[MS7]]
 ### **App Reports**
 - ### [[App Report 2 (Kotlin Team)]]
-- ### [[App Reports 1 and 2 (Swift Team)]]
+- ### [[App Report 2 (Swift Team)]]
 ### **Final Deliverable**
 - ### [[Sprint 2]]
 
