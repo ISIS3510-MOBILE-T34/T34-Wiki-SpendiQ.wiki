@@ -31,7 +31,7 @@
 - ### [[MS4]]
 ### **App Reports**
 - ### [[App Report 1 (AnkiDroid) ‐ Kotlin Subteam]]
-- ### [[App Report 1 (CodeEdit) ‐ Swift Subteam]]
+- ### [[App Report 1 (CodeEdit) ‐ Swift Subteam - Old version]]
 ### **Final Deliverable**
 - ### [[Sprint 1]]
 
@@ -41,7 +41,7 @@
 - ### [[MS7]]
 ### **App Reports**
 - ### [[App Report 2 (Kotlin Team)]]
-- ### [[App Report 2 (Swift Team)]]
+- ### [[App Reports 1 and 2 (Swift Team)]]
 ### **Final Deliverable**
 - ### [[Sprint 2]]
 
