@@ -11,6 +11,6 @@
 
 ## 5. [[Section 5]]
 
-## 6. [[Section 6]
+## 6. [[Section 6]]
 
 ## 7. [[Ethical Considerations during the Sprint 3]]
