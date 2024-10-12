@@ -44,3 +44,12 @@
 - ### [[App Report 2 (Swift Team)]]
 ### **Final Deliverable**
 - ### [[Sprint 2]]
+
+## Sprint 3: Strategies inside App Functionalities
+
+### **App Reports**
+- ### [[App Report 3 (AnkiDroid) ‐ Kotlin Subteam]]
+- ### [[App Report 3 (CodeEdit) ‐ Swift Subteam]]
+
+### **Final Deliverable**
+- ### [[Sprint 3]]
