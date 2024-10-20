@@ -1,8 +1,8 @@
-### **1. Functionalities Being Developed in Sprint 2**
+# **1. Functionalities Being Developed in Sprint 2**
 
 ---
 
-#### **1.1. Use of Cell Phone Sensors**
+## **1.1. Use of Cell Phone Sensors**
 
 - **GPS Sensors:**
   - Utilize GPS sensors to track the user's current position.
@@ -14,7 +14,7 @@
 
 ---
 
-#### **1.2. Responding to Business Question (BQ) Type 2**
+## **1.2. Responding to Business Question (BQ) Type 2**
 
 - **Expense Information Visualization:**
   - Provide users with detailed information about their expenses over different time frames, including days, weeks, and months.
@@ -22,7 +22,7 @@
 
 ---
 
-#### **1.3. Context-Aware Shopping (CAS)**
+## **1.3. Context-Aware Shopping (CAS)**
 
 - **Purchase Data Collection:**
   - Automatically collect user purchase information through notifications or allow manual entry.
@@ -40,7 +40,7 @@
 
 ---
 
-#### **1.4. Smart Feature**
+## **1.4. Smart Feature**
 
 - **Machine Learning-Based Recommendations:**
   - Generate store and restaurant recommendations based on the user's current location.
@@ -56,7 +56,7 @@
 
 ---
 
-#### **1.5. User Authentication**
+## **1.5. User Authentication**
 
 - **Sign-In and Registration:**
   - Implement secure sign-in and registration processes for all users.
@@ -64,14 +64,10 @@
 
 ---
 
-#### **1.6. Use of External Services**
+## **1.6. Use of External Services**
 
 - **Two-Factor Authentication (2FA):**
   - Enhance security by implementing two-factor authentication.
   - Provide 2FA options through external services such as WhatsApp or Email, sending confirmation codes to verify user identities during sign-in and registration.
 
 ---
-
----
-
-This structured approach ensures that each functionality is clearly defined and aligns with the overall objectives of enhancing user experience, maintaining robust security, and providing valuable financial insights through SpendiQ.
