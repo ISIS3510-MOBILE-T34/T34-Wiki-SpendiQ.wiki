@@ -1,6 +1,6 @@
-## 2. Analysis of the Possibility to Implement an Eventual Connectivity Scenario in Each Functionality and Definition of Ideas to Handle Local Storage
+# 2. Analysis of the Possibility to Implement an Eventual Connectivity Scenario in Each Functionality and Definition of Ideas to Handle Local Storage
 
-### F1 (Using Phone Sensors): Possible
+## F1 (Using Phone Sensors): Possible
 
 Biometric sensors operate offline.
 
@@ -16,13 +16,15 @@ If it is not possible to send the update to Firebase due to no internet, that at
 
 ---
 
-### F2 (Responding to BQ Type 2): Possible
+## F2 (Responding to BQ Type 2): Possible
 
 To generate graphs that provide information about expenses and their behavior per user, internet access is not necessary if this information is periodically stored in the phone's secondary storage.
 
 For this, expense data (detailed, daily expenses, and income for the last 7 days) will be stored in the phone's secondary storage. When there is a connection, this information will be synchronized with the cloud data in Firebase. Synchronizations will be attempted as soon as the user regains internet connection.
 
-### F3 (Context-Sensitive (CAS)): Possible
+---
+
+## F3 (Context-Sensitive (CAS)): Possible
 
 Instead of disabling the service when there is no internet, the information from the last location scan and the list of recommendations provided by the app can be stored in cache storage. The app will display that there is no connection and that the list of recommendations will update once a connection is available. However, the last loaded list will appear, and users will be able to view the details, including the map with the stored latitude and longitude positions.
 
@@ -30,7 +32,9 @@ If there is no data in the cache and no connection, the user will be informed th
 
 Connection verification and position updates will be attempted every 10 minutes. If unsuccessful, the locally stored data will continue to be displayed along with a warning about the need for a connection to update.
 
-### F4 (Smart Feature): Possible
+---
+
+## F4 (Smart Feature): Possible
 
 Similarly to F3 of the CAS, the justifications for the recommendations periodically provided to a user require internet access to be updated and retrieved from the Analytics Engine.
 
@@ -38,7 +42,9 @@ However, when there is no internet connection, the last recommendations for stor
 
 If there is no internet and there are stored recommendations, they will be displayed to the user along with a notice that they are not updated due to the lack of internet.
 
-### F5 (User Authentication): Possible
+---
+
+## F5 (User Authentication): Possible
 
 The app will not have an 'anonymous user' mode; therefore, whenever accessing functionalities within the app, the user must first authenticate with their username and password (or a biometric sensor such as a fingerprint or face recognition). When a user has not authenticated and there is no internet, a notification will indicate that a connection is required to authenticate.
 
@@ -60,7 +66,10 @@ If there is no internet, the last session synchronization will not occur. This w
 
 The information about the last login is important for the development team to evaluate app usage and motivate usage through marketing.
 
-### F6 (Using External Services): Not Possible
+
+---
+
+## F6 (Using External Services): Not Possible
 
 To perform two-factor authentication, internet access is required on any device that has the registered email or WhatsApp contact number.
 
@@ -70,7 +79,9 @@ Therefore, it is not possible to implement an eventual connectivity scenario for
 
 **Proposed New Functionality That Allows It Instead:**
 
-### New Functionality: F7 (Related to a BQ Type 2)
+---
+
+## New Functionality: F7 (Related to a BQ Type 2)
 
 As an extra feature that may be appreciated by users, the main view of the app (Home) will display the total amount of money spent versus the total amount received in the last month across all registered accounts.
 
