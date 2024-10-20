@@ -1,4 +1,4 @@
-_Author: Alonso Hernandez (fai-aher)_
+_**Author:** Alonso Hernandez (fai-aher)_
 
 ## Eventual Connectivity Scenario
 
