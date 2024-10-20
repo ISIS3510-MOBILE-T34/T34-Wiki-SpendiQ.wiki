@@ -7,7 +7,7 @@
 
 ## 3. [[Eventual Connectivity Scenarios]]
 
-## 4. [[6 New Business Questions]
+## 4. [[Six New Business Questions]
 
 ## 5. [[Section 5]]
 
