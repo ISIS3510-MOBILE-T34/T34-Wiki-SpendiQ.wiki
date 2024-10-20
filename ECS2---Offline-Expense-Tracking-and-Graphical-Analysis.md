@@ -17,6 +17,8 @@
 
 *Justification:*
 
-Providing offline access to expense tracking and graphical analysis is vital for user engagement and satisfaction. Users often need to review their financial data on the go, regardless of internet connectivity. By storing detailed expense and income data for the last 7 days locally, SpendiQ empowers users to access their financial information and insights at any time. This strategy enhances the user experience by offering continuous availability of key features, such as viewing spending behavior through graphs, which supports informed financial decision-making. It adheres to business rules focused on delivering timely and accessible financial information. Ensuring these features work correctly offline strengthens the app's reliability and user dependency. Additionally, synchronizing this data with the cloud when connectivity is restored maintains data accuracy and consistency, which is crucial for both users and the app's analytical capabilities.
+Providing offline access to expense tracking and graphical analysis is vital for user engagement and satisfaction. Users often need to review their financial data on the go, regardless of internet connectivity. By storing detailed expense and income data for the last 7 days locally, SpendiQ empowers users to access their financial information and insights at any time. 
+
+This strategy enhances the user experience by offering continuous availability of key features, such as viewing spending behavior through graphs, which supports informed financial decision-making. It adheres to business rules focused on delivering timely and accessible financial information. Ensuring these features work correctly offline strengthens the app's reliability and user dependency. Additionally, synchronizing this data with the cloud when connectivity is restored maintains data accuracy and consistency, which is crucial for both users and the app's analytical capabilities.
 
 ---
