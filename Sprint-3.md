@@ -5,7 +5,7 @@
 
 ## 2. [[Section 2]]
 
-## 3. [[Section 3]]
+## 3. [[Eventual Connectivity Scenarios]]
 
 ## 4. [[Section 4]]
 
