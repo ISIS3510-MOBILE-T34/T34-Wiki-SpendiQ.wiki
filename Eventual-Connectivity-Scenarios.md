@@ -1,4 +1,6 @@
-**Eventual Connectivity Scenario**
+_Author: Alonso Hernandez (fai-aher)_
+
+## Eventual Connectivity Scenario
 
 It refers to a situation in distributed systems where network connections between nodes are unreliable or temporarily unavailable, but eventually, all nodes can connect to each other over time. This means that the system assumes that, although connections may drop or become slow, they will eventually be restored, allowing the system to reach a consistent state across all nodes. It is common in systems designed to tolerate network partitions and work with asynchronous communication.
 
