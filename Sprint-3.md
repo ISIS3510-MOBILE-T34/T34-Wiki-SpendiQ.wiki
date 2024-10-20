@@ -3,7 +3,7 @@
 
 ## 1. [[Sprint Task Assignment and Team Workflow]]
 
-## 2. [[List of Features you are working on in Sprint 3 and ideas for implementing strategies]]
+## 2. [[List of Features Worked in the Sprint 3 and Ideas for Implementing Strategies]]
 
 ## 3. [[Eventual Connectivity Scenarios]]
 
