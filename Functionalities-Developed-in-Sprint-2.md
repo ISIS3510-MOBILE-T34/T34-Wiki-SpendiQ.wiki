@@ -10,7 +10,6 @@
   - Implement biometric authentication methods such as fingerprint or facial recognition.
   - Enable quick and secure user authentication without the need for manual password entry.
 
----
 
 ## **1.2. Responding to Business Question (BQ) Type 2**
 
