@@ -14,6 +14,8 @@ If it is not possible to send the update to Firebase due to no internet, that at
 
 **Clarification:** Recommendations and their justifications, as well as expense reports, must be handled in Firebase; hence, it serves as an analytics engine.
 
+---
+
 ### F2 (Responding to BQ Type 2): Possible
 
 To generate graphs that provide information about expenses and their behavior per user, internet access is not necessary if this information is periodically stored in the phone's secondary storage.
