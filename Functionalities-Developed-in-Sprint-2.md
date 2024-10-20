@@ -1,7 +1,5 @@
 # **1. Functionalities Being Developed in Sprint 2**
 
----
-
 ## **1.1. Use of Cell Phone Sensors**
 
 - **GPS Sensors:**
