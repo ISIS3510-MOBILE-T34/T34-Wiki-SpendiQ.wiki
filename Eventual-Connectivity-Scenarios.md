@@ -12,3 +12,8 @@ It refers to a situation in distributed systems where network connections betwee
 ### 4. [[ECS4 - Offline Access to Machine Learning-Based Recommendations with Justifications]]
 ### 5. [[ECS5 - User Authentication with Offline Capabilities and Session Management]]
 ### 6. [[ECS6 - Offline Dashboard for Monthly Expense and Income Summary]]
+
+## Videos that Show These Escenarios Working in the Apps
+
+### 1. [[SpendiQ iOS]]
+### 2- [[SpendiQ Android]]
