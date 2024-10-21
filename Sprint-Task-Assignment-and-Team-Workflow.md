@@ -1,4 +1,4 @@
-# Documents Prepared to Organize the Sprint 3
+## Documents Prepared for the Team's Sprint 3 Work Organization
 
 ## 1. [Repartición de Tareas para el Sprint 3 - T34.pdf](https://github.com/user-attachments/files/17350826/Reparticion.de.Tareas.para.el.Sprint.3.-.T34.pdf)
 
