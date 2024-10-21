@@ -9,8 +9,12 @@
 
 ## 4. [[Six New Business Questions]]
 
-## 5. [[Multi-threading / Concurrency Strategy in Each Mobile Application]]
+## 5. [[Multi-threading / Concurrency Strategy for Both Mobile Applications]]
 
-## 6. [[Section 6]]
+## 6. [[Strategy for Handling Local Storage in Both Mobile Applications]]
 
-## 7. [[Ethical Considerations during the Sprint 3]]
+## 7. [[Cache Strategy for Both Mobile Applications]]
+
+## 8. [[Links to Download the Mobile Applications]]
+
+## 9. [[Ethical Considerations during the Sprint 3]]
