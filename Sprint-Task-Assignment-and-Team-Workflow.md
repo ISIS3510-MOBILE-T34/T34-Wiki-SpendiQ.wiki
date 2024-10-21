@@ -7,3 +7,6 @@
 ---
 
 ## Meetings Done by the Team to Check Progress
+
+1.
+2.
