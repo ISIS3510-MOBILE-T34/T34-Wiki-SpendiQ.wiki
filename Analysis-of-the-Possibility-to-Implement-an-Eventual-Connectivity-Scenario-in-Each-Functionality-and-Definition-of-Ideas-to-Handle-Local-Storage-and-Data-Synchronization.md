@@ -1,5 +1,3 @@
-# 2. Analysis of the Possibility to Implement an Eventual Connectivity Scenario in Each Functionality and Definition of Ideas to Handle Local Storage
-
 ## F1 (Using Phone Sensors): Possible
 
 Biometric sensors operate offline.
