@@ -6,11 +6,11 @@ This list shows the 14 new BQ created during this Sprint in order for the team t
 ## [[BQ4: Type 2]] by
 ## [[BQ5: Type 2]] by
 ## [[BQ6: Type 2]] by 
-## [[BQ7: Type 3]] by
-## [[BQ8: Type 3]] by
+## [[BQ7: Type 3]] by Daniel Clavijo
+## [[BQ8: Type 3]] by Daniel Clavijo
 ## [[BQ9: Type 3]] by
 ## [[BQ10: Type 3]] by
 ## [[BQ11: Type 4]] by Alonso Hernández
 ## [[BQ12: Type 4]] by Alonso Hernández
 ## [[BQ13: Type 5]] by
-## [[BQ14: Type 5]] by
+## [[BQ14: Type 5]] by Daniel Clavijo
