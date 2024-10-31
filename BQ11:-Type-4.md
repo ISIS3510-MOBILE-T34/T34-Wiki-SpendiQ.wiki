@@ -2,7 +2,7 @@
 
 ### **Classification:** Type 4
 
-###** Jusification for being Type 4**
+### ** Jusification for being Type 4**
 
 It qualifies as a **Business Question (BQ) Type 4** because it delivers insights that are highly valuable to stakeholders outside the immediate development team. Specifically, this information is crucial for departments inside the same company such as marketing, sales, and inside external companies as well, who can leverage the data to make informed strategic decisions. Unlike internal metrics that primarily serve the development or operational teams, this BQ provides actionable intelligence that can influence broader business strategies, enhance customer engagement, and drive revenue growth. By identifying peak purchasing times, the company can align its resources and initiatives to better meet customer demands and optimize overall store performance.
 
