@@ -1,0 +1,4 @@
+# Which days or times of the month show a higher number of transactions related to food, and how could the app leverage this information to help users plan their budget?
+## Justification
+This question aims to identify spending patterns over time, particularly in the category of food. By analyzing the days or times of the month when users are more likely to spend on food, the app can provide actionable insights, helping users anticipate and plan their spending better. Recognizing these patterns enables the app to suggest adjustments in the food budget for certain periods and set alerts to prevent unplanned or impulsive expenditures. Thus, it directly supports budget planning and assists in controlling impulsive spending.
+## Why 
