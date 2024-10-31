@@ -1,5 +1,5 @@
 ## Question: What percentage of users interact with OfferDetailView within 30 minutes after receiving a nearby offer notification (CAS)?
-###Classification: Type 3
+### Classification: Type 3
 ### Justification for being Type 3
 This qualifies as a Business Question (BQ) Type 3 as it directly analyzes the effectiveness and user engagement of a specific feature - our Context-Aware System (CAS) for nearby offers. This question helps evaluate if the implementation of location-based notifications is achieving its intended purpose of driving user engagement with offers.
 The insights gained from this BQ are crucial for feature optimization and decision-making regarding:
