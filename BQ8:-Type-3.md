@@ -3,7 +3,7 @@
 ### Justification for being Type 3
 This qualifies as a Business Question (BQ) Type 3 as it focuses on analyzing the effectiveness and user engagement of a specific feature - the notification system. This analysis is crucial for several reasons:
 
-1.Feature Effectiveness Assessment:
+1. Feature Effectiveness Assessment:
 
 - Measures the immediate impact of notifications on user behavior
 - Evaluates the timing and relevance of offer notifications
