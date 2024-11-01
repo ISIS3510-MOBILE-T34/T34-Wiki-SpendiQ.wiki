@@ -1,13 +1,28 @@
-## Question: What percentage of purchases marked as 'unusual' by the ML model result in modified spending behavior in the following week?
+## Question: What percentage of users interact with offer notifications (open/click) within 15 minutes of receiving them?
 ### Classification: Type 3
 ### Justification for being Type 3
-This qualifies as a Business Question (BQ) Type 3 because it specifically analyzes the effectiveness and impact of our smart feature - the ML model that identifies unusual spending patterns. The question directly evaluates whether this feature implementation is achieving its core purpose of influencing user financial behavior.
+This qualifies as a Business Question (BQ) Type 3 as it focuses on analyzing the effectiveness and user engagement of a specific feature - the notification system. This analysis is crucial for several reasons:
 
-The analysis provides critical insights for feature development:
+1.Feature Effectiveness Assessment:
 
-1. Validation of the ML model's effectiveness in identifying meaningful spending patterns
-2. Assessment of the feature's impact on user financial awareness
-3. Understanding user responsiveness to AI-driven financial insights
-4. Data-driven decisions about potential feature improvements or modifications
+- Measures the immediate impact of notifications on user behavior
+- Evaluates the timing and relevance of offer notifications
+- Provides insights into user engagement patterns with promotional features
 
-This BQ helps determine if the smart feature is delivering its intended value of helping users maintain better financial habits, which is crucial for feature refinement and future development decisions.
+
+2. User Engagement Analysis:
+
+- Identifies the optimal timeframe for user responses to notifications
+- Helps understand user receptiveness to different types of offers
+- Reveals patterns in notification interaction behavior
+
+
+3. Feature Optimization Opportunities:
+
+- Guides improvements in notification timing and frequency
+- Helps refine the notification content and presentation
+- Supports decisions about personalization strategies
+
+
+
+The results directly inform feature improvements and optimization strategies, making it a quintessential Type 3 question that focuses on feature performance and user interaction patterns.
