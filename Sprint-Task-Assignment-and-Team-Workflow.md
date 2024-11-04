@@ -23,7 +23,9 @@ Also, the Different Milestones created for the sprint were reviewed and the comp
 
 ***
 
-2. The team also had a meeting to prepare the Ethical Considerations Video for this Sprint and agree on what was everybody going to say. After practising a prepared script, the team recorded a zoom meeting and uploaded the video to the corresponding section of this Wiki for the Sprint 3 final deliverable.
+2. Ethical Considerations Video
+
+The team also had a meeting to prepare the Ethical Considerations Video for this Sprint and agree on what was everybody going to say. After practising a prepared script, the team recorded a zoom meeting and uploaded the video to the corresponding section of this Wiki for the Sprint 3 final deliverable.
 
 ![SS1](https://github.com/user-attachments/assets/2ba93e00-f81f-49c6-b4bb-f25c0b6b909d)
 
