@@ -1,0 +1,7 @@
+# Was this transaction performed from an unusual location compared to the user's typical transaction patterns?
+
+### Justification:
+By implementing this feature, the application strengthens its security measures and enhances user trust. When a transaction occurs from a location that deviates significantly from the user's normal patterns, the system can alert them, potentially preventing unauthorized access to their funds. This real-time protection mechanism serves as an additional layer of security beyond traditional authentication methods, making the application more reliable and secure for daily financial operations.
+
+### Why It Is Type 2:
+This question clearly falls into the Type 2 category as it focuses on directly improving the user's experience through, practical feedback. The system analyzes both historical user data (past transaction locations) and current contextual information (present transaction location) to provide real-time security insights. This immediate feedback loop allows users to take swift action if necessary, making their interaction with the application safer and more secure. The information is presented directly to the user through alerts or notifications, which is a defining characteristic of Type 2 questions that aim to enhance the user's daily interaction with the application.
