@@ -1,6 +1,6 @@
 ## 1. [[BQ15 - Made by Juan David Salguero]]
 ## 2. [[BQ16 - Made by Alonso Hernandez]]
 ## 2. [[BQ17 - Made by Nicolas Diaz]]
-## 2. [[BQ18 - Made by Jose David Florez Ruiz]] 
+## 2. [[BQ18 - Made by Jose David Florez Ruiz]] | Type 3
 ## 2. [[BQ19 - Made by ]]
 ## 2. [[BQ20 - Made by ]]
