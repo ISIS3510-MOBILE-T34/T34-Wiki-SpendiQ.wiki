@@ -1,0 +1,1 @@
+Link to the video --> [Ethical component](https://youtu.be/glzr6xd34pc)
