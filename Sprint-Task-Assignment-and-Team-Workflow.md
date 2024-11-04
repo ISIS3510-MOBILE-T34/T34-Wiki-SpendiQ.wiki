@@ -8,7 +8,7 @@
 
 ## Meetings Done by the Team to Check Progress
 
-1. Final Meeting to Review the Pending Tasks for the Sprint 3 Delivery
+### 1. Final Meeting to Review the Pending Tasks for the Sprint 3 Delivery
 
 We organized a final meeting 24 hours before delivering the Sprint 3 in order to check that we completed all requirements.
 
@@ -23,7 +23,7 @@ Also, the Different Milestones created for the sprint were reviewed and the comp
 
 ***
 
-2. Ethical Considerations Video
+### 2. Ethical Considerations Video
 
 The team also had a meeting to prepare the Ethical Considerations Video for this Sprint and agree on what was everybody going to say. After practising a prepared script, the team recorded a zoom meeting and uploaded the video to the corresponding section of this Wiki for the Sprint 3 final deliverable.
 
