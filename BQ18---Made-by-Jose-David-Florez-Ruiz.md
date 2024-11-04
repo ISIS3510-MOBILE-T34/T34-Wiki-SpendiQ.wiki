@@ -1,0 +1,7 @@
+# What is the ratio of automatically categorized transactions that remain unchanged compared to those that users modify?
+
+### Justification:
+Understanding this ratio is crucial as it directly measures our categorization algorithm's real-world performance. When users modify automatic categorizations, it reveals gaps between system logic and user preferences. This data helps guide feature refinement, resource allocation, and evaluates whether our machine learning investments are delivering value. High modification rates in specific transaction types help identify areas needing immediate improvement, while low rates validate our current approach. The insights enable us to optimize the balance between automation and user control, ultimately improving the overall user experience.
+
+### Why It Is Type 3:
+This analysis clearly fits Type 3 criteria as it focuses on evaluating and improving an existing feature through concrete usage metrics. The data directly informs product development decisions, from algorithm refinement to interface design. By measuring user interactions with the categorization system, we can make data-driven decisions about feature enhancements, ensure our development efforts align with user needs, and maintain competitive advantage through effective automation. The insights guide whether to invest in improving the algorithm, enhance the manual correction interface, or develop new learning mechanisms for better categorization accuracy.
