@@ -20,10 +20,10 @@ This strategy is optimal for our current needs because it enables real-time proc
 ## Implementation Details
 ### 1. Distance Calculation Operations
 <img width="798" alt="Operacion" src="https://github.com/user-attachments/assets/9562cf10-de88-49fc-bed2-611402563d8b">
-This operation runs on a background thread and handles the CPU-intensive task of calculating distances between the user's location and all available offers.
+This operation runs on a background thread and handles the CPU-intensive task of calculating distances between the user's location and all available offers. ***
 ### 2. Asynchronous Data Operations
 <img width="671" alt="Async" src="https://github.com/user-attachments/assets/8848d060-b73e-4590-9577-361c55d83fdb">
-Network and database operations are handled using Swift's modern async/await pattern, providing clean error handling and simplified asynchronous code.
+Network and database operations are handled using Swift's modern async/await pattern, providing clean error handling and simplified asynchronous code. ***
 ### 3. Thread-Safe UI Updates
 <img width="1169" alt="Async1" src="https://github.com/user-attachments/assets/6697d05f-da94-4488-a013-fa4d0850fed8">
 <img width="462" alt="Async2" src="https://github.com/user-attachments/assets/0c94510e-6170-4a62-b37f-f4affa555669">
