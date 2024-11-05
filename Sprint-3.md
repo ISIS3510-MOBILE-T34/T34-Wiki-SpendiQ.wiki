@@ -4,8 +4,9 @@
 
 ***
 
-
 The following Organization follows the request specified in the Sprint 3 Deliverable Document: _"List all the functionalitiesand design detailsthat you implemented for this sprint in the Wiki"_
+
+# **Sprint 3 Deliverables index**
 
 ## 1. [[Change in 14 BQ from Sprint 2]]
 
