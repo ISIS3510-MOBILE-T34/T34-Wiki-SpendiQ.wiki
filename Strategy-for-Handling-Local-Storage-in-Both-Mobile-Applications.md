@@ -10,7 +10,7 @@ This strategy is the best solution for our current implementation because it all
 
 Related to the behavior of our **Smart Feature** when the user has **No Internet Connection**:
 
-### Local Storage Strategy for Offline Expense Analysis
+### Offline Expenses Analysis
 
 To provide users with immediate expense analysis even when offline, the SpendiQ iOS app employs a local storage strategy that securely holds the last five expenses recorded by the user. This approach enables the app to perform a basic comparison between the new expense and recent spending patterns without requiring internet connectivity. By leveraging iOS-native technologies, we ensure that data storage is efficient, secure, and seamlessly integrated into the user experience.
 
