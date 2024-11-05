@@ -20,7 +20,7 @@
 | Jose David Florez    |    jd.florezr1@uniandes.edu.co   |  202121507   | Kotlin|
 | Nicolás Diaz Montaña     |  n.diaz9@uniandes.edu.co  |  202021006  |Kotlin|
 
-<img src="https://github.com/user-attachments/assets/86961b49-3388-4c4f-b9d8-72583a451e78" height="315" alt="Team 34">
+<img src="https://github.com/user-attachments/assets/86961b49-3388-4c4f-b9d8-72583a451e78" height="345" alt="Team 34">
 
 </table>
 
