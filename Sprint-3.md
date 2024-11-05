@@ -1,6 +1,8 @@
 
 <img src="https://github.com/user-attachments/assets/bfc063d8-1246-4cd4-9462-b9c0442d04b6" width="400" height="400" alt="Logo_and_slogan_final">
 
+The following Organization follows the request specified in the Sprint 3 Deliverable Document: _"List all the functionalitiesand design detailsthat you implemented for this sprint in the Wiki"_
+
 ## 1. [[Change in 14 BQ from Sprint 2]]
 
 ## 2. [[Sprint Task Assignment and Team Workflow]]
