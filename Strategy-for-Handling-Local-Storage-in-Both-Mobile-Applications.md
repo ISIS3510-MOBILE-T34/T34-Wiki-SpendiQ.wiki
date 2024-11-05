@@ -19,12 +19,16 @@ We utilize **Core Data**, Apple's robust object graph and persistence framework,
 
 **Data Storage Workflow:**
 
-When a user records a new expense, the app saves the data locally using Core Data. The local storage is limited to the most recent five expenses to optimize storage space and maintain efficiency. If the addition of a new expense exceeds this limit, the app automatically removes the oldest expense from local storage. This cyclical storage ensures that the app has access to relevant recent data for offline analysis without overburdening the device's resources.
+_(In the Scenario of No Internet Connectivity)_ When a user records a new expense, the app saves the data locally using Core Data. 
+
+The local storage is limited to the most recent five expenses to optimize storage space and maintain efficiency. If the addition of a new expense exceeds this limit, the app automatically removes the oldest expense from local storage. This cyclical storage ensures that the app has access to relevant recent data for offline analysis without overburdening the device's resources.
 
 **Synchronization Strategy:**
 
-The app continuously monitors network connectivity using iOS's Network framework. Upon detecting the restoration of internet access, it initiates synchronization with the remote server. This process involves uploading any expenses recorded while offline and fetching any updates from the server. Synchronization ensures that the machine learning model can perform comprehensive analysis on all expenses, and the app updates any insights or notifications accordingly.
+The app continuously monitors network connectivity using iOS's Network framework. 
+
+Upon detecting the restoration of internet access, it initiates synchronization with the remote server. This process involves uploading any expenses recorded while offline and fetching any updates from the server. Synchronization ensures that the machine learning model can perform comprehensive analysis on all expenses, and the app updates any insights or notifications accordingly.
 
 **Data Security and Privacy:**
 
-To safeguard sensitive financial information, we implement iOS Data Protection APIs, enabling encryption for data stored on the device. Core Data stores are configured to encrypt data when the device is locked, ensuring that expense information remains secure at all times. We strictly adhere to privacy regulations and guidelines, informing users about local data storage practices in our privacy policy and obtaining necessary consents, thereby maintaining user trust and compliance with legal standards.
+To safeguard sensitive financial information, we implement iOS Data Protection APIs, enabling encryption for data stored on the device. Core Data stores are configured to encrypt data when the device is locked, ensuring that expense information remains secure at all times.
