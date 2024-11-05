@@ -1,0 +1,3 @@
+## What percentage of users, after receiving a notification that they are approaching their established limits, comply with the proposed goal?
+
+**Justification:** Spending limits can be modified and adjusted by SpendiQ users when using the application, either by individual spending or by spending in general. When approaching 90% of the established limit, the application will send a notification, reminding the user that he/she is close to his/her limits. If the user stays below the limits after the notification has been sent, we could study these results to determine the validity and effectiveness of this feature and we would also be delivering value to our users, supporting and helping them to meet their financial goals.
