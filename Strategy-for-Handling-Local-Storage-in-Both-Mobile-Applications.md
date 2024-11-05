@@ -1,15 +1,16 @@
-# Android Local Storage
+# Android App's Local Storage Strategy
+
 ### EncryptedSharedPreferences
 
 We are implementing EncryptedSharedPreferences to safely store the credentials (email and password), the user has to log in to the app, inside the device. This approach allows encrypting the credentials, which gives at the same time a layer to protect sensible data against any unauthorized access. By using EncryptedSharedPreferences, we leverage AES-256 encryption, one of the most robust methods of encryption available, ensuring that even if someone gains physical access to the device, the credentials remain protected.
 
 This strategy is the best solution for our current implementation because it allows us to offer a seamless and frictionless user experience. Users can authenticate quickly using biometrics without the need to enter their credentials every time they access the app. Additionally, by keeping the credentials on the device, we reduce the reliance on external server calls, which can improve the app's performance and availability.
 
-# iOS Local Storage
+# iOS App's Local Storage Strategy
 
 Related to the behavior of our **Smart Feature** when the user has **No Internet Connection**:
 
-### Local Storage Strategy for Offline Expense Analysis in iOS Development
+### Local Storage Strategy for Offline Expense Analysis
 
 To provide users with immediate expense analysis even when offline, the SpendiQ iOS app employs a local storage strategy that securely holds the last five expenses recorded by the user. This approach enables the app to perform a basic comparison between the new expense and recent spending patterns without requiring internet connectivity. By leveraging iOS-native technologies, we ensure that data storage is efficient, secure, and seamlessly integrated into the user experience.
 
