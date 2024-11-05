@@ -13,7 +13,7 @@ It refers to a situation in distributed systems where network connections betwee
 ### 5. [[ECS5 - User Authentication with Offline Capabilities and Session Management]]
 ### 6. [[ECS6 - Offline Dashboard for Monthly Expense and Income Summary]]
 
-## Videos that Show These Escenarios Working in the Apps
+## Evidence that Show These Escenarios Working in the Apps
 
 ### 1. [[SpendiQ iOS]]
 ### 2- [[SpendiQ Android]]
