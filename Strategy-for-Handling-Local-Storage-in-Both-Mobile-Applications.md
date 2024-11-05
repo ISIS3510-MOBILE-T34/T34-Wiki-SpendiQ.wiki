@@ -6,3 +6,5 @@ We are implementing EncryptedSharedPreferences to safely store the credentials (
 This strategy is the best solution for our current implementation because it allows us to offer a seamless and frictionless user experience. Users can authenticate quickly using biometrics without the need to enter their credentials every time they access the app. Additionally, by keeping the credentials on the device, we reduce the reliance on external server calls, which can improve the app's performance and availability.
 
 # iOS Local Storage
+
+Related to the behavior of our **Smart Feature** when the user has **No Internet Connection**:
