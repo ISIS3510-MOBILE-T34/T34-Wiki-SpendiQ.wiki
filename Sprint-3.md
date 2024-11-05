@@ -4,7 +4,7 @@
 
 ***
 
-The following Organization follows the request specified in the Sprint 3 Description Document (Point number 9) : _"List all the functionalitiesand design detailsthat you implemented for this sprint in the Wiki"_
+The following Organization follows the request specified in the Sprint 3 Description Document (Point number 9) : _"List all the functionalities and design details that you implemented for this sprint in the Wiki"_
 
 # **Sprint 3 Deliverables List**
 
