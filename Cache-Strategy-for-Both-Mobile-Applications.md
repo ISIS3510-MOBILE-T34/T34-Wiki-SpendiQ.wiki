@@ -31,3 +31,12 @@ When a transaction is deleted, it’s removed from both Firestore and Core Data 
 <img width="860" alt="image" src="https://github.com/user-attachments/assets/b27b4522-8edf-42d0-aa01-5f54a8bd3e22">
 
 <br>
+
+# Android strategy: Room
+Similar to the iOS implementation, for SpendiQ we have implemented a cache fallback strategy in Kotlin. This strategy allows the app to quickly load data from a local cache (using Room as persistent storage on the device) and only rely on Firestore if the data is missing or out of date. This approach is beneficial for offline access, faster data retrieval and reduced network dependency.
+
+## Room
+We use Room in our app as it provides essential capabilities for managing and storing complex data in a structured way. Room allows us to persist transaction data locally on the device, ensuring that users can access their transaction history even when they are offline or if the app is closed. Unlike in-memory caches (such as the LruCache class), which store data temporarily, Room writes the data to the device storage, enabling reliable persistence between sessions. This ensures that user data is preserved between application launches, providing a seamless and uninterrupted experience.
+
+## Implementation in the Transaction ViewModel
+The fallback cache strategy was integrated into the TransactionViewModel class, which manages transactions by retrieving them, caching them and synchronizing the data between Firestore and Room. On startup, the application loads transactions from Room if they are available. If the data is not cached or needs updating, it is fetched from Firestore and then stored in Room for future reference. When users delete transactions, they are removed from both Room and Firestore to maintain data consistency.
