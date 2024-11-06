@@ -1,4 +1,4 @@
-## Question: What is the ID of the user with the highest amount of money in any account and the name of the bank of that account?
+## Question: What is the ID of the user with the highest amount of money in any account?
 
 ### Classification: Type 4
 
