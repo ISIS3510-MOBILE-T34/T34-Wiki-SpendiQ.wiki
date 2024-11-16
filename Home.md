@@ -51,7 +51,7 @@
 
 ### **App Reports**
 - ### [[App Report 3 (AnkiDroid) ‐ Kotlin Subteam]]
-- ### [[App Report 3 (CodeEdit) ‐ Swift Subteam]]
+- ### [[App Report 3 (Mozilla FireFox) ‐ Swift Subteam]]
 
 ### **Final Deliverable**
 - ### [[Sprint 3]]
@@ -60,7 +60,7 @@
 
 ### **App Reports**
 - ### [[App Report 4 (AnkiDroid) ‐ Kotlin Subteam]]
-- ### [[App Report 4 (CodeEdit) ‐ Swift Subteam]]
+- ### [[App Report 4 (Mozilla FireFox) ‐ Swift Subteam]]
 
 ### **Final Deliverable**
 - ### [[Sprint 4]]
