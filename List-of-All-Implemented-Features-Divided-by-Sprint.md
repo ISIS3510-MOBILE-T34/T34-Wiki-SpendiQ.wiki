@@ -2,8 +2,8 @@ The following list shows the features implemented by members of the team in each
 
 ## Sprint 2 Implemented Features
 
-1. [[Feature 1 - Alonso Hernández & ________]]
-1. [[Feature 2 - ________ & ________]
+### 1. [[Feature 1 - Alonso Hernández & ________]]
+1. [[Feature 2 - ________ & ________]]
 1. [[Feature 3 - ________ & ________]]
 
 ## Sprint 3 Implemented Features
