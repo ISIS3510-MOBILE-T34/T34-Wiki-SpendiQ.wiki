@@ -23,4 +23,4 @@ The following Organization follows the request specified in the Sprint 4 Descrip
 
 ## 8. [[Links to Download the Mobile Applications]]
 
-## 9. [Ethical Considerations during the Sprint 4]]
+## 9. [[Ethical Considerations during the Sprint 4]]
