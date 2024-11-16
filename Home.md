@@ -33,7 +33,7 @@
 - ### [[MS4]]
 ### **App Reports**
 - ### [[App Report 1 (AnkiDroid) ‐ Kotlin Subteam]]
-- ### [[App Report 1 (CodeEdit) ‐ Swift Subteam]]
+- ### [[App Report 1 (Mozilla FireFox) ‐ Swift Subteam]]
 ### **Final Deliverable**
 - ### [[Sprint 1]]
 
