@@ -1,0 +1,19 @@
+The following list shows the Business Questions implemented by members of the team in each Sprint. It is important to take into account that they were implemented in different platforms, except the Type 2 BQs.
+
+## Sprint 2 Implemented Business Questions
+
+### 1. [[BQ 1 - Alonso Hernández ]]
+### 2. [[BQ 2 - ________ ]]
+### 3. [[BQ 3 - ________ ]]
+
+## Sprint 3 Implemented Business Questions
+
+### X. [[BQ X - Alonso Hernández]]
+### X. [[BQ X - ________ ]]
+### X. [[BQ X - ________ ]]
+
+## Sprint 4 Implemented Business Questions (New)
+
+### X. [[BQ X - Alonso Hernández]]
+### X. [[BQ X - ________ ]]
+### X. [[BQ X - ________ ]]
