@@ -55,3 +55,12 @@
 
 ### **Final Deliverable**
 - ### [[Sprint 3]]
+
+## Sprint 4: Strategies for Improving App Performance
+
+### **App Reports**
+- ### [[App Report 4 (AnkiDroid) ‐ Kotlin Subteam]]
+- ### [[App Report 4 (CodeEdit) ‐ Swift Subteam]]
+
+### **Final Deliverable**
+- ### [[Sprint 4]]
