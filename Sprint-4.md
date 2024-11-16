@@ -7,7 +7,7 @@ The following Organization follows the request specified in the Sprint 4 Descrip
 
 # **Sprint 4 Deliverables List**
 
-## 1. [[Sprint Task Assignment and Team Workflow]]
+## 1. [[Sprint 4 Task Assignment and Team Workflow]]
 
 ## 2. [[List of All Implemented Features Divided by Sprint]]
 
@@ -21,6 +21,6 @@ The following Organization follows the request specified in the Sprint 4 Descrip
 
 ## 7. [[New Caching Strategy Specification]]
 
-## 8. [[Links to Download the Mobile Applications]]
+## 8. [[Links to Download the Sprint 4 Mobile Applications]]
 
 ## 9. [[Ethical Considerations during the Sprint 4]]
