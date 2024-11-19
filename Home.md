@@ -55,6 +55,7 @@
 
 ### **Final Deliverable**
 - ### [[Sprint 3]]
+- ### [[Viva Voce 3 Preparation]]
 
 ## Sprint 4: Strategies for Improving App Performance
 
