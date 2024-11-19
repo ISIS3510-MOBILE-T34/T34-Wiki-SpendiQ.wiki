@@ -9,7 +9,7 @@ It refers to a situation in distributed systems where network connections betwee
 _Implemented in iOS_
 ### 1. [[ECS1 - Offline Use of Biometric Sensors and Location Data]]
 ### 2. [[ECS2 - Offline Expense Tracking and Graphical Analysis]]
-### 3. [[ECS3 - Context-Aware Shopping Recommendations and Offline Functionality]]
+### 3. [[ECS3 -  Offline Context Aware Shop Offers]]
 
 _Implemented in Android_
 ### 4. [[ECS4 - Offline Offline Expense Analysis with Local Comparison]]
