@@ -8,11 +8,11 @@ When offline, notes are shown to inform the user and the caching strategies are 
 
 ## 2. Caching Strategies
 
-### a. Saving into Cache with CoreData and a DataModel created the information of the fetched Offers
+### a. Saving into Cache with CoreData and a DataModel created the information of the fetched Offers
 
 When Offline, the cached data is shown completely, including the Offer Detailed view, to not lose the CAS feature value.
 
-### b. Saving the images of the shops into Cache using a shared Singleton of ImageCacheManager 
+### b. Saving the images of the shops into Cache using a shared Singleton of ImageCacheManager 
 
 This is done when a new offer is fetched by using:
 
