@@ -44,9 +44,9 @@ Code Snippet: "DispatchQueue.global(qos: .utility).async {let dataTask = URLSess
 
 <img src="https://github.com/user-attachments/assets/a4f33141-44fc-4670-b4ca-8184f56bfab9" alt="iPhone Screenshot" width="300" />
 
-What is the total amount of income versus expenses incurred by the user in the current month across all registered accounts?
+### What is the total amount of income versus expenses incurred by the user in the current month across all registered accounts?
 
-Justification:
+**Justification:**
 
 This business question aligns with the newly implemented functionality F7, which provides an overview of the user's total income and expenses for the current month. This feature presents a visually distinct summary of the user's financial activities directly on the homepage, allowing them to quickly assess their financial status. By offering users insights into their income and expenses, the app promotes better financial awareness, enabling users to identify trends, make adjustments, and plan their finances more effectively. The feature’s placement on the homepage ensures immediate visibility, emphasizing its importance in fostering informed financial decisions.
 
