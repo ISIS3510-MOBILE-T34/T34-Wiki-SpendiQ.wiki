@@ -82,3 +82,7 @@ This business question aligns with the newly implemented functionality F7, which
 Why It Is Type 2:
 
 This question is classified as a Type 2 business question because it delivers tailored, user-focused information that enhances their interaction with the app. By summarizing financial data in a meaningful and easy-to-understand format, the feature supports user engagement and retention. This functionality not only adds value by presenting actionable insights but also aligns with the app's goal of empowering users to manage their finances confidently. It directly contributes to user satisfaction by providing a key piece of information critical for achieving their financial objectives, demonstrating the app’s commitment to user-centric design.
+
+### Feature F7 ECS
+
+It follows Local storage falling back to network. If the user has a local financial snapshot about the total expenses and incomes in the current month, the app loads that instead of doing the calculations from zero with firebase data.
