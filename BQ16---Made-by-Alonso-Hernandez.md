@@ -1,11 +1,11 @@
-## Formulated Type 2 Business Question for New Functionality (F7)
+### Formulated Type 2 Business Question for New Functionality (F7)
 
-### 5. What is the total amount of money spent versus received by the user in the last month across all registered accounts?
+### 5. What is the total amount of income versus expenses incurred by the user in the current month across all registered accounts?
 
 **Justification:**  
 
-This business question aligns with the newly proposed functionality F7, which displays a dashboard summarizing the user's total expenditures and income over the past month. By tracking and presenting this information, the app provides users with a clear and concise overview of their financial health, enabling them to make informed decisions about their spending and saving habits. This feature enhances the user experience by offering immediate access to essential financial data, fostering better financial awareness and management.
+This business question aligns with the newly implemented functionality F7, which provides an overview of the user's total income and expenses for the current month. This feature presents a visually distinct summary of the user's financial activities directly on the homepage, allowing them to quickly assess their financial status. By offering users insights into their income and expenses, the app promotes better financial awareness, enabling users to identify trends, make adjustments, and plan their finances more effectively. The feature’s placement on the homepage ensures immediate visibility, emphasizing its importance in fostering informed financial decisions.
 
 **Why It Is Type 2:**  
 
-This question is classified as a Type 2 business question because it focuses on providing valuable information directly to the user, thereby enhancing their overall experience with the app. It emphasizes user-centric data presentation and aims to improve user engagement by offering meaningful insights into their financial activities. By prioritizing the delivery of personalized and actionable information, this functionality supports users in achieving their financial goals, which is a core aspect of user experience design.
+This question is classified as a Type 2 business question because it delivers tailored, user-focused information that enhances their interaction with the app. By summarizing financial data in a meaningful and easy-to-understand format, the feature supports user engagement and retention. This functionality not only adds value by presenting actionable insights but also aligns with the app's goal of empowering users to manage their finances confidently. It directly contributes to user satisfaction by providing a key piece of information critical for achieving their financial objectives, demonstrating the app’s commitment to user-centric design.
