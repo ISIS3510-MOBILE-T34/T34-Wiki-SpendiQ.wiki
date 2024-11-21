@@ -28,11 +28,11 @@ Important files: OfferViewModel, OfferBubbleView, OfferDetailView
 
 ## 3. Multi-Threading / Concurrency Strategies
 
-a. Location Manager: Background thread for database (offers documents in FireBase) querying using DispatchQueue.global. This ensures the database fetch operation doesn't block the main thread, and improves app responsiveness.
+### a. Location Manager: Background thread for database (offers documents in FireBase) querying using DispatchQueue.global. This ensures the database fetch operation doesn't block the main thread, and improves app responsiveness.
 
 Code Snippet: "DispatchQueue.global(qos: .userInitiated).async {guard let documents = snapshot?.documents else { return } ... }"
 
-b. Location Manager: Using a background thread for downloading images using URLSession. These images are the one used in the Offers notification to the users. This offloads image download tasks from the main thread, which ensures smooth UI performance.
+### b. Location Manager: Using a background thread for downloading images using URLSession. These images are the one used in the Offers notification to the users. This offloads image download tasks from the main thread, which ensures smooth UI performance.
 
 Code Snippet: "DispatchQueue.global(qos: .utility).async {let dataTask = URLSession.shared.dataTask(with: url) ... } "
 
