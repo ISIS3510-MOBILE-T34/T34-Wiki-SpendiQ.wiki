@@ -40,4 +40,8 @@ Code Snippet: "DispatchQueue.global(qos: .utility).async {let dataTask = URLSess
 
 
 
-## 5. Implementation of my New Sprint 3 BQ
+## 5. Implementation of my New Sprint 3 BQ with a new Feature as well (Feature 7)
+
+![image](https://github.com/user-attachments/assets/a4f33141-44fc-4670-b4ca-8184f56bfab9)
+
+
