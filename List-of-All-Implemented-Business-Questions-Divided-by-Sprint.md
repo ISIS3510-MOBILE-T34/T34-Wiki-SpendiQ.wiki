@@ -3,17 +3,17 @@ The following list shows the Business Questions implemented by members of the te
 ## Sprint 2 Implemented Business Questions
 
 ### 1. [[BQ 1 - Alonso Hernández ]]
-### 2. [[BQ 2 - ________ ]]
+### 2. [[BQ 2 - Jose David Florez Ruiz ]]
 ### 3. [[BQ 3 - ________ ]]
 
 ## Sprint 3 Implemented Business Questions
 
 ### X. [[BQ X - Alonso Hernández]]
-### X. [[BQ X - ________ ]]
+### X. [[BQ 2 - Jose David Florez Ruiz ]]
 ### X. [[BQ X - ________ ]]
 
 ## Sprint 4 Implemented Business Questions (New)
 
 ### X. [[BQ X - Alonso Hernández]]
-### X. [[BQ X - ________ ]]
+### X. [[BQ 2 - Jose David Florez Ruiz ]]
 ### X. [[BQ X - ________ ]]
