@@ -38,6 +38,35 @@ Code Snippet: "DispatchQueue.global(qos: .utility).async {let dataTask = URLSess
 
 ## 4. Local Storage Strategies
 
+---
+
+#### **1. Persistent Notified Offers (Proximity to Offers)**  
+- **Description**:  
+  Stores notified offer IDs permanently in `UserDefaults` to ensure users never receive the same offer notification again.  
+
+- **Changes Made**:
+  - **File**: `LocationManager.swift`
+  - **Methods**:
+    - `loadNotifiedOffers`: Loads notified offers from `UserDefaults`.
+    - `saveNotifiedOffers`: Saves notified offers to `UserDefaults`.
+    - `addNotifiedOffer`: Adds a new offer ID to the local storage.
+    - `isOfferNotified`: Checks if an offer has already been notified.
+    - **Updated**: `checkProximityToOffers` to integrate the storage logic.
+
+---
+
+#### **2. Monthly Financial Snapshot (Overview of the Month)**  
+- **Description**:  
+  Caches the total income and expenses for the current month in `UserDefaults`, reducing database queries and improving performance.  
+
+- **Changes Made**:
+  - **File**: `TransactionViewModel.swift`
+  - **Methods**:
+    - `saveMonthlySnapshot`: Saves the monthly financial snapshot to `UserDefaults`.
+    - `loadMonthlySnapshot`: Loads the snapshot if it matches the current month.
+    - **Updated**: `calculateMonthlyIncomeAndExpenses` to use cached data before querying Firestore.
+
+---
 
 
 ## 5. Implementation of my New Sprint 3 BQ with a new Feature as well (Feature 7)
