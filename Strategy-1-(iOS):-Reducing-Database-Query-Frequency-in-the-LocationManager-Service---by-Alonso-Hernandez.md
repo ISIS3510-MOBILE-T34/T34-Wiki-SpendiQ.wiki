@@ -14,7 +14,7 @@ In line 58, there is an operation execution to bring all the documents from the 
 ### Current Performance Evaluation with Xcode's Profiling Tool
 
 
-### Optimization Opportunity
+### Optimization Opportunity
 
 The problem identified can be optimized by:
 
@@ -22,8 +22,11 @@ The problem identified can be optimized by:
 2. Using Firestore's 'where' clause to fetch only nearby offers instead of all offers.
 
 
-### Code Implementation of the Proposed Optimization:
+### Code Implementation of the Proposed Optimization:
 
-In the code of the file 'LocationManager' Cache Firestore results and their timestamps locally (e.g., in memory or local storage).
-Before querying Firestore, check if the cache is still valid (e.g., within the last 10 minutes).
-Use Firestore queries with location-based filters.
+The optimization strategy consists on caching Firestore results and their timestamps locally (e.g., in memory or local storage).
+Also, before querying Firestore, checking if the cache is still valid (e.g., within the last 10 minutes).
+Finally, using Firestore queries with location-based filters will also prove beneficial to improve app's performance and optimal resources utilization.
+
+The following code shows the new implementation of this strategy:
+
