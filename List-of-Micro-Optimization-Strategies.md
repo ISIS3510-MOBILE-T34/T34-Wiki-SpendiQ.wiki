@@ -1,6 +1,6 @@
 This section shows a list of subsections, that correspond to the micro-optimization strategies propose to improve SpendiQ's app performance and user experience.
 
-### 1. [[Strategy 1 (iOS): Reduce Database Query Frequency in the LocationManager Service - by Alonso Hernandez]]
+### 1. [[Strategy 1 (iOS): Reducing Database Query Frequency in the LocationManager Service - by Alonso Hernandez]]
 
 ### 2. [[Strategy 2: - by Alonso Hernandez]]
 
