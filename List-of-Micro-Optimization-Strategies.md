@@ -1,0 +1,25 @@
+This section shows a list of subsections, that correspond to the micro-optimization strategies propose to improve SpendiQ's app performance and user experience.
+
+### 1. [[Strategy 1: - by Alonso Hernandez]]
+
+### 2. [[Strategy 2: - by Alonso Hernandez]]
+
+### 3. [[Strategy 3: - by ]]
+
+### 4. [[Strategy 4: - by ]]
+
+### 5. [[Strategy 5: - by ]]
+
+### 6. [[Strategy 6: - by ]]
+
+### 7. [[Strategy 7: - by ]]
+
+### 8. [[Strategy 8: - by ]]
+
+### 9. [[Strategy 9: - by ]]
+
+### 10. [[Strategy 10: - by ]]
+
+### 11. [[Strategy 11: - by ]]
+
+### 12. [[Strategy 12: - by ]]
