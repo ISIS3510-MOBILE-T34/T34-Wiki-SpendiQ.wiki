@@ -13,14 +13,16 @@ The following Organization follows the request specified in the Sprint 4 Descrip
 
 ## 3. [[List of All Implemented Business Questions Divided by Sprint]]
 
-## 4. [[List of New Eventual Connectivity Strategies]]
+## 4. [[List of Micro-Optimization Strategies]]
 
-## 5. [[New Multi-threading Strategy Specification]]
+## 5. [[List of New Eventual Connectivity Strategies]]
 
-## 6. [[New Local Storage Strategy Specification]]
+## 6. [[New Multi-threading Strategy Specification]]
 
-## 7. [[New Caching Strategy Specification]]
+## 7. [[New Local Storage Strategy Specification]]
 
-## 8. [[Links to Download the Sprint 4 Mobile Applications]]
+## 8. [[New Caching Strategy Specification]]
 
-## 9. [[Ethical Considerations during the Sprint 4]]
+## 9. [[Links to Download the Sprint 4 Mobile Applications]]
+
+## 10. [[Ethical Considerations during the Sprint 4]]
