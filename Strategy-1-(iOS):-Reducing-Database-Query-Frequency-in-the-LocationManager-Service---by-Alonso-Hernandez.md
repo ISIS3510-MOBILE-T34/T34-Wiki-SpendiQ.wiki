@@ -36,7 +36,7 @@ For example, if thousands of offers are available globally, this behavior genera
 #### Screenshot 4: System Load Before Optimization
 
 <div style="text-align: center;">
-    <img src="https://github.com/user-attachments/assets/b50776a0-4c66-47a2-b638-206e23baa201" alt="System Load Before Optimization" width="800">
+    <img src="https://github.com/user-attachments/assets/68c5b902-6484-47cc-97cf-f773f9b09d9b" alt="System Load Before Optimization" width="800">
     <p><i>The system load graph above shows the computational strain placed on the app during execution. Before optimization, the load was **3.0**, indicating high CPU usage due to continuous fetching operations. Xcode measures system load as an aggregate of the processing power utilized by the app. This high load directly impacts the responsiveness and performance of the app on user devices.</i></p>
 </div>
 
