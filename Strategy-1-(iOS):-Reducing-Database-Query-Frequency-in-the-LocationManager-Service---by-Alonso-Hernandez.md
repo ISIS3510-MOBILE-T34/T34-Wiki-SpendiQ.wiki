@@ -1,3 +1,7 @@
+### Strategy Description
+
+ 
+
 ### Micro-Optimization Strategy's Target File(s)
 
 This first strategy focuses on optimizing the amount of data fetched from firebase inside the 'LocationManager' file, which is stored inside the 'Services' folder of the application project.
