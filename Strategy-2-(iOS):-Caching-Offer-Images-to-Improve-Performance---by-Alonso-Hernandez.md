@@ -1,22 +1,21 @@
 ### Strategy Description
 
-This strategy focuses on reducing the computational workload involved in displaying images for offers within the "Special Offers" section. Previously, the app retrieved the shop image for each offer from its URL every time the section was loaded, requiring the CPU and GPU to handle the full data of the image and render it repeatedly. To address this, an image caching mechanism was introduced to store the images locally, allowing the app to retrieve them from cache rather than downloading them again. This optimization minimizes the load on both the CPU and GPU, thereby improving the app's responsiveness and reducing power consumption.
+This strategy focuses on the scenario where a user navigates to the "Special Offers" section to view detailed information about the offers, including the images of the shops they belong to. The objective is reducing the computational workload involved in displaying images for offers within this section. Previously, the app retrieved the shop image for each offer from its URL every time the section was loaded, requiring the CPU and GPU to handle the full data of the image and render it repeatedly. To address this, an image caching mechanism was introduced to store the images locally, allowing the app to retrieve them from cache rather than downloading them again. This optimization minimizes the load on both the CPU and GPU, thereby improving the app's responsiveness and reducing power consumption.
 
+---
 
 #### Screenshot 1: Special Offers Section
 
 <div style="text-align: center;">
     <img src="https://github.com/user-attachments/assets/540a6da8-c94e-46e1-b718-229121805f9a" alt="Special Offers Section" width="300">
-    <p><i>As it can be seen, in the right part of an Offer description, an image can be found. This image is retrieved from a web URL and painted in the app, which requires CPU and GPU computational resources.</i></p>
+    <p><i>The "Special Offers" section shows details of nearby offers. On the right side of each offer's description, an image of the shop is displayed. This image is retrieved dynamically from a web URL and rendered in the app, which demands considerable CPU and GPU resources, especially when multiple offers are displayed simultaneously.</i></p>
 </div>
 
 ---
 
 ### Optimization Strategy Implementation
 
-The optimization was implemented through the creation of an `ImageCacheManager` class, a centralized component responsible for managing the caching of images locally. This class provides methods to save images to cache, retrieve them by a key, and clear outdated entries. Additionally, the `OfferViewModel` was updated to integrate this caching logic, ensuring that offer images are cached when they are initially fetched and retrieved efficiently for subsequent loads.
-
-The following code highlights the key components of this implementation:
+The optimization was implemented by introducing an `ImageCacheManager` class, which serves as a centralized system for managing image caching locally. This class includes functionality to save images to cache, retrieve them by a unique key, and clear outdated or unused entries. The `OfferViewModel` was updated to integrate this caching logic, ensuring that images are fetched from cache when available and only downloaded when necessary. This approach significantly reduces redundant processing and network usage, while streamlining the user experience.
 
 #### `ImageCacheManager`
 
@@ -54,6 +53,8 @@ class ImageCacheManager {
     }
 }
 ```
+
+*The `ImageCacheManager` provides essential methods for managing image storage locally. It ensures that images are compressed before being saved, minimizing storage space usage. The `loadImage` method retrieves images efficiently, reducing the need for redundant network calls. The `clearCache` function removes outdated images, keeping the cache clean and optimized.*
 
 #### Integration in `OfferViewModel`
 
@@ -98,6 +99,8 @@ func fetchOffers() {
 }
 ```
 
+*The `fetchOffers` method integrates the caching logic. It first checks if an image exists in the cache. If not, the image is downloaded, stored in the cache, and then used for rendering. The `removeOldOfferImages` function ensures that only images relevant to the current set of offers are retained, preventing the cache from becoming bloated with outdated data.*
+
 ---
 
 ### Performance Evaluation
@@ -106,24 +109,22 @@ func fetchOffers() {
 
 <div style="text-align: center;">
     <img src="https://github.com/user-attachments/assets/da20ac7f-0ae5-421e-999b-d3d2d8af0dad" alt="CPU Profiler Before Optimization" width="800">
-    <p><i>The CPU Profiler graph above illustrates the workload generated when opening the "Special Offers" section before the optimization. A significant peak of **243.0% CPU usage over 10 ms** is observed. This indicates the heavy processing required to download and render offer images dynamically. Such high peaks can cause performance degradation, particularly on lower-end devices, leading to poor user experience.</i></p>
+    <p><i>The CPU Profiler graph shows the computational workload during the time a user opens the "Special Offers" section. Before optimization, a peak of **243.0% CPU usage over 10 ms** is observed. This reflects the heavy processing required to dynamically download and render shop images for all offers in the section, significantly impacting app responsiveness and battery life.</i></p>
 </div>
 
 #### Screenshot 3: CPU Profiler After Optimization
 
 <div style="text-align: center;">
-    <img src="https://github.com/user-attachments/assets/b8534382-5895-4f50-af00-83b104f64e77" alt="CPU Profiler After Optimization" width="800">
-    <p><i>After implementing the caching mechanism, the CPU Profiler shows a reduced peak of **176.5% CPU usage over 10 ms** when opening the same section. This significant reduction demonstrates the effectiveness of caching in reducing the computational load. By avoiding redundant downloads and rendering processes, the app achieves smoother performance and better resource efficiency.</i></p>
+    <img src="https://github.com/user-attachments/assets/fccd6ba9-65f3-4919-a472-db874cd630fc" alt="CPU Profiler After Optimization" width="800">
+    <p><i>After the optimization, the CPU Profiler indicates a reduced peak of **176.5% CPU usage over 10 ms** when opening the same section. The caching mechanism reduces the need for redundant image downloads and rendering, leading to a significant decrease in computational overhead.</i></p>
 </div>
 
 #### Explanation of CPU Profiler and Performance Impact
 
-The CPU Profiler is a tool that measures the percentage of CPU utilization by an app over a specific period. High peaks, such as the one observed before optimization, indicate substantial computational overhead, which can lead to reduced responsiveness, higher power consumption, and increased device heat. Reducing these peaks enhances the scalability of the app, allowing it to handle more users or content without compromising performance.
+The CPU Profiler measures the percentage of CPU resources utilized by the app over a specific period. Peaks in CPU usage, such as those observed during the "Special Offers" section load, indicate intensive processing tasks. Reducing these peaks improves the app's scalability and responsiveness, lowers energy consumption, and minimizes device overheating. This optimization makes the app more efficient and enhances the overall user experience.
 
 ---
 
 ### Conclusions
 
-The introduction of an image caching mechanism resulted in a significant improvement in app performance. By caching shop images locally, the CPU and GPU workload required to download and render images dynamically was minimized. This reduced the CPU utilization peak from **243.0% to 176.5%**, representing a **27.3% decrease in CPU load**. Additionally, the caching mechanism streamlined the user experience, with faster load times and reduced energy consumption on user devices.
-
-This optimization not only improved the app's responsiveness but also increased its scalability, enabling it to handle larger datasets and more users without impacting performance. Such enhancements are critical for delivering a seamless and efficient user experience in a resource-intensive mobile application.
+The image caching mechanism significantly improved the app's performance, particularly during the "Special Offers" section load. By locally storing shop images, the app reduced its reliance on network calls and minimized the computational workload for image rendering. The CPU usage peak was reduced from **243.0% to 176.5%**, a **27.3% decrease in CPU load**. This reduction ensures smoother performance, faster load times, and improved energy efficiency, benefiting both the app's scalability and the user experience.
