@@ -2,8 +2,7 @@
 
 This first strategy focuses on optimizing the amount of data fetched from firebase inside the 'LocationManager' file, which is stored inside the 'Services' folder of the application project.
 
-![image](https://github.com/user-attachments/assets/540a6da8-c94e-46e1-b718-229121805f9a)
-
+<img src="https://github.com/user-attachments/assets/540a6da8-c94e-46e1-b718-229121805f9a" alt="image" width="500" height="300"/>
 
 
 ### Problem Identified
