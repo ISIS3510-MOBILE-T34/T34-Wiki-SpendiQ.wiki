@@ -42,11 +42,19 @@ For example, if thousands of offers are available globally, this behavior genera
 
 ---
 
-### Optimization Strategy
+### Optimization Strategy Implementation
 
 The strategy employed to optimize the fetching mechanism of location-based offers involved the introduction of a **minimum distance threshold**. This threshold prevents unnecessary re-fetching of offers unless the user moves beyond a pre-defined distance. By implementing this distance-based check, the app now only initiates fetching operations when there is a significant change in the user's location. This approach eliminates the need for repetitive fetching during stationary periods, thereby significantly reducing network data traffic.
 
 Additionally, the optimization ensures that fetching operations are triggered only when the user exits and re-enters the "Special Offers" section. This change avoids redundant operations while maintaining the accuracy and relevance of the displayed offers. Together, these changes form the basis of the optimization strategy, improving resource utilization while preserving functionality.
+
+The following code shows the new implementation of this strategy:
+
+![image](https://github.com/user-attachments/assets/61fff729-b2b4-4153-a4a4-2eabe939e6bd)
+
+![image](https://github.com/user-attachments/assets/c149af88-ae63-456a-b0c8-a457ce488922)
+
+![image](https://github.com/user-attachments/assets/7dfa3df9-e8c8-4850-807e-fe66b974cbfc)
 
 ---
 
