@@ -105,7 +105,7 @@ func fetchOffers() {
 #### Screenshot 2: CPU Profiler Before Optimization
 
 <div style="text-align: center;">
-    <img src="https://github.com/user-attachments/assets/b716ec4f-3d2f-43ba-b767-3f4bca3cbad8" alt="CPU Profiler Before Optimization" width="800">
+    <img src="https://github.com/user-attachments/assets/da20ac7f-0ae5-421e-999b-d3d2d8af0dad" alt="CPU Profiler Before Optimization" width="800">
     <p><i>The CPU Profiler graph above illustrates the workload generated when opening the "Special Offers" section before the optimization. A significant peak of **243.0% CPU usage over 10 ms** is observed. This indicates the heavy processing required to download and render offer images dynamically. Such high peaks can cause performance degradation, particularly on lower-end devices, leading to poor user experience.</i></p>
 </div>
 
