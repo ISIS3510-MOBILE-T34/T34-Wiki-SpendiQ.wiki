@@ -1,3 +1,7 @@
+Here’s the markdown version with centered images and descriptions added using HTML:
+
+---
+
 ### Micro-Optimization Strategy for Location-Based Offers in iOS App
 
 ---
@@ -14,21 +18,17 @@ For example, if thousands of offers are available globally, this behavior genera
 
 #### Screenshot 1: Special Offers Section
 
-<img src="special_offers_screenshot.png" alt="Special Offers Section" width="300">
-
-- This section displays fetched offers based on the user's location.
-- **Before Optimization**: The app fetched all offers every time the section was opened, regardless of whether the user's location changed significantly.  
-- **Problems**:
-  - Excessive network data usage.
-  - Increased system load due to continuous fetching.
-  - Unnecessary strain on Firebase and device resources.
+<div style="text-align: center;">
+    <img src="https://github.com/user-attachments/assets/540a6da8-c94e-46e1-b718-229121805f9a" alt="Special Offers Section" width="300">
+    <p>This section displays fetched offers based on the user's location. Previously, offers were fetched every time the section was opened, regardless of location changes, leading to high data usage and system load.</p>
+</div>
 
 #### Screenshot 2: `checkProximityToOffers` Method
 
-<img src="check_proximity_method.png" alt="Check Proximity to Offers Method" width="300">
-
-- The `checkProximityToOffers` method is part of the `LocationManager` file.
-- **Problem**: This method lacks a filter to determine if the user's location has changed significantly before re-fetching offers. Fetching triggers every 10 seconds regardless of proximity changes.
+<div style="text-align: center;">
+    <img src="https://github.com/user-attachments/assets/c01eec78-8610-4062-a60a-75f1ec4db758" alt="Check Proximity to Offers Method" width="300">
+    <p>The `checkProximityToOffers` method lacks a filter to determine significant location changes, causing continuous re-fetching of offers, even when the user stays stationary.</p>
+</div>
 
 ---
 
@@ -36,20 +36,17 @@ For example, if thousands of offers are available globally, this behavior genera
 
 #### Screenshot 3: Data Received Before Optimization
 
-<img src="data_received_before.png" alt="Data Received Before Optimization" width="300">
-
-- **Observations**:
-  - 955.33 KiB of data fetched in a single session.
-  - This amount is nearly double compared to the optimized code.
+<div style="text-align: center;">
+    <img src="https://github.com/user-attachments/assets/200d6aec-b470-4ff3-8151-ff485624a234" alt="Data Received Before Optimization" width="300">
+    <p>Data usage before optimization: 955.33 KiB fetched during continuous re-fetching. This demonstrates the inefficiency of the original implementation.</p>
+</div>
 
 #### Screenshot 4: System Load Before Optimization
 
-<img src="system_load_before.png" alt="System Load Before Optimization" width="300">
-
-- **System Load**: 3.0, indicating heavy strain during continuous fetching.
-- **Xcode Profiling Tool Context**:
-  - High CPU usage due to repeated fetching processes.
-  - Performance bottleneck caused by unnecessary operations.
+<div style="text-align: center;">
+    <img src="https://github.com/user-attachments/assets/b50776a0-4c66-47a2-b638-206e23baa201" alt="System Load Before Optimization" width="300">
+    <p>System load before optimization: 3.0, indicating high CPU usage due to repeated fetch operations.</p>
+</div>
 
 ---
 
@@ -88,20 +85,17 @@ func checkProximityToOffers() {
 
 #### Screenshot 5: Data Received After Optimization
 
-<img src="data_received_after.png" alt="Data Received After Optimization" width="300">
-
-- **Observations**:
-  - Data usage reduced to **469.15 KiB**, a decrease of ~51%.
-  - Optimization ensures data fetching only when necessary.
+<div style="text-align: center;">
+    <img src="https://github.com/user-attachments/assets/47d012b7-6ee5-4e8f-83ca-a3708afa7cf9" alt="Data Received After Optimization" width="300">
+    <p>Data usage after optimization: 469.15 KiB, a ~51% reduction, demonstrating more efficient data fetching.</p>
+</div>
 
 #### Screenshot 6: System Load After Optimization
 
-<img src="system_load_after.png" alt="System Load After Optimization" width="300">
-
-- **System Load**: Reduced to **1.0**, a ~67% improvement.
-- **Xcode Profiling Tool Context**:
-  - Substantially lower CPU usage due to minimized fetching.
-  - Improved device resource utilization.
+<div style="text-align: center;">
+    <img src="https://github.com/user-attachments/assets/075974c0-c0f4-4989-9583-91c535bfbc19" alt="System Load After Optimization" width="300">
+    <p>System load after optimization: 1.0, a ~67% reduction, indicating significantly reduced CPU usage.</p>
+</div>
 
 ---
 
