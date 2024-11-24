@@ -44,17 +44,32 @@ For example, if thousands of offers are available globally, this behavior genera
 
 ### Optimization Strategy Implementation
 
-The strategy employed to optimize the fetching mechanism of location-based offers involved the introduction of a **minimum distance threshold**. This threshold prevents unnecessary re-fetching of offers unless the user moves beyond a pre-defined distance. By implementing this distance-based check, the app now only initiates fetching operations when there is a significant change in the user's location. This approach eliminates the need for repetitive fetching during stationary periods, thereby significantly reducing network data traffic.
+The strategy employed to optimize the fetching mechanism of location-based offers involved the introduction of a minimum distance threshold. This threshold prevents unnecessary re-fetching of offers unless the user moves beyond a pre-defined distance. By implementing this distance-based check, the app now only initiates fetching operations when there is a significant change in the user's location. This approach eliminates the need for repetitive fetching during stationary periods, thereby significantly reducing network data traffic.
 
 Additionally, the optimization ensures that fetching operations are triggered only when the user exits and re-enters the "Special Offers" section. This change avoids redundant operations while maintaining the accuracy and relevance of the displayed offers. Together, these changes form the basis of the optimization strategy, improving resource utilization while preserving functionality.
 
-The following code shows the new implementation of this strategy:
 
-![image](https://github.com/user-attachments/assets/61fff729-b2b4-4153-a4a4-2eabe939e6bd)
+**Code Implementation: `locationUpdateThreshold`**
 
-![image](https://github.com/user-attachments/assets/c149af88-ae63-456a-b0c8-a457ce488922)
+<div style="text-align: center;">
+    <img src="/mnt/data/image.png" alt="Minimum Distance Threshold" width="800">
+    <p><i>This code snippet defines a new constant, `locationUpdateThreshold`, which represents the minimum distance in meters required to trigger a location update. The threshold is set to 50 meters, ensuring that updates occur only when the user's movement is significant enough to justify a fetch operation. This is the cornerstone of the optimization strategy, effectively reducing unnecessary location-based data fetching.</i></p>
+</div>
 
-![image](https://github.com/user-attachments/assets/7dfa3df9-e8c8-4850-807e-fe66b974cbfc)
+**Code Implementation: Significant Location Change Check**
+
+<div style="text-align: center;">
+    <img src="/mnt/data/image.png" alt="Significant Location Change Check" width="800">
+    <p><i>This segment of code checks whether the user's location has changed significantly before proceeding with an update. If the distance between the current location and the previously recorded location exceeds the defined `locationUpdateThreshold`, the location is updated. Otherwise, the operation is skipped. This ensures efficient resource utilization by avoiding redundant updates for minor or negligible movements.</i></p>
+</div>
+
+
+**Code Implementation: Fetch Offers Logic**
+
+<div style="text-align: center;">
+    <img src="/mnt/data/image.png" alt="Fetch Offers Logic" width="800">
+    <p><i>The `checkProximityToOffers` function is shown here as the entry point for proximity-based fetching operations. It first ensures that the current location is valid before proceeding with any fetch logic. By incorporating the minimum distance threshold logic and filtering operations, this function plays a critical role in ensuring that offers are fetched only when necessary, further optimizing performance.</i></p>
+</div>
 
 ---
 
