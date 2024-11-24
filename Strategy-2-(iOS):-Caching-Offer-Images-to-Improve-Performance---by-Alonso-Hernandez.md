@@ -1,7 +1,3 @@
-### Optimization Strategy: Caching Offer Images to Improve Performance
-
----
-
 ### Strategy Description
 
 This strategy focuses on reducing the computational workload involved in displaying images for offers within the "Special Offers" section. Previously, the app retrieved the shop image for each offer from its URL every time the section was loaded, requiring the CPU and GPU to handle the full data of the image and render it repeatedly. To address this, an image caching mechanism was introduced to store the images locally, allowing the app to retrieve them from cache rather than downloading them again. This optimization minimizes the load on both the CPU and GPU, thereby improving the app's responsiveness and reducing power consumption.
