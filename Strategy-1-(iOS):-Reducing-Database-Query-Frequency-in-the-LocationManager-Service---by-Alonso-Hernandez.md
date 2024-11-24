@@ -18,7 +18,7 @@ For example, if thousands of offers are available globally, this behavior genera
 #### Screenshot 2: `checkProximityToOffers` Method
 
 <div style="text-align: center;">
-    <img src="https://github.com/user-attachments/assets/c01eec78-8610-4062-a60a-75f1ec4db758" alt="Check Proximity to Offers Method" width="700">
+    <img src="https://github.com/user-attachments/assets/c01eec78-8610-4062-a60a-75f1ec4db758" alt="Check Proximity to Offers Method" width="800">
     <p>The `checkProximityToOffers` method lacks a filter to determine significant location changes, causing continuous re-fetching of offers, even when the user stays stationary.</p>
 </div>
 
@@ -29,14 +29,14 @@ For example, if thousands of offers are available globally, this behavior genera
 #### Screenshot 3: Data Received Before Optimization
 
 <div style="text-align: center;">
-    <img src="https://github.com/user-attachments/assets/200d6aec-b470-4ff3-8151-ff485624a234" alt="Data Received Before Optimization" width="300">
+    <img src="https://github.com/user-attachments/assets/200d6aec-b470-4ff3-8151-ff485624a234" alt="Data Received Before Optimization" width="800">
     <p>Data usage before optimization: 955.33 KiB fetched during continuous re-fetching. This demonstrates the inefficiency of the original implementation.</p>
 </div>
 
 #### Screenshot 4: System Load Before Optimization
 
 <div style="text-align: center;">
-    <img src="https://github.com/user-attachments/assets/b50776a0-4c66-47a2-b638-206e23baa201" alt="System Load Before Optimization" width="300">
+    <img src="https://github.com/user-attachments/assets/b50776a0-4c66-47a2-b638-206e23baa201" alt="System Load Before Optimization" width="800">
     <p>System load before optimization: 3.0, indicating high CPU usage due to repeated fetch operations.</p>
 </div>
 
@@ -78,14 +78,14 @@ func checkProximityToOffers() {
 #### Screenshot 5: Data Received After Optimization
 
 <div style="text-align: center;">
-    <img src="https://github.com/user-attachments/assets/47d012b7-6ee5-4e8f-83ca-a3708afa7cf9" alt="Data Received After Optimization" width="300">
+    <img src="https://github.com/user-attachments/assets/47d012b7-6ee5-4e8f-83ca-a3708afa7cf9" alt="Data Received After Optimization" width="800">
     <p>Data usage after optimization: 469.15 KiB, a ~51% reduction, demonstrating more efficient data fetching.</p>
 </div>
 
 #### Screenshot 6: System Load After Optimization
 
 <div style="text-align: center;">
-    <img src="https://github.com/user-attachments/assets/075974c0-c0f4-4989-9583-91c535bfbc19" alt="System Load After Optimization" width="300">
+    <img src="https://github.com/user-attachments/assets/075974c0-c0f4-4989-9583-91c535bfbc19" alt="System Load After Optimization" width="800">
     <p>System load after optimization: 1.0, a ~67% reduction, indicating significantly reduced CPU usage.</p>
 </div>
 
