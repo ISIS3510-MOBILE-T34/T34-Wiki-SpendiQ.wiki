@@ -55,7 +55,7 @@ Additionally, the optimization ensures that fetching operations are triggered on
 #### Screenshot 5: Data Received After Optimization
 
 <div style="text-align: center;">
-    <img src="https://github.com/user-attachments/assets/47d012b7-6ee5-4e8f-83ca-a3708afa7cf9" alt="Data Received After Optimization" width="800">
+    <img src="https://github.com/user-attachments/assets/336fb17c-cc2c-46e2-a235-d0139f3c800d" alt="Data Received After Optimization" width="800">
     <p><i>This graph from Xcode’s profiling tool shows the total amount of data fetched over the network after implementing the optimization. The total data fetched was reduced to **469.15 KiB**, representing a ~51% decrease. This significant reduction in data usage demonstrates the effectiveness of limiting unnecessary re-fetching operations.</i></p>
 </div>
 
