@@ -1,11 +1,3 @@
-Here’s the markdown version with centered images and descriptions added using HTML:
-
----
-
-### Micro-Optimization Strategy for Location-Based Offers in iOS App
-
----
-
 ### Scenario Description
 
 The app provides users with a list of nearby special offers based on their current location. A critical section, "Special Offers," displays all fetched offers within a 1 km radius. The previous implementation fetched all offers every 10 seconds, even when the user remained stationary, leading to unnecessary data traffic and increased system load.
