@@ -105,6 +105,8 @@ func fetchOffers() {
 
 ### Performance Evaluation
 
+In this evaluation, the focus is on analyzing the app's performance when a user navigates to the "Special Offers" section, where offer details, including shop images, are dynamically loaded and displayed. The primary metric used for this analysis is CPU usage, specifically the percentage of CPU utilization over time, measured using the CPU Profiler in Xcode Developer Tools. This metric is critical as it reflects the computational workload required to handle operations such as image retrieval, processing, and rendering. High CPU usage can result in slower app responsiveness, increased power consumption, and overheating of user devices, all of which negatively impact the user experience. By evaluating this metric, we aim to measure the effectiveness of the image caching optimization in reducing the computational load and improving the overall efficiency of the app.
+
 #### Screenshot 2: CPU Profiler Before Optimization
 
 <div style="text-align: center;">
