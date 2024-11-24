@@ -48,6 +48,7 @@ The strategy employed to optimize the fetching mechanism of location-based offer
 
 Additionally, the optimization ensures that fetching operations are triggered only when the user exits and re-enters the "Special Offers" section. This change avoids redundant operations while maintaining the accuracy and relevance of the displayed offers. Together, these changes form the basis of the optimization strategy, improving resource utilization while preserving functionality.
 
+<br>
 
 **Code Implementation: `locationUpdateThreshold`**
 
@@ -56,6 +57,8 @@ Additionally, the optimization ensures that fetching operations are triggered on
     <p><i>This code snippet defines a new constant, `locationUpdateThreshold`, which represents the minimum distance in meters required to trigger a location update. The threshold is set to 50 meters, ensuring that updates occur only when the user's movement is significant enough to justify a fetch operation. This is the cornerstone of the optimization strategy, effectively reducing unnecessary location-based data fetching.</i></p>
 </div>
 
+<br>
+
 **Code Implementation: Significant Location Change Check**
 
 <div style="text-align: center;">
@@ -63,6 +66,7 @@ Additionally, the optimization ensures that fetching operations are triggered on
     <p><i>This segment of code checks whether the user's location has changed significantly before proceeding with an update. If the distance between the current location and the previously recorded location exceeds the defined `locationUpdateThreshold`, the location is updated. Otherwise, the operation is skipped. This ensures efficient resource utilization by avoiding redundant updates for minor or negligible movements.</i></p>
 </div>
 
+<br>
 
 **Code Implementation: Fetch Offers Logic**
 
