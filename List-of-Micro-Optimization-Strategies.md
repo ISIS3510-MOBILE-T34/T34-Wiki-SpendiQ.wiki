@@ -2,7 +2,7 @@ This section shows a list of subsections, that correspond to the micro-optimizat
 
 ### 1. [[Strategy 1 (iOS): Reducing Database Query Frequency in the LocationManager Service - by Alonso Hernandez]]
 
-### 2. [[Strategy 2: - by Alonso Hernandez]]
+### 2. [[Strategy 2 (iOS): Caching Offer Images to Improve Performance - by Alonso Hernandez]]
 
 ### 3. [[Strategy 3: - by ]]
 
