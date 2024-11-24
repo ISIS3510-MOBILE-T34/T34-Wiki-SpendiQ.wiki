@@ -18,7 +18,7 @@ For example, if thousands of offers are available globally, this behavior genera
 #### Screenshot 2: `checkProximityToOffers` Method
 
 <div style="text-align: center;">
-    <img src="https://github.com/user-attachments/assets/c01eec78-8610-4062-a60a-75f1ec4db758" alt="Check Proximity to Offers Method" width="300">
+    <img src="https://github.com/user-attachments/assets/c01eec78-8610-4062-a60a-75f1ec4db758" alt="Check Proximity to Offers Method" width="700">
     <p>The `checkProximityToOffers` method lacks a filter to determine significant location changes, causing continuous re-fetching of offers, even when the user stays stationary.</p>
 </div>
 
