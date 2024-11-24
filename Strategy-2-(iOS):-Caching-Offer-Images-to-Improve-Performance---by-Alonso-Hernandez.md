@@ -2,6 +2,14 @@
 
 This strategy focuses on reducing the computational workload involved in displaying images for offers within the "Special Offers" section. Previously, the app retrieved the shop image for each offer from its URL every time the section was loaded, requiring the CPU and GPU to handle the full data of the image and render it repeatedly. To address this, an image caching mechanism was introduced to store the images locally, allowing the app to retrieve them from cache rather than downloading them again. This optimization minimizes the load on both the CPU and GPU, thereby improving the app's responsiveness and reducing power consumption.
 
+
+#### Screenshot 1: Special Offers Section
+
+<div style="text-align: center;">
+    <img src="https://github.com/user-attachments/assets/540a6da8-c94e-46e1-b718-229121805f9a" alt="Special Offers Section" width="300">
+    <p><i>As it can be seen, in the right part of an Offer description, an image can be found. This image is retrieved from a web URL and painted in the app, which requires CPU and GPU computational resources.</i></p>
+</div>
+
 ---
 
 ### Optimization Strategy Implementation
@@ -94,14 +102,14 @@ func fetchOffers() {
 
 ### Performance Evaluation
 
-#### Screenshot 1: CPU Profiler Before Optimization
+#### Screenshot 2: CPU Profiler Before Optimization
 
 <div style="text-align: center;">
     <img src="https://github.com/user-attachments/assets/b716ec4f-3d2f-43ba-b767-3f4bca3cbad8" alt="CPU Profiler Before Optimization" width="800">
     <p><i>The CPU Profiler graph above illustrates the workload generated when opening the "Special Offers" section before the optimization. A significant peak of **243.0% CPU usage over 10 ms** is observed. This indicates the heavy processing required to download and render offer images dynamically. Such high peaks can cause performance degradation, particularly on lower-end devices, leading to poor user experience.</i></p>
 </div>
 
-#### Screenshot 2: CPU Profiler After Optimization
+#### Screenshot 3: CPU Profiler After Optimization
 
 <div style="text-align: center;">
     <img src="https://github.com/user-attachments/assets/b8534382-5895-4f50-af00-83b104f64e77" alt="CPU Profiler After Optimization" width="800">
