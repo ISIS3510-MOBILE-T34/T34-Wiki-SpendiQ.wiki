@@ -62,7 +62,7 @@ Additionally, the optimization ensures that fetching operations are triggered on
 #### Screenshot 6: System Load After Optimization
 
 <div style="text-align: center;">
-    <img src="https://github.com/user-attachments/assets/075974c0-c0f4-4989-9583-91c535bfbc19" alt="System Load After Optimization" width="800">
+    <img src="https://github.com/user-attachments/assets/3333a4da-95a6-4141-90f9-bec86d1ec275" alt="System Load After Optimization" width="800">
     <p><i>The system load graph after optimization shows a reduced load of **1.0**, a ~67% improvement compared to the previous implementation. This decrease reflects lower CPU usage due to minimized fetch operations. The app now runs more efficiently, resulting in a better user experience and reduced strain on the device.</i></p>
 </div>
 
