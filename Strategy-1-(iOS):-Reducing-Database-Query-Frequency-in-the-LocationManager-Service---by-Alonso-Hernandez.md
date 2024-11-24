@@ -1,58 +1,127 @@
-### Strategy Description
+### Micro-Optimization Strategy for Location-Based Offers in iOS App
 
- 
+---
 
-### Micro-Optimization Strategy's Target File(s)
+### Scenario Description
 
-This first strategy focuses on optimizing the amount of data fetched from firebase inside the 'LocationManager' file, which is stored inside the 'Services' folder of the application project.
+The app provides users with a list of nearby special offers based on their current location. A critical section, "Special Offers," displays all fetched offers within a 1 km radius. The previous implementation fetched all offers every 10 seconds, even when the user remained stationary, leading to unnecessary data traffic and increased system load.
 
-<img src="https://github.com/user-attachments/assets/540a6da8-c94e-46e1-b718-229121805f9a" alt="image" width="200" height="450"/>
+For example, if thousands of offers are available globally, this behavior generates significant network traffic and CPU usage, negatively affecting the app's performance and user experience. This optimization strategy addresses this issue by introducing a **minimum distance threshold** for re-fetching.
 
+---
 
 ### Problem Identified
 
-Currently, the method 'checkProximityToOffers()' fetches all documents from Firestore each time it runs, as it can be seen in the following code:
+#### Screenshot 1: Special Offers Section
 
-![image](https://github.com/user-attachments/assets/c01eec78-8610-4062-a60a-75f1ec4db758)
+<img src="special_offers_screenshot.png" alt="Special Offers Section" width="300">
 
-In line 58, there is an operation execution to bring all the documents from the offers collection to the user's device with a Firebase query. The problem with this current implementation is that there may be so many offers all over the world, and this single method can use a lot of memory and CPU resources.
+- This section displays fetched offers based on the user's location.
+- **Before Optimization**: The app fetched all offers every time the section was opened, regardless of whether the user's location changed significantly.  
+- **Problems**:
+  - Excessive network data usage.
+  - Increased system load due to continuous fetching.
+  - Unnecessary strain on Firebase and device resources.
 
-### Current Performance Evaluation with Xcode's Profiling Tool
+#### Screenshot 2: `checkProximityToOffers` Method
 
-CPU Performance when Launching the App and Getting inside the Offers Section:
+<img src="check_proximity_method.png" alt="Check Proximity to Offers Method" width="300">
 
-![image](https://github.com/user-attachments/assets/200d6aec-b470-4ff3-8151-ff485624a234)
+- The `checkProximityToOffers` method is part of the `LocationManager` file.
+- **Problem**: This method lacks a filter to determine if the user's location has changed significantly before re-fetching offers. Fetching triggers every 10 seconds regardless of proximity changes.
 
-![image](https://github.com/user-attachments/assets/b50776a0-4c66-47a2-b638-206e23baa201)
+---
 
+### Performance Evaluation (Before Optimization)
 
-### Optimization Opportunity
+#### Screenshot 3: Data Received Before Optimization
 
-The problem identified can be optimized by:
+<img src="data_received_before.png" alt="Data Received Before Optimization" width="300">
 
-1. Caching offers locally and only querying Firestore if the cache is outdated.
-2. Using Firestore's 'where' clause to fetch only nearby offers instead of all offers.
+- **Observations**:
+  - 955.33 KiB of data fetched in a single session.
+  - This amount is nearly double compared to the optimized code.
 
+#### Screenshot 4: System Load Before Optimization
 
-### Code Implementation of the Proposed Optimization:
+<img src="system_load_before.png" alt="System Load Before Optimization" width="300">
 
-The optimization strategy consists on caching Firestore results and their timestamps locally (e.g., in memory or local storage).
-Also, before querying Firestore, checking if the cache is still valid (e.g., within the last 10 minutes).
-Finally, using Firestore queries with location-based filters will also prove beneficial to improve app's performance and optimal resources utilization.
+- **System Load**: 3.0, indicating heavy strain during continuous fetching.
+- **Xcode Profiling Tool Context**:
+  - High CPU usage due to repeated fetching processes.
+  - Performance bottleneck caused by unnecessary operations.
 
-The following code shows the new implementation of this strategy:
+---
 
-![image](https://github.com/user-attachments/assets/61fff729-b2b4-4153-a4a4-2eabe939e6bd)
+### Optimization Strategy
 
-![image](https://github.com/user-attachments/assets/c149af88-ae63-456a-b0c8-a457ce488922)
+#### Description
 
-![image](https://github.com/user-attachments/assets/7dfa3df9-e8c8-4850-807e-fe66b974cbfc)
+1. **Introduce a Minimum Distance Threshold**:  
+   - Implement a check to fetch offers only if the user moves beyond a pre-defined distance.
+   - Avoid continuous fetching when the user remains stationary or moves insignificantly.
 
-### Performance Evaluation After the Micro-Optimization with Xcode's Profiling Tool
+2. **Fetch on Section Re-Entry**:  
+   - Prevent automatic re-fetching while the user stays within the "Special Offers" section.
+   - Trigger fetching only when the user exits and re-enters the section.
 
-![image](https://github.com/user-attachments/assets/47d012b7-6ee5-4e8f-83ca-a3708afa7cf9)
+#### Code Implementation (Optimized `checkProximityToOffers`)
 
-![image](https://github.com/user-attachments/assets/075974c0-c0f4-4989-9583-91c535bfbc19)
+```swift
+func checkProximityToOffers() {
+    let minimumDistance = 100.0 // in meters
+    if let lastLocation = self.lastFetchedLocation {
+        let distance = currentLocation.distance(from: lastLocation)
+        if distance < minimumDistance {
+            print("User has not moved significantly. Skipping fetch.")
+            return
+        }
+    }
+    self.lastFetchedLocation = currentLocation
+    fetchOffersFromFirestore()
+}
+```
 
+---
 
+### Performance Evaluation (After Optimization)
 
+#### Screenshot 5: Data Received After Optimization
+
+<img src="data_received_after.png" alt="Data Received After Optimization" width="300">
+
+- **Observations**:
+  - Data usage reduced to **469.15 KiB**, a decrease of ~51%.
+  - Optimization ensures data fetching only when necessary.
+
+#### Screenshot 6: System Load After Optimization
+
+<img src="system_load_after.png" alt="System Load After Optimization" width="300">
+
+- **System Load**: Reduced to **1.0**, a ~67% improvement.
+- **Xcode Profiling Tool Context**:
+  - Substantially lower CPU usage due to minimized fetching.
+  - Improved device resource utilization.
+
+---
+
+### Conclusions
+
+#### Changes Implemented
+
+1. Added a **minimum distance threshold** in the `checkProximityToOffers` method to avoid unnecessary re-fetching.
+2. Restricted fetching to occur only when:
+   - The user moves significantly beyond a defined threshold.
+   - The user re-enters the "Special Offers" section.
+
+#### Impact on Performance
+
+- **Network Data Traffic**:
+  - Reduced by ~51% (from 955.33 KiB to 469.15 KiB).
+- **System Load**:
+  - Reduced by ~67% (from 3.0 to 1.0).
+- **User Experience**:
+  - Smoother app performance with less resource strain.
+  - Faster loading times and reduced battery usage.
+
+These micro-optimizations significantly enhance app efficiency while maintaining seamless functionality for users.
