@@ -14,6 +14,6 @@ The following list shows the features implemented by members of the team in each
 
 ## Sprint 4 Implemented Features (New)
 
-### X. [[Feature X - Alonso Hernández & ________]]
-### X. [[Feature X - Nicolas Diaz Montaña & ________]]
-### X. [[Feature X - ________ & ________]]
+### 1. [[Feature 7 - Alonso Hernández & ________]]
+### 2. [[Feature 8 - Nicolas Diaz Montaña & ________]]
+### 3. [[Feature 9 - ________ & ________]]
