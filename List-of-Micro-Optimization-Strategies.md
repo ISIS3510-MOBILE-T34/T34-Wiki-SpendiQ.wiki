@@ -4,7 +4,7 @@ This section shows a list of subsections, that correspond to the micro-optimizat
 
 ### 2. [[Strategy 2 (iOS): Caching Offer Images to Improve Performance - by Alonso Hernandez]]
 
-### 3. [[Strategy 3: - by ]]
+### 3. [[Strategy 3 (iOS): Lifecycle Optimization: Removing Redundant Calculations in onAppear for Improved Performance in SwiftUI - by Juan David Salguero ]]
 
 ### 4. [[Strategy 4: - by ]]
 
