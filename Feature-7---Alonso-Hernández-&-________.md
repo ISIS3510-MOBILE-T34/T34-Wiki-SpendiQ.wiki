@@ -7,4 +7,6 @@ Featured offers are shown above the non-featured ones and are sorted alphabetica
 
 ## Total Expenses and Income in the last 3 months
 
-In the Home view of the app, the user is able to click
+In the Home view of the app, the user is able to click the monthly overview of the expenses and income and will be redirected to a new screen where he or she can see the same overview for the last three months.
+
+This can let the user have a better control over his spending patterns, which is one of the goals of the application.
