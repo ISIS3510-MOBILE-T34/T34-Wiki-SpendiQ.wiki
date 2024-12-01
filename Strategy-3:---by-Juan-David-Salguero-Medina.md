@@ -1,4 +1,4 @@
-# “Lifecycle Optimization: Removing Redundant Calculations in onAppear for Improved Performance in SwiftUI”
+# Lifecycle Optimization: Removing Redundant Calculations in onAppear for Improved Performance in SwiftUI
 
 A micro-optimization was implemented by removing redundant calculations in the onAppear lifecycle method of a SwiftUI view. The initialization of the selectedEmoji property was moved to its declaration, ensuring a default value without requiring repeated computation. This change reduced CPU usage by approximately 25%, improving performance and responsiveness, especially on the Main Thread, while also simplifying the code for better maintainability.
 
