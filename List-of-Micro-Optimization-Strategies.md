@@ -6,7 +6,7 @@ This section shows a list of subsections, that correspond to the micro-optimizat
 
 ### 3. [[Strategy 3 (iOS): Lifecycle Optimization: Removing Redundant Calculations in onAppear for Improved Performance in SwiftUI - by Juan David Salguero ]]
 
-### 4. [[Strategy 4: - by ]]
+### 4. [[Strategy 4 (iOS): Reducing Redundant Calculations: Optimizing Icon Rendering in TabBar for Enhanced SwiftUI Performance - by Juan David Salguero]]
 
 ### 5. [[Strategy 5: - by ]]
 
