@@ -1,7 +1,7 @@
-# How has the balance of the user changed during the last 30 days
+# How can the user know when a purchase was very high or atypical for their common spending habits?
 
-This is a Type 2 question because it leverages the transaction data already logged by users to provide valuable insights. As developers, we can utilize this data to present a clear and detailed analysis of how the user’s balance has changed over the past 30 days. By aggregating and categorizing the transactions into income and expenses, we can calculate the net change in the user’s balance over this period.
+This is a type 2 question because as developers, we can analyze the spending habits from our users in order to indicate them and answer to the question of how as an user can I know that I spent too much on something? and show them the answer through the UI in order to benefit the user experience and awareness of their habits.
 
-## Display
+## How are we doing this?
 
-This BQ will be a chart located in the home page where users can tap to select a period and visually watch how their balance has change
+Whenever the user has more than 5 transactions logged, the analytic backend con show if the transaction is atypical for the user. The way of showing this, is with an "💳" icon aside the transaction name. this way, the user can easily identify which are the transactions that are not common in their daily life. 
