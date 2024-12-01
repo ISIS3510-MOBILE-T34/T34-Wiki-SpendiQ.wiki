@@ -8,7 +8,7 @@ This section shows a list of subsections, that correspond to the micro-optimizat
 
 ### 4. [[Strategy 4 (iOS): Reducing Redundant Calculations: Optimizing Icon Rendering in TabBar for Enhanced SwiftUI Performance - by Juan David Salguero]]
 
-### 5. [[Strategy 5: - by ]]
+### 5. [[Strategy 5 (Android): Use ArrayMap Instead of HashMap - by Jose David Florez Ruiz]]
 
 ### 6. [[Strategy 6: - by ]]
 
