@@ -1,7 +1,9 @@
-# How can the user know when a purchase was very high or atypical for their common spending habits?
+# How can we use the Date and time data from an specific range of dates for the benefit of the users and other stakeholders?
 
-This is a type 2 question because as developers, we can analyze the spending habits from our users in order to indicate them and answer to the question of how as an user can I know that I spent too much on something? and show them the answer through the UI in order to benefit the user experience and awareness of their habits.
+## type 2
 
-## How are we doing this?
+With the Date and time of every transaction we can show out users the amount of transactions that were made in an specific date and also we can calculate the total amount of money spent and recievd that day to give more information to our users. This is seem as a bar with the day total amounts of money recieved and spent aside to the date. 
 
-Whenever the user has more than 5 transactions logged, the analytic backend con show if the transaction is atypical for the user. The way of showing this, is with an "💳" icon aside the transaction name. this way, the user can easily identify which are the transactions that are not common in their daily life. 
+## Type 4
+
+With this data we can calculate and determine which are the dates and times of the day in where users spend the most so shops can create special offers to gain clients and also benefit the spending habits of our users givin them the change to use their money iin a more intelligent way. 
