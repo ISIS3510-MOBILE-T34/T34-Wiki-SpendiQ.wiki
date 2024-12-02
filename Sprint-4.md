@@ -7,6 +7,8 @@ The following Organization follows the request specified in the Sprint 4 Descrip
 
 # **Sprint 4 Deliverables List**
 
+## 0. [[SpendiQ Value proposition]]
+
 ## 1. [[Sprint 4 Task Assignment and Team Workflow]]
 
 ## 2. [[List of All Implemented Features Divided by Sprint]]
