@@ -53,3 +53,21 @@ class SharedPreferencesManager(context: Context) {
     }
 }
 ```
+### OnboardingViewModel
+The **OnboardingViewModel** uses the SharedPreferencesManager to manage the onboarding state:
+```kotlin
+class OnboardingViewModel(private val preferencesManager: SharedPreferencesManager) {
+    
+    fun shouldShowOnboarding(): Boolean {
+        return !preferencesManager.isOnboardingShown()
+    }
+
+    fun markOnboardingAsShown() {
+        preferencesManager.setOnboardingShown(true)
+    }
+}
+```
+## Conclusion
+The implementation of SharedPreferences in the OnboardingViewModel provides a robust and efficient method for managing user preferences related to the onboarding process.
+
+This approach enhances the user experience by ensuring the onboarding screen is displayed only when necessary, while also maintaining efficient data access and reducing dependencies on external services.
