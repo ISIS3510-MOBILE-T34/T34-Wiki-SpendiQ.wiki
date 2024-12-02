@@ -31,4 +31,4 @@ SpendIQ will provide users with a quick visual comparison of their current month
 - Encourages financial discipline by visually signaling overspending or savings.  
 - Enhances user satisfaction by presenting critical information in an easily digestible format.  
 ---
-![Screenshot_20241202_120526_SpendiQ](https://github.com/user-attachments/assets/65323756-b4aa-490e-8b84-c79be02dc692)
+<img src="https://github.com/user-attachments/assets/65323756-b4aa-490e-8b84-c79be02dc692" alt="Example Image" width="400">
