@@ -9,7 +9,7 @@ The following list shows the features implemented by members of the team in each
 
 ## Sprint 3 Implemented Features
 
-### 1. [[Feature 4 - Alonso Hernández & Nicolas Diaz Montaña]]
+### 1. [[Feature 4 - Alonso Hernández & _____________]]
 ### 2. [[Feature 5 - Juan David Salguero & ________]]
 ### 3. [[Feature 6 - ________ & ________]]
 
