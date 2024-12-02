@@ -30,3 +30,5 @@ As a SpendIQ user who values quick and secure access to my financial data, when 
 - Reinforces user confidence through robust security measures.
 
 ---
+![User Login](https://github.com/user-attachments/assets/dc48a478-8b90-485d-8d78-bca491cf259c)
+![Biometrics](https://github.com/user-attachments/assets/758487a4-fdcc-43c8-b78b-669efece3ca9)
