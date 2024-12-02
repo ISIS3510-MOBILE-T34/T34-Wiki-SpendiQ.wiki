@@ -13,7 +13,7 @@ The following list shows the Business Questions implemented by members of the te
 
 ### X. [[BQ X - Alonso Hernández]]
 ### X. [[BQ 2 - Jose David Florez Ruiz ]]
-### X. [[BQ 6 - Nicolas Diaz Montaña]]
+### X. [[BQ 9 - Nicolas Diaz Montaña]]
 
 ## Sprint 4 Implemented Business Questions (New)
 
