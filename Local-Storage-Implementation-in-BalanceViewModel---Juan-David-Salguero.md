@@ -1,5 +1,3 @@
-# Local Storage Implementation in BalanceViewModel
-
 We have updated the BalanceViewModel class to use local storage with Core Data. This replaces the dependency on Firebase, enabling more efficient and autonomous data management within the app.
 
 ## Justification
