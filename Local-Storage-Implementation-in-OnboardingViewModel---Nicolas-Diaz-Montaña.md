@@ -1,14 +1,12 @@
 ## Overview  
 The **OnboardingViewModel** class has been implemented to utilize local storage through **SharedPreferences**. This approach efficiently manages user preferences for the onboarding process without relying on external services.  
 
----
 
 ## Justification  
 We chose **SharedPreferences** because it provides a lightweight and straightforward method for storing key-value pairs in Android. This native solution simplifies user preference management, enabling the app to determine whether the onboarding screen should be displayed.  
 
 The primary goal is to enhance the user experience by delivering a seamless onboarding process while maintaining efficient data access.  
 
----
 
 ## Key Features Implemented  
 
@@ -18,7 +16,6 @@ The primary goal is to enhance the user experience by delivering a seamless onbo
 - **setOnboardingShown**:  
   A method to update the onboarding status in **SharedPreferences**, allowing the app to remember the user's progress.  
 
----
 
 ## Benefits of the Implementation  
 
@@ -34,7 +31,7 @@ The primary goal is to enhance the user experience by delivering a seamless onbo
 ### Ease of Maintenance  
 - The use of **SharedPreferences** streamlines the onboarding logic, making it easier to manage and update as the app evolves.  
 
----
+
 
 ## Implementation Details  
 
