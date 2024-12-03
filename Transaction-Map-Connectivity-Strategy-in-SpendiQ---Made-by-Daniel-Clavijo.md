@@ -94,7 +94,4 @@ A connectivity status banner appears at the top of the map view, providing real-
 - **Seamless Transitions**: Smooth handling of connectivity changes.
 - **Data Integrity**: Ensures all transaction locations are preserved and synchronized.
 
----
-
-This connectivity strategy ensures that the Transaction Map feature remains useful and informative regardless of network conditions, providing a reliable tool for users to visualize their financial activities geographically.
 
