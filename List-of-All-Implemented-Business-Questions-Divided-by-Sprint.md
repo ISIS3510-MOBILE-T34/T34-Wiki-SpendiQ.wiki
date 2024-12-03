@@ -22,3 +22,4 @@ The following list shows the Business Questions implemented by members of the te
 ### 12. [[BQ 12 - Juan David Salguero]]
 ### X. [[BQ 2 - Jose David Florez Ruiz ]]
 ### X. [[BQ 13 - Nicolas Diaz Montaña ]]
+### X. [[BQ 14 - Daniel Clavijo ]]
