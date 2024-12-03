@@ -11,6 +11,8 @@ This optimization aims to reduce CPU usage and improve battery efficiency by int
 
 ### **Micro-optimization Implementation**
 
+### SpendiQ/Services/Operations/LocationManager
+
 #### Step 1: Dynamic Location Updates
 Previously, location updates were processed with a fixed threshold. The optimization implements dynamic thresholds based on user movement:
 
