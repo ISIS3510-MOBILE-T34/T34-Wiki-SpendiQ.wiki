@@ -12,16 +12,19 @@ The following list shows the Business Questions implemented by members of the te
 
 ## Sprint 3 Implemented Business Questions
 
-### 7. [[BQ 8 - Juan David Salguero]]
-### X. [[BQ X - Alonso Hernández]]
-### X. [[BQ 2 - Jose David Florez Ruiz ]]
-### X. [[BQ 9 - Daniel Clavijo]]
-### X. [[BQ 10 - Nicolas Diaz Montaña]]
+### 8. [[BQ 8 - Juan David Salguero]]
+### 9. [[BQ X - Alonso Hernández]]
+### 10. [[BQ 2 - Jose David Florez Ruiz ]]
+### 11. [[BQ 9 - Daniel Clavijo]]
+### 12. [[BQ 10 - Nicolas Diaz Montaña]]
+### 13. [BQ 11 - Juan Diego Ortega](https://github.com/ISIS3510-MOBILE-T34/T34-Wiki-SpendiQ/wiki/BQ5:-Type-3)
+### 14. [BQ 12 - Juan Diego Ortega](https://github.com/ISIS3510-MOBILE-T34/T34-Wiki-SpendiQ/wiki/BQ10:-Type-3)
 
 ## Sprint 4 Implemented Business Questions (New)
 
-### X. [[BQ 11 - Alonso Hernández]]
-### 12. [[BQ 12 - Juan David Salguero]]
-### X. [[BQ 2 - Jose David Florez Ruiz ]]
-### X. [[BQ 13 - Nicolas Diaz Montaña ]]
-### X. [[BQ 14 - Daniel Clavijo ]]
+### 15. [[BQ 11 - Alonso Hernández]]
+### 16. [[BQ 12 - Juan David Salguero]]
+### 17. [[BQ 2 - Jose David Florez Ruiz ]]
+### 18. [[BQ 13 - Nicolas Diaz Montaña ]]
+### 19. [[BQ 14 - Daniel Clavijo ]]
+### 20. [[BQ 20 - Juan Diego Ortega]]
