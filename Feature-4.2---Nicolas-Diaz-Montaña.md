@@ -1,6 +1,8 @@
 ## Financial Suggestions Chatbot  
 
-SpendIQ introduces an AI-powered chatbot to provide users with personalized financial advice. Powered by Gemini AI, this feature offers actionable insights to help users optimize their spending and savings habits. First-time users will experience a brief onboarding process to familiarize themselves with the chatbot's capabilities and interface.  
+SpendIQ introduces an AI-powered chatbot to provide users with personalized financial advice. Powered by Gemini AI, this feature offers actionable insights to help users optimize their spending and savings habits. First-time users will experience a brief onboarding process to familiarize themselves with the chatbot's capabilities and interface. 
+
+**_DISCLAIMER:_** Due to the chatbot's backend only working in a local server, it would not work unless it is connected to the same network as pc running that server.
 
 ### **User Story**  
 As a SpendIQ user who wants personalized financial advice,  
