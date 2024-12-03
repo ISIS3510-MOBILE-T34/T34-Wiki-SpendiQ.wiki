@@ -61,4 +61,5 @@ This new feature significantly enhances the user’s ability to interact with an
 
 _**NOTE: UI is yet to be upgraded and enhanced for better user experience**_
 
-![IMG_3944](https://github.com/user-attachments/assets/9efc2079-a7d3-424e-8452-72bcca19a889)
+![image](https://github.com/user-attachments/assets/3e0bab8e-c11c-441a-9230-cfa541e9e518)
+
