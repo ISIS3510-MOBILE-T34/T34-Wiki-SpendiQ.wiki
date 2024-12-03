@@ -59,6 +59,8 @@ private func calculateTimerInterval() -> TimeInterval {
 ---
 
 ### Performance Evaluation
+<img width="1205" alt="Sin-Optimizacion" src="https://github.com/user-attachments/assets/7a5dd765-5f40-4344-a4f9-6c9e6e44e05f">
+<img width="1204" alt="Con-Optimizacion" src="https://github.com/user-attachments/assets/cf4d59ff-870b-4b0b-878e-0a1f2fe268fa">
 
 #### Metrics Comparison
 
