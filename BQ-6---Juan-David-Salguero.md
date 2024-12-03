@@ -1,7 +1,7 @@
-# How can the user know when a purchase was very high or atypical for their common spending habits?
+# How has the balance of the user changed during the last 30 days
 
-This is a type 2 question because as developers, we can analyze the spending habits from our users in order to indicate them and answer to the question of how as an user can I know that I spent too much on something? and show them the answer through the UI in order to benefit the user experience and awareness of their habits.
+This is a type 2 question as we, as developers, can use the data of the transactions logged by the users in order to show them and answer the question of how much have they spent and recieve in the last month. 
 
-## How are we doing this?
+## How are we implementing this
 
-Whenever the user has more than 5 transactions logged, the analytic backend con show if the transaction is atypical for the user. The way of showing this, is with an "💳" icon aside the transaction name. this way, the user can easily identify which are the transactions that are not common in their daily life. 
+This BQ is seen by the user in the home page where there is a graph that visually shows how the balance have increased and decreased over the last month. this is also relevant for other periods of time like 1 day, week, month and year.
