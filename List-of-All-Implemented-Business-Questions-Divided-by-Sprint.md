@@ -19,6 +19,6 @@ The following list shows the Business Questions implemented by members of the te
 ## Sprint 4 Implemented Business Questions (New)
 
 ### X. [[BQ 11 - Alonso Hernández]]
-### 12. [[BQ 12 - Juan David 
+### 12. [[BQ 12 - Juan David Salguero]]
 ### X. [[BQ 2 - Jose David Florez Ruiz ]]
 ### X. [[BQ 13 - Nicolas Diaz Montaña ]]
