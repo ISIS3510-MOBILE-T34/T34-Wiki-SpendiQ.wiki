@@ -10,7 +10,7 @@ This section shows a list of subsections, that correspond to the micro-optimizat
 
 ### 5. [[Strategy 5 (Android): Use ArrayMap Instead of HashMap - by Jose David Florez Ruiz]]
 
-### 6. [[Strategy 6: - by Daniel Clavijo ]]
+### 6. [[Strategy 6 (iOS): Dynamic Location Updates by Daniel Clavijo]]
 
 ### 7. [[Strategy 7: - by ]]
 
