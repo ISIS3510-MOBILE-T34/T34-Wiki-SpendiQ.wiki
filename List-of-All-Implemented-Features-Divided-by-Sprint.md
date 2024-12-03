@@ -17,4 +17,4 @@ The following list shows the features implemented by members of the team in each
 
 ### 1. [[Feature 7 - Alonso Hernández & ________]]
 ### 2. [[Feature 8 - Nicolas Diaz Montaña & ________]]
-### 3. [[Feature x - ________ & ________]]
+### 3. [[Feature 9 - Juan David Salguero & ________]]
