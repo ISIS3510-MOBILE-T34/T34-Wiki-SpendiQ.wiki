@@ -13,7 +13,7 @@ The following list shows the features implemented by members of the team in each
 ### 6. [[Feature 3.1 - Alonso Hernández & _____________]]
 ### 7. [[Feature 3.2 - Juan David Salguero & ________]]
 ### 8. [[Feature 3.3 - Nicolas Diaz Montaña]]
-### 9. [[Feature 3.4 - Juan Diego Ortega]]
+### 9. [[Feature 3.4 - Nicolás Díaz & Juan Diego Ortega]]
 
 
 ## Sprint 4 Implemented Features (New)
