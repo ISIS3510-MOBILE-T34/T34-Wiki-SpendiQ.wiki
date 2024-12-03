@@ -7,4 +7,3 @@ At the beginning of the Sprint 4, the team got together, checked the deliverable
 With this document, each team member knows their responsibilities within this last Sprint and can start working in the implementations.
 
 
-## Team Meetings
