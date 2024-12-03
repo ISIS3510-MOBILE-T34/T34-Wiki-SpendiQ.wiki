@@ -1,0 +1,100 @@
+## 3. Be context-aware: Sales and Deals Notifications Based on Location and Purchases' History
+
+Using another phone sensor, the GPS, the app will send users offers from nearby stores. SpendIQ will detect nearby stores and send users personalized deals based on their location, helping them save money while they shop. The goal is to offer a tailored shopping experience, enhancing user saving experience by delivering relevant offers at the right time and place.
+
+### User Story
+
+**As a** SpendiQ user that wants to access affordable products to avoid wasting an unnecesary amount of money,  
+**when** I am near a shopping area in my city, 
+**I would like to** receive personalized offers from nearby stores, which need to be organized according to my proximity to them and related to the things I am used to buy,  
+**so that** I can take advantage of discounts and save money effortlessly while shopping anywhere.
+
+---
+
+### Functional Scenarios
+
+### **Functional Scenario 1: Receiving Personalized Offers Upon Entering a Shopping Area**
+
+- **As a** SpendiQ user that wants to access affordable products to avoid wasting an unnecesary amount of money,
+- **I want to** receive tailored deals when I enter a shopping district,
+- **so that** I can immediately access relevant discounts without having to search for offers manually.
+
+**Steps:**
+1. The user opens the SpendiQ app while approaching a shopping mall or shopping area.
+2. The app automatically detects the user's location using the device's GPS.
+3. Based on the user's location and shopping preferences, the app fetches personalized offers from nearby stores.
+4. The app displays these offers as push notifications and within the app interface.
+5. The user can view, save, or redeem the offers directly from the notifications or the app.
+
+**Value:**
+- Enhances user convenience by providing relevant offers at the right time and place.
+- Increases the likelihood of users taking advantage of discounts, thereby improving their saving experience.
+
+---
+
+### **Functional Scenario 2: Viewing and Redeeming Offers at Specific Stores**
+
+- **As a** SpendiQ user user that wants to access affordable products to avoid wasting an unnecesary amount of money,
+- **I want to** view and redeem personalized offers when I visit a specific store,
+- **so that** I can easily utilize discounts that match my shopping habits and preferences.
+
+**Steps:**
+1. The user walks into a participating store with the SpendiQ app open.
+2. The app recognizes the user's presence at the store through GPS.
+3. A personalized offer related to the store is displayed as an in-app alert and a push notification.
+4. The user taps on the notification or the in-app alert to view the offer details.
+5. The user can choose to redeem the offer by presenting a QR code or using a digital coupon within the app at the store's checkout.
+
+**Value:**
+- Provides a seamless and interactive shopping experience by integrating real-time offers with the user's physical location.
+- Encourages users to engage more with the app and the participating stores, enhancing overall user satisfaction and retention.
+
+---
+
+### Feature inside the app
+![Main page](https://github.com/user-attachments/assets/1d669372-2108-4acd-afda-7952376e3873)
+![Special Sales Menu](https://github.com/user-attachments/assets/3b68ead1-f9c8-4465-8a9a-67b5356d75b0)
+![Special Sales Map 1](https://github.com/user-attachments/assets/210e564c-96fb-4b8a-b914-c3d4b2b9a310)
+![Special Sales Map 2](https://github.com/user-attachments/assets/2f4c126e-4828-4118-a1d8-a529040e91a9)
+
+## 4. Include smart functionalities: Update Transaction Information
+
+When the user receives a notification of a transaction from one of their banks via the phone’s native messaging app, SpendIQ will automatically register this transaction. SpendIQ will intelligently process these notifications, ensuring that users' financial records are always up to date without requiring manual input. The goal is to provide seamless integration with the user’s financial life, making SpendIQ a reliable and efficient tool for managing bank transactions.
+
+### User Story
+As a user of SpendiQ that wants to improve their expenses behavior, I want the app to read my SMS messages and automatically detect keywords related to financial transactions,so that transactions are recorded automatically in my account without needing to do it manually.
+### Functionality Scenarios
+
+* Given that I have granted the app permission to access my SMS messages and have received an SMS from my bank notifying me of a movement, when the system detects the SMS and identifies a keyword related to a transaction and the transaction amount, the app should automatically classify the transaction, update the account within the app, and notify me that the transaction has been successfully recorded.
+
+* Given that I have granted the app permission to access my SMS messages, received an SMS from my bank notifying me of a movement and the the app recorded the transaction, When I open the app I should be able to see a list of the recorded transactions and the app should give me the option to edit this transaction and update the information on my accounts. 
+
+### Feature inside the app
+<table>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/e7581531-420c-4012-a910-6704cf8a982a" width="200"></td>
+    <td><img src="https://github.com/user-attachments/assets/b651b408-6b60-4f59-a456-2b30ea931df2" width="200"></td>
+  </tr>
+</table>
+
+## 6. Use External Services: Two-step Authentication
+
+This feature is tied to the authentication process. We will implement a two-step authentication system where users will receive a verification code via external service to access the app. This ensures the security of their financial data, and it will be implemented using Firebase Authentication services. The goal is to safeguard sensitive information by preventing unauthorized access, making **SpendIQ** a trustworthy platform for managing finances.
+
+### User Story
+
+As a user of SpendIQ, I want to enable two-step authentication so that I can receive a verification code via SMS or WhatsApp to ensure secure access to my financial data.
+
+### Functionality Scenarios
+
+**Goal**: Implement two-step authentication for increased security during the login process.
+
+1. **Scenario 1**: 
+   - Given that I have enabled two-step authentication in SpendIQ, when I enter my email and password during login, the system should send a verification code to my selected method with my external service (email or WhatsApp). When I input the correct verification code, the system should grant me access to my account. If I input an incorrect code, the system should prompt me to re-enter the verification code.
+
+2. **Scenario 2**: 
+   - Given that I have not enabled two-step authentication in SpendIQ, when I log in using my external service (email or WhatsApp) and password, the system should allow me immediate access to my account without requesting a verification code.
+
+#### Feature inside the app
+
+![Two-step Authentication Feature](https://github.com/user-attachments/assets/cf704db1-1c40-40dd-adfe-d524fade32ae)
