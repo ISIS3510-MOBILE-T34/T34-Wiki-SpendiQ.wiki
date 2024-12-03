@@ -22,3 +22,4 @@ The following list shows the features implemented by members of the team in each
 ### 11. [[Feature 4.2 - Nicolas Diaz Montaña & ________]]
 ### 12. [[Feature 4.3 - Juan David Salguero & ________]]
 ### 13. [[Feature 4.4 - Juan Diego Ortega]]
+### 14. [[Feature 4.5 - Jose David Florez Ruiz]]
