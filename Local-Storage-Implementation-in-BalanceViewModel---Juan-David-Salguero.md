@@ -7,6 +7,13 @@ We used Core Data because it integrates seamlessly with the iOS ecosystem, impro
 Two main entities were implemented:
 - TransactionEntity: Stores transactions locally with attributes like amount, dateTime, and transactionType.
 - BalanceDataEntity: Caches pre-calculated balance data with attributes date and balance. This avoids recalculating the balance repeatedly, enhancing speed and efficiency.
+Image of the function loadCachedBalanceData()
+<br>
+<img width="783" alt="image" src="https://github.com/user-attachments/assets/2748416a-b0d2-4970-a7ee-67a49e16c93d">
+<br>
+Image of the function SaveBalanceDataToCache()
+<img width="794" alt="image" src="https://github.com/user-attachments/assets/f67bd15e-e8b4-442a-b82d-e049b7a1e864">
+
 
 ## Benefits of the Implementation
 - Performance improvement: Caching balance data allows the app to load and display information more quickly.
