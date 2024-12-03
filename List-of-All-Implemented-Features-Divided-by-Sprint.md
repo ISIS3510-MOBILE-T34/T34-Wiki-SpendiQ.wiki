@@ -2,16 +2,18 @@ The following list shows the features implemented by members of the team in each
 
 ## Sprint 2 Implemented Features
 
-### 1. [[Feature 1 - Alonso Hernández & ________]]
-### 2. [[Feature 2 - Nicolas Diaz Montaña & Daniel Clavijo]]
-### 3. [[Feature 3 - Juan David Salguero & ________]]
-### 4. [[Feature 4 - Alonso Hernández & _________ ]]
+### 1. [[Feature 2.1 - Alonso Hernández & ________]]
+### 2. [[Feature 2.2 - Nicolas Diaz Montaña & Daniel Clavijo]]
+### 3. [[Feature 2.3 - Juan David Salguero & ________]]
+### 4. [[Feature 2.4 - Alonso Hernández & _________ ]]
+### 5. [[Feature 2.5 - Juan Diego Ortega]]
 
 ## Sprint 3 Implemented Features
 
 ### 1. [[Feature 4 - Alonso Hernández & _____________]]
 ### 2. [[Feature 5 - Juan David Salguero & ________]]
 ### 3. [[Feature 6 - Nicolas Diaz Montaña]]
+
 
 ## Sprint 4 Implemented Features (New)
 
