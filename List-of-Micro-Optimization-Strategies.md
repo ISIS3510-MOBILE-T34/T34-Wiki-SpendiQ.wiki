@@ -13,13 +13,3 @@ This section shows a list of subsections, that correspond to the micro-optimizat
 ### 6. [[Strategy 6 (iOS): Dynamic Location Updates by Daniel Clavijo]]
 
 ### 7. [[Strategy 7 (Android): Caching and Iterators by Nicolas Diaz Montaña]]
-
-### 8. [[Strategy 8: - by ]]
-
-### 9. [[Strategy 9: - by ]]
-
-### 10. [[Strategy 10: - by ]]
-
-### 11. [[Strategy 11: - by ]]
-
-### 12. [[Strategy 12: - by ]]
