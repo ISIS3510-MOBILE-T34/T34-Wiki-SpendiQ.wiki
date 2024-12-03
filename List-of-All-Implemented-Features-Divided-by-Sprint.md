@@ -25,3 +25,4 @@ The following list shows the features implemented by members of the team in each
 ### 14. [[Feature 4.3 - Juan David Salguero & ________]]
 ### 15. [[Feature 4.4 - Juan Diego Ortega]]
 ### 16. [[Feature 4.5 - Jose David Florez Ruiz]]
+### 17. [[Feature 4.6 - Daniel Clavijo]]
